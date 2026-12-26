@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 325" width="720" height="325" role="img" aria-labelledby="title desc">
+<title id="title">Conceptual agent workflow controls</title><desc id="desc">Specification feeds agent execution, then code checks, then independent review; findings return for revision and accepted work proceeds to an authorized decision. This is an illustrative method, not private system architecture.</desc>
+<rect x="1" y="1" width="718" height="323" rx="20" fill="#102638" stroke="#35566c" stroke-width="2"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" font-weight="700">
+<text x="360" y="38" fill="#f1f7fb" font-size="29">CONCEPTUAL CONTROL FLOW</text>
+<g fill="#173e52" stroke="#8cdae6" stroke-width="2">
+<rect x="25" y="57" width="290" height="58" rx="10"/><rect x="405" y="57" width="290" height="58" rx="10"/>
+<rect x="25" y="150" width="290" height="58" rx="10"/><rect x="405" y="150" width="290" height="58" rx="10"/>
+<rect x="217" y="248" width="286" height="56" rx="10" fill="#226375"/>
+</g>
+<g font-size="30" fill="#f1f7fb"><text x="170" y="95">Specification</text><text x="550" y="95">Execution</text><text x="170" y="188">Review</text><text x="550" y="188">Code checks</text><text x="360" y="284">Decision</text></g>
+<g fill="none" stroke="#8cdae6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M326 86h68m-12-10 12 10-12 10M550 120v19m-10-11 10 11 10-11M394 179h-68m12-10-12 10 12 10M170 219v48h36m-12-10 12 10-12 10" />
+<path d="M170 149v-22m-10 11 10-11 10 11" stroke-dasharray="4 4"/>
+</g>
+<text x="270" y="139" font-size="23" fill="#c2d7e4">Revise if needed</text>
+</g></svg>

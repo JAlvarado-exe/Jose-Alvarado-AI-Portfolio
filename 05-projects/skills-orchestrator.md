@@ -1,0 +1,66 @@
+# skills-orchestrator
+
+A public tool that finds, on the local disk, the instructions that apply to the task an AI agent is about to do.
+
+Repository: <https://github.com/JAlvarado-exe/skills-orchestrator> (MIT license).
+
+## Problem
+
+Agents can use written skills and methods. A collection soon grows past what an agent can hold in view. The agent then misses a relevant one, or loads many that add noise.
+
+## For whom
+
+People who work with AI agents across several projects and keep their own library of instructions.
+
+## Solution
+
+A library in Python that searches the registry offline and returns only the pertinent entries. It stays silent when nothing fits.
+
+```mermaid
+flowchart LR
+  A["Task description"] --> B["Offline search"]
+  B --> C{"Confident match?"}
+  C -->|Yes| D["Show few entries"]
+  C -->|No| E["Stay silent"]
+  D --> F["Agent reads them"]
+```
+
+## Key decisions
+
+| Decision | Reason |
+|---|---|
+| Standard library only, no network at run time | No additional runtime dependencies for search |
+| Confidence thresholds, set with separate calibration and validation cases | Noisy results are worse than none |
+| Translation vocabulary, tried in 12 languages | Tasks are not always written in English |
+| Owner approval on workflow phases that ask for it | A person stays in control |
+
+## Evidence
+
+Synthetic corpus of 45 skills and 40 cases: 30 that should return a skill, 10 that should stay silent.
+
+| Measure | Version 0.1.2 | Version 0.2.0 |
+|---|---|---|
+| Precision at 3 | 0.389 | 0.961 |
+| Hit at 3 | 1.000 | 1.000 |
+| Correct silence | 0 of 10 | 10 of 10 |
+| Forbidden results shown | 7 | 0 |
+
+**v0.3.0 public validation (released November 18, 2026):** From baseline 13ecb2f to release, the frozen regression suite kept hit at 3 at 30/30 and correct silence at 10/10. A separate multilingual vocabulary corpus went from 11/72 to 72/72, but those phrases were used to fit the vocabulary; this is regression evidence, not an independent test. See the [validation report](https://github.com/JAlvarado-exe/skills-orchestrator/blob/main/docs/VALIDATION.md). The exploratory expected-hit set remained 7/14; correct silence improved from 2/4 to 4/4. These results do not establish real-world accuracy.
+
+## Try the public workflow
+
+- [Runnable workflow demonstration](https://github.com/JAlvarado-exe/skills-orchestrator#try-a-real-workflow)
+- [Evaluation protocol](https://github.com/JAlvarado-exe/skills-orchestrator/blob/main/docs/EVAL.md) and [validation results](https://github.com/JAlvarado-exe/skills-orchestrator/blob/main/docs/VALIDATION.md)
+- [Security model](https://github.com/JAlvarado-exe/skills-orchestrator/blob/main/docs/SECURITY.md) and [adapter status](https://github.com/JAlvarado-exe/skills-orchestrator/blob/main/docs/ADAPTERS.md)
+
+The adapter documentation distinguishes observed live listing in Claude Code from adapters present or documented for other platforms. A documented integration is not an independently verified deployment.
+
+## Status and limits
+
+Published with a change log and continuous integration.
+
+- The synthetic corpus is small and was author-defined. Treat it as a regression check, not as a measure of real-world quality.
+
+## Business value
+
+The tool can help surface relevant instructions without loading the whole library. Search runs offline; the results above do not establish selection accuracy in real work.

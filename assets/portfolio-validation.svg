@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img" aria-labelledby="title desc">
+<title id="title">Public synthetic regression results</title><desc id="desc">From baseline 13ecb2f to v0.3.0 validation: 30 of 30 expected hits among the top three and 10 of 10 correct abstentions. These are fixed synthetic cases, not production accuracy.</desc>
+<rect x="1" y="1" width="718" height="298" rx="20" fill="#102638" stroke="#35566c" stroke-width="2"/>
+<g font-family="Arial, sans-serif"><text x="30" y="47" font-size="30" font-weight="700" fill="#f1f7fb">PUBLIC REGRESSION</text>
+<g fill="#f1f7fb" font-size="30" font-weight="700"><text x="30" y="113">Expected top-three hits</text><text x="690" y="113" text-anchor="end">30/30</text>
+<text x="30" y="201">Correct abstentions</text><text x="690" y="201" text-anchor="end">10/10</text></g>
+<g fill="#8cdae6"><rect x="30" y="130" width="660" height="14" rx="7"/><rect x="30" y="218" width="660" height="14" rx="7"/></g>
+<text x="30" y="272" font-size="24" fill="#c2d7e4">Fixed synthetic cases · not production accuracy</text></g></svg>
