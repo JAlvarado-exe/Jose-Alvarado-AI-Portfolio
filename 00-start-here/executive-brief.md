@@ -6,6 +6,8 @@ I combine industrial engineering, project management and AI implementation to ma
 
 ## Business impact
 
+![21+ hours recovered per week across seven recurring workflows with four departments collaborating, over nine months; author-reported.](../assets/portfolio-impact.svg)
+
 The following outcomes are reported in my career record, anonymized, and not independently audited.
 
 | Outcome | Scope |

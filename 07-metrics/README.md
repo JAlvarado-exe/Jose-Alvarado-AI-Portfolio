@@ -17,7 +17,7 @@ The figures below are different types of evidence. They are not comparable score
 
 ## Public Skills Orchestrator tests
 
-![30 of 30 expected top-three hits, 10 of 10 correct abstentions on fixed synthetic cases.](../assets/portfolio-validation.svg)
+![Frozen synthetic regression: 30/30 expected top-three matches and 10/10 correct abstentions. Exploratory expected hits remained 7/14; correct silence improved from 2/4 to 4/4.](../assets/portfolio-validation.svg)
 
 | Test | Published result | Limitation |
 |---|---|---|

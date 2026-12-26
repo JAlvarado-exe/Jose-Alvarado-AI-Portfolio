@@ -10,6 +10,8 @@ My contribution was to redesign recurring workflows with AI and automation while
 
 ## Reported outcomes
 
+![21+ hours recovered per week across seven recurring workflows with four departments collaborating, over nine months; author-reported.](../assets/portfolio-impact.svg)
+
 | Measure | Reported result | Scope |
 |---|---:|---|
 | Recurring processes redesigned | **7** | Over a nine-month period |
@@ -28,15 +30,7 @@ The capacity figure is a reported weekly result, not verified financial savings 
 
 These are the professional capabilities I bring. The following is the **general method** I now use to design governed AI workflows; it is not a reconstruction of confidential employer procedures.
 
-```mermaid
-flowchart TD
-  A[Map the existing workflow] --> B[Define baseline and acceptance]
-  B --> C[Design the human and automation steps]
-  C --> D[Validate with representative cases]
-  D --> E[Train users and release with controls]
-  E --> F[Measure outcomes and exceptions]
-  F --> B
-```
+![General improvement lifecycle: map the workflow, define baseline and acceptance, design human and automation steps, validate representative cases, release with training and controls, and measure outcomes and exceptions to refine acceptance criteria.](../assets/portfolio-process.svg)
 
 ## Related results from earlier operations and project management work
 

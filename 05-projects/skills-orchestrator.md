@@ -16,14 +16,7 @@ People who work with AI agents across several projects and keep their own librar
 
 A library in Python that searches the registry offline and returns only the pertinent entries. It stays silent when nothing fits.
 
-```mermaid
-flowchart LR
-  A["Task description"] --> B["Offline search"]
-  B --> C{"Confident match?"}
-  C -->|Yes| D["Show few entries"]
-  C -->|No| E["Stay silent"]
-  D --> F["Agent reads them"]
-```
+![Task description flows into offline search. A confident match returns a few entries for the agent to read; otherwise the tool stays silent.](../assets/portfolio-routing.svg)
 
 ## Key decisions
 
@@ -36,7 +29,9 @@ flowchart LR
 
 ## Evidence
 
-Synthetic corpus of 45 skills and 40 cases: 30 that should return a skill, 10 that should stay silent.
+Synthetic corpus of 45 skills and 40 cases: 30 that should return a skill, 10 that should stay silent. Precision at 3 measures how many of the top three retrieved results are relevant.
+
+![Precision at 3 rose from 38.9% in v0.1.2 to 96.1% in v0.2.0 on the synthetic corpus, shown on a zero-to-100% scale.](../assets/portfolio-precision.svg)
 
 | Measure | Version 0.1.2 | Version 0.2.0 |
 |---|---|---|
