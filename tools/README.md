@@ -17,14 +17,15 @@ A failing check returns nonzero. A passing check prints a stable SHA-256 identit
 
 | Control | Mechanism |
 |---|---|
-| Local navigation | Validate common Markdown inline and reference links, relative path containment, exact-case destinations, and Markdown heading anchors. |
+| Local navigation | Validate common Markdown inline and reference links, relative path containment, exact-case destinations, and Markdown heading or static HTML anchors. HTML links must remain inside the deployment directory or point to HTTPS public sources. |
 | Presentation | Check fenced-block closure, a single top-level heading, heading progression, pipe-table structure, image descriptions, and selected American English terms in prose. |
+| Static web presentation | Validate the curated HTML subset, document structure, local references, anchors, accessible image names and dimensions, and reject active elements, event handlers, remote resources and CSS URL/import/escape constructs. The exact empty marker `docs/.nojekyll` is the only added non-text-extension exception. |
 | Static visuals | Validate SVG XML, allow only simple static elements and attributes, reject external resources and active content, require accessible title/description references and a positive view box. |
 | Privacy preflight | Inspect raw UTF-8 text, including examples and comments, for selected credential formats, credential-bearing URLs, secret-looking assignments, non-placeholder email addresses for review, local paths and optional owner-provided private terms. Reject symlinks, credential filenames, unknown file types, binary files, and oversized files. |
 
 The checker never contacts linked services, executes document examples, downloads assets, reads outside the candidate, or prints matched secret values. HTTPS link occurrences are reported separately; they are **not** confirmed live. A human reviewer should open intended public sources, validate every published measurement and its interpretation, inspect visual rendering and contrast on desktop and mobile, and verify author-approved provenance and confidentiality.
 
-The Markdown checker deliberately covers this portfolio's conventions rather than every CommonMark extension. Fenced and inline code, citation labels and direct quotation wording are exempt from spelling checks, but not from privacy scanning. Binary artifacts such as PDFs require deliberate separate review before introducing any support for them.
+The Markdown and HTML/CSS checks deliberately cover this portfolio's conventions rather than arbitrary documents, CSS syntax, or a complete browser/security sanitizer. They do not establish rendered layout or visual accessibility. Fenced and inline code, citation labels and direct quotation wording are exempt from spelling checks, but not from privacy scanning. Binary artifacts such as PDFs require deliberate separate review before introducing any support for them.
 
 This is a bounded pattern screen, not an exhaustive secrets detector or a parser for arbitrary encodings. It cannot establish the absence of credentials, private business information, hidden metadata, or sensitive content in other repository history. If a trusted, version-verified native secret scanner is available, run it locally with redacted output against both the candidate and relevant history. Never include its unredacted reports in a public commit or log.
 

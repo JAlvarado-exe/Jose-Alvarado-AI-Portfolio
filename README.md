@@ -4,14 +4,14 @@
 
 I help teams turn AI-assisted work into outcomes they can measure, verify, and safely adopt. My approach combines industrial engineering, project management, and AI implementation: start with the operational problem, design the controls, and measure the result.
 
-Industrial engineer · Master's in Project Management · Lean Six Sigma Green Belt · English C1 · 7+ years of professional experience in process improvement and project delivery.
+Industrial engineer · Master's in Project Management · Lean Six Sigma Green Belt · English C1 · 7+ years of overall professional experience across regulated operations, process improvement, and project delivery.
 
 **21+ hours/week recovered · 7 recurring workflows redesigned · 4 departments collaborating**  
 *Reported career outcomes across nine months of AI and automation work; not independently audited.*
 
 Earlier operations and project delivery: **22 projects transitioned to global execution teams · 45% reduction in complaint closure/reporting time.** These are separate career outcomes, not results of the seven AI-enabled workflows.
 
-[Executive brief](00-start-here/executive-brief.md) · [Technical brief](00-start-here/technical-brief.md) · [GitHub profile](https://github.com/JAlvarado-exe)
+[Executive brief](00-start-here/executive-brief.md) · [Technical brief](00-start-here/technical-brief.md) · [GitHub profile](https://github.com/JAlvarado-exe) · [Static web presentation source](docs/README.md)
 
 ![Make AI useful. Make it verifiable. Define success criteria, verify the work, then make an evidence-based decision.](assets/portfolio-hero.svg)
 

@@ -11,6 +11,7 @@ from collections import Counter
 from dataclasses import dataclass
 import hashlib
 import html
+from html.parser import HTMLParser
 import ipaddress
 import math
 import os
@@ -127,7 +128,8 @@ def file_inventory(root: Path):
                     lower_name in SENSITIVE_NAMES or child.suffix.lower() in SENSITIVE_SUFFIXES):
                 findings.append(Finding("SENSITIVE_FILENAME", rel))
                 continue
-            if child.suffix.lower() not in TEXT_SUFFIXES and lower_name not in TEXT_NAMES:
+            if (rel != "docs/.nojekyll" and child.suffix.lower() not in TEXT_SUFFIXES
+                    and lower_name not in TEXT_NAMES):
                 findings.append(Finding("UNAPPROVED_FILE_TYPE", rel))
                 continue
             try:
@@ -135,6 +137,9 @@ def file_inventory(root: Path):
                     findings.append(Finding("OVERSIZE_FILE", rel))
                     continue
                 raw = child.read_bytes()
+                if rel == "docs/.nojekyll" and raw:
+                    findings.append(Finding("NONEMPTY_NOJEKYLL_MARKER", rel))
+                    continue
                 if len(raw) > MAX_BYTES:
                     findings.append(Finding("OVERSIZE_FILE", rel))
                     continue
@@ -350,16 +355,182 @@ def validate_link(path, number, is_image, label, target, inventory):
                 candidate.append(component)
         resolved = "/".join(candidate)
         if resolved not in inventory:
-            resolved = (resolved + "/" if resolved else "") + "README.md"
+            index_name = "index.html" if path.endswith(".html") else "README.md"
+            resolved = (resolved + "/" if resolved else "") + index_name
     if resolved not in inventory:
         return issue("BROKEN_RELATIVE_LINK")
+    if path.endswith(".html") and path.startswith("docs/") and not resolved.startswith("docs/"):
+        return issue("HTML_LINK_OUTSIDE_SITE")
     if is_image and not resolved.endswith(".svg"):
         return issue("NON_SVG_IMAGE")
     if parts.fragment:
-        if not resolved.endswith(".md") or unquote(parts.fragment) not in anchors(inventory[resolved]):
+        if resolved.endswith(".md"):
+            available = anchors(inventory[resolved])
+        elif resolved.endswith(".html"):
+            available = parse_html(resolved, inventory[resolved]).ids
+        else:
+            available = set()
+        if unquote(parts.fragment) not in available:
             return issue("BROKEN_ANCHOR")
     return [], 0
 
+
+
+# A bounded HTML/CSS policy for this static presentation, not an HTML sanitizer.
+# It intentionally disallows active content and imported resources. A browser
+# still needs to render the exact reviewed site before publication.
+HTML_TAGS = {"html", "head", "body", "meta", "title", "link", "header", "main",
+             "section", "article", "aside", "footer", "nav", "div", "span",
+             "h1", "h2", "h3", "h4", "h5", "h6", "p", "a", "strong",
+             "em", "b", "i", "code", "br", "hr", "ul", "ol", "li",
+             "dl", "dt", "dd", "img"}
+HTML_VOID = {"meta", "link", "br", "hr", "img"}
+HTML_GLOBAL_ATTRS = {"id", "class", "lang", "role", "aria-label",
+                     "aria-labelledby", "aria-hidden"}
+HTML_ATTRS = {"a": {"href"}, "link": {"rel", "href"},
+              "img": {"src", "alt", "width", "height"},
+              "meta": {"name", "content", "charset"}}
+CSS_FORBIDDEN = re.compile(r"@import|@font-face|url\s*\(|expression\s*\(|-moz-binding|(?<![\w-])behavior\s*:", re.I)
+
+
+class StaticHTML(HTMLParser):
+    def __init__(self, path: str):
+        super().__init__(convert_charrefs=True)
+        self.path = path
+        self.errors: list[Finding] = []
+        self.ids: set[str] = set()
+        self.refs: list[tuple[int, str, str, str]] = []
+        self.labels: list[tuple[int, str]] = []
+        self.stack: list[str] = []
+        self.h1 = self.main = self.doctypes = 0
+        self.language = None
+
+    def fail(self, category: str):
+        self.errors.append(Finding(category, self.path, self.getpos()[0]))
+
+    def handle_decl(self, decl):
+        if decl.lower().strip() != "doctype html":
+            self.fail("UNSAFE_HTML_DECLARATION")
+        else:
+            self.doctypes += 1
+
+    def handle_pi(self, data):
+        self.fail("UNSAFE_HTML_DECLARATION")
+
+    def unknown_decl(self, data):
+        self.fail("UNSAFE_HTML_DECLARATION")
+
+    def handle_starttag(self, tag, attrs):
+        if tag not in HTML_TAGS:
+            self.fail("UNSAFE_HTML_ELEMENT")
+        attributes = dict(attrs)
+        if len(attributes) != len(attrs):
+            self.fail("DUPLICATE_HTML_ATTRIBUTE")
+        for name, value in attrs:
+            if name not in HTML_GLOBAL_ATTRS | HTML_ATTRS.get(tag, set()) or value is None:
+                self.fail("UNSAFE_HTML_ATTRIBUTE")
+        identifier = attributes.get("id")
+        if identifier:
+            if identifier in self.ids:
+                self.fail("DUPLICATE_HTML_ID")
+            self.ids.add(identifier)
+        if attributes.get("aria-labelledby"):
+            self.labels.extend((self.getpos()[0], name) for name in attributes["aria-labelledby"].split())
+        if tag == "html":
+            self.language = attributes.get("lang")
+        if tag == "main":
+            self.main += 1
+        if tag == "h1":
+            self.h1 += 1
+        if tag == "a":
+            href = attributes.get("href")
+            if not href:
+                self.fail("HTML_MISSING_LINK")
+            else:
+                self.refs.append((self.getpos()[0], tag, href, ""))
+        elif tag == "link":
+            href = attributes.get("href")
+            if attributes.get("rel") != "stylesheet" or not href:
+                self.fail("UNSAFE_HTML_RESOURCE")
+            else:
+                self.refs.append((self.getpos()[0], tag, href, ""))
+        elif tag == "img":
+            src = attributes.get("src")
+            alt = attributes.get("alt") or ""
+            if not src:
+                self.fail("HTML_MISSING_IMAGE")
+            else:
+                self.refs.append((self.getpos()[0], tag, src, alt))
+            if not alt.strip():
+                self.fail("IMAGE_ALT_TEXT")
+            for dimension in ("width", "height"):
+                value = attributes.get(dimension) or ""
+                if not value.isascii() or not value.isdigit() or len(value) > 5 or int(value) <= 0:
+                    self.fail("HTML_IMAGE_DIMENSION")
+        elif tag == "meta":
+            if "charset" in attributes:
+                if attributes != {"charset": "utf-8"}:
+                    self.fail("UNSAFE_HTML_META")
+            elif attributes.get("name") not in {"description", "viewport", "color-scheme"} or not attributes.get("content"):
+                self.fail("UNSAFE_HTML_META")
+        if tag not in HTML_VOID:
+            self.stack.append(tag)
+
+    def handle_startendtag(self, tag, attrs):
+        self.handle_starttag(tag, attrs)
+        if tag not in HTML_VOID:
+            self.fail("MALFORMED_HTML")
+            self.handle_endtag(tag)
+
+    def handle_endtag(self, tag):
+        if not self.stack or self.stack[-1] != tag:
+            self.fail("MALFORMED_HTML")
+        else:
+            self.stack.pop()
+
+
+def parse_html(path: str, content: str):
+    parser = StaticHTML(path)
+    try:
+        parser.feed(content)
+        parser.close()
+    except (ValueError, AssertionError):
+        parser.fail("MALFORMED_HTML")
+    if parser.stack:
+        parser.fail("MALFORMED_HTML")
+    if parser.h1 != 1 or parser.main != 1 or parser.doctypes != 1 or parser.language != "en":
+        parser.fail("HTML_DOCUMENT_STRUCTURE")
+    for line, label in parser.labels:
+        if label not in parser.ids:
+            parser.errors.append(Finding("HTML_MISSING_ARIA_LABEL_TARGET", path, line))
+    return parser
+
+
+def html_findings(path: str, content: str, inventory: dict[str, str]):
+    parser = parse_html(path, content)
+    findings, external = list(parser.errors), 0
+    for line, tag, target, alt in parser.refs:
+        if tag == "link":
+            try:
+                parts = urlsplit(html.unescape(target))
+                if parts.scheme or parts.netloc or not unquote(parts.path).endswith(".css") or parts.fragment:
+                    findings.append(Finding("UNSAFE_HTML_RESOURCE", path, line))
+                    continue
+            except ValueError:
+                findings.append(Finding("INVALID_LINK", path, line))
+                continue
+        errors, remote = validate_link(path, line, tag == "img", alt, target, inventory)
+        findings.extend(errors)
+        external += remote
+    return findings, external
+
+
+def css_findings(path: str, content: str):
+    # These curated stylesheets contain no URL functions or escaped CSS. Reject
+    # all such constructs rather than allowing remote or encoded references.
+    if CSS_FORBIDDEN.search(content) or "\\" in content:
+        return [Finding("UNSAFE_CSS_RESOURCE", path)]
+    return []
 
 def svg_findings(path: str, content: str):
     findings = []
@@ -432,6 +603,12 @@ def check(root: Path, denylist: tuple[str, ...] = (), *, include_digest: bool = 
             external += remote
         elif path.endswith(".svg"):
             findings.extend(svg_findings(path, content))
+        elif path.endswith(".html"):
+            errors, remote = html_findings(path, content, inventory)
+            findings.extend(errors)
+            external += remote
+        elif path.endswith(".css"):
+            findings.extend(css_findings(path, content))
     if "README.md" not in inventory:
         findings.append(Finding("MISSING_PORTFOLIO_README", "README.md"))
     result = (len(files), sorted(set(findings), key=lambda f: (f.path, f.line, f.category)), external)
@@ -475,7 +652,7 @@ def main(argv=None):
                 # characters in an untrusted file name reaching the terminal.
                 print(f"  {item.category}: {item.path!r}:{item.line or '-'}")
         return 1
-    print(f"PASS: {known} text files; Markdown, local links/anchors, SVG structure and bounded privacy patterns")
+    print(f"PASS: {known} text files; Markdown, static HTML/CSS, local links/anchors, SVG structure and bounded privacy patterns")
     print(f"Candidate text-tree SHA-256: {digest}")
     print(f"ADVISORY: {external} HTTPS link occurrence(s) classified; no network requests made")
     return 0

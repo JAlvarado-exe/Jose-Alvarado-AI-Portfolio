@@ -1,0 +1,26 @@
+# José Alvarado | AI implementation & workflow automation
+
+> Professional portfolio covering AI implementation, technical program delivery, process improvement and agent governance. Reported career outcomes, public synthetic evidence, internal workflow-control observations, and fictional demonstrations are distinct evidence categories; limitations are documented.
+
+This optional navigation index points only to selected public GitHub documentation. It is not an independent validation, publication guarantee, endorsement or authorization to access nonpublic material.
+
+## Start here
+
+- [Portfolio](https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio): positioning, evidence and reading paths.
+- [Executive brief](https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/00-start-here/executive-brief.md): career impact and adoption.
+- [Technical brief](https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/00-start-here/technical-brief.md): design, verification and trade-offs.
+- [Metrics and evidence boundaries](https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/07-metrics/README.md): scope and limits of claims.
+
+## Selected evidence
+
+- [AI-enabled process improvement](https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/05-projects/ai-enabled-process-improvement.md): anonymized professional outcomes.
+- [Skills Orchestrator](https://github.com/JAlvarado-exe/skills-orchestrator): runnable public project.
+- [Validation report](https://github.com/JAlvarado-exe/skills-orchestrator/blob/main/docs/VALIDATION.md): frozen synthetic regression and exploratory limits.
+- [Evaluation protocol](https://github.com/JAlvarado-exe/skills-orchestrator/blob/main/docs/EVAL.md): evaluation context and methodology.
+
+## Methods and reusable resources
+
+- [Workflow methodology](https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/tree/main/02-methodology): task specification and controls.
+- [Governance](https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/tree/main/03-governance): authority, confidentiality and evidence.
+- [Evaluation](https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/tree/main/04-evaluation): role-specific assessment.
+- [Templates](https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/tree/main/06-templates): reusable documents.

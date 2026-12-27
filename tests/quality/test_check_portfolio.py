@@ -164,5 +164,68 @@ class PortfolioTests(unittest.TestCase):
             self.assertEqual(main(["--root", str(self.root), "--private-denylist", str(self.root / "terms.txt")]), 2)
 
 
+    def site_page(self, body, head=""):
+        return ('<!doctype html><html lang="en"><head><meta charset="utf-8">'
+                '<title>Test</title>' + head +
+                '</head><body><main><h1 id="home">Test</h1>' + body +
+                '</main></body></html>')
+
+    def test_static_site_valid_links_anchors_and_empty_marker(self):
+        self.write("docs/.nojekyll", "")
+        self.write("docs/portfolio.css", "html { scroll-behavior: auto; color: #202b32; }")
+        self.write("docs/assets/figure.svg", SVG)
+        self.write("docs/index.html", self.site_page(
+            '<section aria-labelledby="label"><h2 id="label">Details</h2>'
+            '<a href="#home">Home</a><a href="brief.html#detail">Brief</a>'
+            '<a href="https://example.org">Source</a>'
+            '<img src="assets/figure.svg" width="100" height="100" alt="Example figure">'
+            '</section>', '<link rel="stylesheet" href="portfolio.css">'))
+        self.write("docs/brief.html", self.site_page('<p id="detail">Detail</p>'))
+        self.assertEqual(self.categories(), set())
+
+    def test_nojekyll_only_exact_empty_marker(self):
+        self.write("docs/.nojekyll", "unexpected text")
+        self.write(".nojekyll", "")
+        self.assertEqual(self.categories(), {"NONEMPTY_NOJEKYLL_MARKER", "UNAPPROVED_FILE_TYPE"})
+
+    def test_static_site_missing_local_path_and_anchor(self):
+        self.write("docs/index.html", self.site_page(
+            '<a href="missing.html">Missing</a><a href="#unknown">Bad anchor</a>'
+            '<a href="brief.html#missing">Another bad anchor</a>'))
+        self.write("docs/brief.html", self.site_page('<p>Example</p>'))
+        self.assertEqual(self.categories(), {"BROKEN_RELATIVE_LINK", "BROKEN_ANCHOR"})
+
+    def test_static_site_rejects_relative_links_outside_deployment_tree(self):
+        self.write("docs/index.html", self.site_page('<a href="../README.md">Outside</a>'))
+        self.assertIn("HTML_LINK_OUTSIDE_SITE", self.categories())
+
+    def test_static_site_rejects_remote_stylesheet_image_and_active_content(self):
+        self.write("docs/index.html", self.site_page(
+            '<script>bad</script><img src="https://example.org/figure.svg" alt="Figure" width="100" height="100">'
+            '<a href="javascript:bad" onclick="bad">Unsafe</a>',
+            '<link rel="stylesheet" href="https://example.org/style.css">'))
+        self.assertTrue({"UNSAFE_HTML_ELEMENT", "REMOTE_IMAGE", "UNSAFE_EXTERNAL_LINK",
+                         "UNSAFE_HTML_ATTRIBUTE", "UNSAFE_HTML_RESOURCE"}.issubset(self.categories()))
+
+    def test_static_site_rejects_duplicate_id_missing_label_and_image_alt(self):
+        self.write("docs/assets/figure.svg", SVG)
+        self.write("docs/index.html", self.site_page(
+            '<section id="home" aria-labelledby="unknown">'
+            '<img src="assets/figure.svg" width="0" height="100" alt="">'
+            '</section>'))
+        self.assertTrue({"DUPLICATE_HTML_ID", "HTML_MISSING_ARIA_LABEL_TARGET",
+                         "HTML_IMAGE_DIMENSION", "IMAGE_ALT_TEXT"}.issubset(self.categories()))
+
+    def test_static_site_rejects_malformed_and_active_meta(self):
+        self.write("docs/index.html", self.site_page('<div><span>Unclosed</div>',
+                        '<meta name="description" content="x" http-equiv="refresh">'))
+        self.assertTrue({"MALFORMED_HTML", "UNSAFE_HTML_ATTRIBUTE"}.issubset(self.categories()))
+
+    def test_static_css_rejects_imports_resources_and_escapes(self):
+        self.write("docs/style.css", '@import "https://example.org/style.css";')
+        self.write("docs/figure.css", '.figure { background: url(https://example.org/figure.svg); }')
+        self.write("docs/escaped.css", '.figure { background: ' + chr(92) + '75rl(ignored); }')
+        self.assertEqual(self.categories(), {"UNSAFE_CSS_RESOURCE"})
+
 if __name__ == "__main__":
     unittest.main()
