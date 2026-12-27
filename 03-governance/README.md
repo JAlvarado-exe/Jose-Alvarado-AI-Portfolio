@@ -1,6 +1,6 @@
 # Governance
 
-What you get here: the rules for what AI agents may do, what data they may see and what counts as proof.
+Which decisions can an agent make, and when must a person intervene? Governance sets the authority, data and evidence boundaries.
 
 These are general methods that a company can adopt. They say who decides, not how any particular product enforces it.
 
@@ -56,6 +56,6 @@ flowchart TD
 - [Methodology](../02-methodology/README.md)
 - [Templates](../06-templates/README.md)
 
-## Why it matters to a business
+## Operational implications
 
 Leaders need to know what an AI system can do on its own and who answers for it. These four pages give a plain starting policy.

@@ -1,4 +1,4 @@
-# Evidence-gated research
+# Evidence-gated research — archived observation
 
 **Evidence: internal observation, author-reported.** This is not a commercial deployment or market-validation claim.
 

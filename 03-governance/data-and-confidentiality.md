@@ -1,6 +1,6 @@
 # Data and confidentiality
 
-What you get here: four data classes, which kind of model may receive each and a filter used before publishing.
+Classify data before choosing where it may be processed or published; the permitted route depends on its confidentiality.
 
 ## Four classes
 
@@ -56,6 +56,6 @@ Scan proposed public material for secret patterns, private identifiers, links an
 
 This page is a working method and not legal advice. Regulated data needs review by the people responsible for compliance.
 
-## Why it matters to a business
+## Operational implications
 
 One wrong paste can expose customers or contracts. A short, shared rule prevents most doubtful choices before they happen.

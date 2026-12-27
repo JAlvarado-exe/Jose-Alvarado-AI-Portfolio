@@ -72,3 +72,6 @@ section { margin-top:15px; }
   .page { box-shadow:none; padding:0; margin:0; width:auto; min-height:0; }
   section,.head,.foot { break-inside:avoid; }
 }
+.contacts { display:flex; align-items:center; gap:.65rem; font-size:9pt; margin-bottom:6px; }
+.earlier { display:block; }
+@media print { .page {font-size:10pt;} section {margin-top:12px;} .head h1 {font-size:34pt;} .foot {margin-top:9px;} }

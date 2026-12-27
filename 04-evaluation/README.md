@@ -19,7 +19,7 @@ Treat a role like a position in a regulated process. Define the authority, the e
 
 ```mermaid
 flowchart LR
-  A["Define role and policy"] --> B["Design calibration cases and rules"]
+  A["Define role and policy"] --> B["Design development cases and rules"]
   B --> L["Freeze candidate; reserve independent cases"]
   L --> C["Check exam integrity"]
   C -->|invalid| X["Withhold conclusion; fix exam"]
@@ -57,6 +57,6 @@ The role-examination method uses fictional situations and specifies proposed che
 
 Related: [staged workflow](../02-methodology/staged-workflow.md), [evidence and honesty](../03-governance/evidence-and-honesty.md), [metrics](../07-metrics/README.md).
 
-## Why it matters to a business
+## Operational implications
 
 A company would not give signing authority to a new hire on the strength of a resume. Evaluation is one input to a bounded, accountable decision, not a substitute for that decision.

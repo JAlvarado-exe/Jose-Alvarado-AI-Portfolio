@@ -2,7 +2,7 @@
 
 This public repository presents professional experience and public, reproducible AI work. It is not a workspace for private source material.
 
-- Use English, clear headings and concise case studies.
+- Maintain English as the canonical technical source and Spanish entry points where provided. Keep mirrored evidence labels, figures and limitations aligned; use clear headings and concise case studies.
 - Separate public reproducible tests, author-reported professional outcomes, internal aggregate observations, and fictional illustrations.
 - Verify facts and public source links. Label estimates, limitations, and unresolved results; do not invent deployments, credentials or business outcomes.
 - Include only materials explicitly intended for public use. Never copy private repositories, employer or client documents, keys, credentials, identifiers, infrastructure, logs, or unpublished datasets into any commit, issue, pull request, or attachment.

@@ -10,6 +10,8 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools"))
 from check_portfolio import check, main, anchors, tree_digest
+import check_portfolio
+from build_llms_full import PUBLIC_DOCS, PAGES, artifacts, render_full
 
 # Assemble scanner test inputs at runtime instead of including credential-shaped
 # literals in repository contents.
@@ -226,6 +228,86 @@ class PortfolioTests(unittest.TestCase):
         self.write("docs/figure.css", '.figure { background: url(https://example.org/figure.svg); }')
         self.write("docs/escaped.css", '.figure { background: ' + chr(92) + '75rl(ignored); }')
         self.assertEqual(self.categories(), {"UNSAFE_CSS_RESOURCE"})
+
+    def test_only_exact_reviewed_png_path_and_digest_allowed(self):
+        import hashlib
+        fake = check_portfolio.PNG_SIGNATURE + b"synthetic test bytes"
+        with patch.object(check_portfolio, "APPROVED_PNG_SHA256", hashlib.sha256(fake).hexdigest()):
+            self.write(check_portfolio.APPROVED_PNG, fake)
+            self.assertEqual(self.categories(), set())
+            self.write(check_portfolio.APPROVED_PNG, fake + b"changed")
+            self.assertEqual(self.categories(), {"UNAPPROVED_BINARY_DIGEST"})
+            self.write(check_portfolio.APPROVED_PNG, fake)
+            self.write("docs/assets/other.png", fake)
+            self.assertEqual(self.categories(), {"UNAPPROVED_FILE_TYPE"})
+
+    def test_duplicate_svg_byte_sync(self):
+        self.write("assets/example.svg", SVG)
+        self.write("docs/assets/example.svg", SVG + "\n")
+        self.assertIn("UNSYNCED_SITE_ASSET", self.categories())
+        self.write("docs/assets/example.svg", SVG)
+        self.assertEqual(self.categories(), set())
+
+    def test_nested_spanish_navigation(self):
+        self.write("docs/index.html", self.site_page('<a href="es/index.html">Español</a>'))
+        self.write("docs/es/index.html", self.site_page('<a href="../index.html">English</a>').replace('<html lang="en"', '<html lang="es"'))
+        self.assertEqual(self.categories(), set())
+        self.write("docs/es/index.html", self.site_page('<p>Wrong language</p>'))
+        self.assertIn("HTML_DOCUMENT_STRUCTURE", self.categories())
+
+    def test_contact_links_exact_and_scoped(self):
+        # Construct a synthetic non-placeholder domain/address at runtime.
+        address = "owner" + "@" + "contact-test.test"
+        linked = "https://www.linkedin.com/in/fictional-owner"
+        links = "[Email](mailto:" + address + ")\n[LinkedIn](" + linked + ")"
+        with patch.object(check_portfolio, "CONTACT_EMAIL", address), patch.object(check_portfolio, "CONTACT_LINKEDIN", linked):
+            self.write("README.md", "# Test\n" + links)
+            self.assertEqual(self.categories(), set())
+            self.write("other.md", "# Other\n" + links)
+            self.assertIn("EMAIL_ADDRESS_REVIEW", self.categories())
+            self.write("other.md", "# Other")
+            self.write("README.md", "# Test\n[Email](mailto:" + address + "?subject=bad)")
+            self.assertIn("UNAPPROVED_CONTACT_LINK", self.categories())
+
+    def test_contact_placeholder_blocks_publication(self):
+        self.write("README.md", "# Test\nCONTACT_" + "EMAIL_PENDING")
+        self.assertIn("UNRESOLVED_CONTACT", self.categories())
+
+    def test_explicit_discovery_sources_and_freshness(self):
+        inventory = {p: "# Sample\n" for p in PUBLIC_DOCS}
+        inventory.update({"docs/" + lang + p: self.site_page("")
+                          for p in PAGES for lang in ("", "es/")})
+        inventory["README.md"] += "Contact: [Email](mailto:fictional@example.invalid)\n"
+        inventory["private.md"] = "do not export"
+        result = artifacts(inventory)
+        full = result["docs/llms-full.txt"]
+        self.assertNotIn("do not export", full)
+        self.assertNotIn("mailto:", full)
+        self.assertIn("README.es.md", full)
+        self.assertEqual(result, artifacts(dict(reversed(list(inventory.items())))))
+        self.assertEqual(result["docs/sitemap.xml"].count("<url>"), 2 * len(PAGES))
+        for path, value in inventory.items():
+            self.write(path, value)
+        for path, value in result.items():
+            self.write(path, value)
+        self.assertNotIn("STALE_DISCOVERY_ARTIFACT", self.categories())
+        self.write("README.md", inventory["README.md"] + "New paragraph.")
+        self.assertIn("STALE_DISCOVERY_ARTIFACT", self.categories())
+
+    def test_missing_discovery_source_fails_closed(self):
+        self.write("docs/llms-full.txt", "incomplete")
+        self.assertIn("MISSING_DISCOVERY_SOURCE", self.categories())
+
+    def test_approved_metadata_targets_and_reciprocity(self):
+        base = check_portfolio.SITE_BASE
+        en = '<link rel="canonical" href="' + base + '"><link rel="alternate" hreflang="es" href="' + base + 'es/"><meta property="og:image" content="' + base + 'assets/test.svg">'
+        es = '<link rel="canonical" href="' + base + 'es/"><link rel="alternate" hreflang="en" href="' + base + '">'
+        self.write("docs/index.html", self.site_page("", en))
+        self.write("docs/es/index.html", self.site_page("", es).replace('<html lang="en"', '<html lang="es"'))
+        self.write("docs/assets/test.svg", SVG)
+        self.assertEqual(self.categories(), set())
+        self.write("docs/es/index.html", self.site_page("", "").replace('<html lang="en"', '<html lang="es"'))
+        self.assertIn("HTML_METADATA_TARGET", self.categories())
 
 if __name__ == "__main__":
     unittest.main()
