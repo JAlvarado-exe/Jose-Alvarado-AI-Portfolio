@@ -5,18 +5,22 @@ What you get here: how a change is approved, recorded and protected.
 ## Rules
 
 1. A change is approved as an exact version.
-2. Any later change voids the approval, including a text edit.
+2. Any later change voids the approval, including a text edit. Reverify and obtain approval for the new candidate before applying it.
 3. The author does not approve the change.
-4. Checks run on a server, not only on the author's machine.
-5. Protected areas need the owner in person.
+4. Run deterministic checks and evidence checks on the exact candidate; use server-side checks where available. Review independently.
+5. Protected areas and critical actions require explicit approval by the owner.
 6. Decisions of consequence get a record.
 7. The change log is only appended.
 
 ```mermaid
 flowchart LR
-    A["Proposed change"] --> B["Checks"]
-    B --> C["Independent review of version"]
-    C --> D{"Edited after approval?"}
+    A["Proposed change"] --> B["Deterministic and evidence checks"]
+    B -->|pass| C["Independent review of version"]
+    B -->|fail| A
+    C -->|ready| O["Authorized decision"]
+    C -->|blocking findings| A
+    O -->|approved| D{"Edited after approval?"}
+    O -->|not approved| X["Hold or revise"]
     D -->|yes| B
     D -->|no| E["Merge and log"]
 ```

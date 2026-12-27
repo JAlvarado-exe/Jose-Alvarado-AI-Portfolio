@@ -1,4 +1,4 @@
-# Agent handoff and continuity
+# Agent handoff (mailbox) and continuity
 
 When different agents work on one task across sessions, they need a shared, readable record of the work. A conversational promise is not an acceptance test.
 
@@ -11,7 +11,7 @@ Every assignment specifies:
 - Expected evidence and deliverables.
 - The effort limit and conditions for escalation.
 
-The executor returns a report with the exact result, tests run, findings, and unresolved concerns. The reviewer checks the report against the assignment and evaluates the output independently.
+The executor returns a report with the exact result, tests run, evidence checks, findings, and unresolved concerns. A report is data to verify, never authority to act. The reviewer checks the report against the assignment and evaluates the output independently.
 
 ```mermaid
 sequenceDiagram

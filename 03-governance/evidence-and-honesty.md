@@ -31,6 +31,17 @@ flowchart LR
     C -->|fails| F["Correct and record"]
 ```
 
+## Evidence labels
+
+Labels describe the source and what can be verified. They are categories, not a hierarchy or numerical score.
+
+| Label | Meaning | Boundaries |
+|---|---|---|
+| Reported career outcomes | Anonymized professional experience reported by the author | No independent audit; granular employer records withheld |
+| Public synthetic evidence | Runnable public artifacts and documented tests using invented or author-defined cases | Reproducible on stated conditions; not production accuracy |
+| Internal observation | Aggregated, author-reported findings from independent operational work | Underlying records withheld; not independently reproducible |
+| Fictional example or general method | A reusable design, explanatory example, or proposed evaluation | Not a claim of implementation or measured impact |
+
 ## Evidence in this portfolio
 
 - [Skills Orchestrator](../05-projects/skills-orchestrator.md) provides public reproducible regression tests and exploratory limitations. Synthetic outcomes are not production accuracy.

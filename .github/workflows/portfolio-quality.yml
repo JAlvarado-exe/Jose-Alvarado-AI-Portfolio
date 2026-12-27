@@ -1,0 +1,27 @@
+name: Portfolio quality
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  offline-quality:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      # Official release v7.0.1; immutable commit SHA, not a moving tag.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          submodules: false
+          lfs: false
+          fetch-depth: 1
+      - name: Preflight candidate (redacted diagnostics)
+        run: python3 -B tools/check_portfolio.py
+      - name: Validator regression tests
+        run: python3 -B -m unittest discover -s tests/quality -q

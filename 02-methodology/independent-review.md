@@ -1,6 +1,6 @@
 # Independent review
 
-What you get here: how work is checked by something that did not produce it, and why approval is tied to one exact version.
+**Evidence: general method.**
 
 ## The problem
 
@@ -9,69 +9,69 @@ An author, human or model, reads its own work with the same assumptions that pro
 ## The method, step by step
 
 1. The author finishes a change and runs the tests.
-2. Deterministic checks run on a server.
-3. A model in a clean context reviews the change. It did not write it.
-4. The review names the exact version that will be merged.
-5. Findings are sorted by severity.
-6. Any later change, even to text, voids the approval.
-7. Protected areas also need the owner in person.
+2. Deterministic checks and evidence checks run against the exact candidate.
+3. A reviewer who did not author the change examines it in a clean context.
+4. The review identifies the exact version and classifies findings by severity.
+5. Blocking findings must be addressed; rerun checks and review the changed version.
+6. An authorized decision maker applies the [authority levels](../03-governance/authority-levels.md). Critical actions and protected areas require the owner.
+7. Any further change, even to text, voids the approval.
 
 ```mermaid
 flowchart TD
-    A["Change ready"] --> B["Checks on a server"]
+    A["Change ready"] --> B["Deterministic and evidence checks"]
     B -->|fail| A
-    B -->|pass| C["Clean-context review of exact version"]
-    C -->|findings| A
-    C -->|approve| D{"Protected area?"}
-    D -->|yes| E["Owner approves in person"]
-    D -->|no| F["Merge that version"]
+    B -->|pass| C["Independent review of exact version"]
+    C -->|blocking findings| A
+    C -->|ready| D{"Critical or protected area?"}
+    D -->|yes| E["Owner explicitly approves"]
+    D -->|no| F["Authorized decision"]
     E --> F
+    F --> G["Apply exact approved version"]
 ```
 
 ## What each check is for
 
 | Check | Sees | Does not see |
 |---|---|---|
-| Tests | Behavior that was written into a test | Missing cases |
-| Deterministic checks | Format, completeness, provenance | Meaning |
-| Clean-context review | Logic, gaps, weak claims | Everything, with certainty |
-| Owner | Whether this should happen at all | Fine detail at volume |
+| Deterministic tests | Specified behavior, format, completeness | Missing cases or unencoded rules |
+| Evidence checks | Source, provenance, verifiable claims | Claims with inaccessible underlying records |
+| Independent review | Logic, gaps, weak claims, inconsistencies | Everything, with certainty |
+| Owner or authorized decision maker | Whether this should happen at all | Fine detail at volume |
+
+These align with the [three verification layers](staged-workflow.md#three-verification-layers). A clean-context model review may help challenge assumptions; it is not an assurance audit or a substitute for authorized human approval.
 
 ## What the reviewer receives
 
 - The specification and the success test.
-- The exact change.
-- The test results.
-- No account of why the author believes it is right.
-
-## Example (fictional)
-
-A reviewer discovers that a small wording change altered the expected behavior of a test. The lesson is to recheck the actual version proposed for acceptance, rather than exempting a change because it seems small.
+- The exact change and version identifier.
+- The test and evidence-check results, including gaps.
+- The relevant policy and acceptance criteria, not an account of why the author believes the change is right.
 
 ## Severity and next step
 
 | Finding | Response |
 |---|---|
-| Critical | Fix and review again |
-| Minor | Fix without a new round of debate |
-| Improvement | Record it for a later version |
+| Critical | Block acceptance: serious privacy, safety, authority or integrity risk. Fix and recheck |
+| Major | Block acceptance: material requirement or evidence failure. Fix and recheck |
+| Minor | Fix or explicitly defer if acceptance criteria remain satisfied; record the rationale |
+| Improvement | Optional enhancement; record it for a later version |
 
-A fix creates a new version, so the approval must refer to that version.
+A fix creates a new version. Review and approval must refer to the exact version proposed for acceptance, even for small edits.
 
-## How to adopt it in another company
+## Example (fictional)
 
-1. Separate the author from the approver, for people and for models.
-2. Make the merge tool refuse an approval that refers to an older version.
-3. Run checks on a server, not on the author's machine.
-4. List the protected areas in writing and name their owner.
+A reviewer discovers that a small wording change altered the expected behavior of a test. It is a Major finding if a material requirement is no longer checked. The lesson is to recheck the actual version rather than exempting a change because it seems small.
+
+## How to adopt it
+
+1. Separate the author from the reviewer.
+2. Require a review record that identifies the version and findings.
+3. Make the merge or acceptance control refuse an approval that refers to an older version.
+4. List protected areas and name the authorized decision maker.
 5. Keep review reports. Use the [review report template](../06-templates/review-report.md).
 
-## Cost
+## Cost and business value
 
-Independent review consumes time and effort. Group related work when appropriate, while preserving clear acceptance criteria and accountability.
-
-## Why it matters to a business
-
-This is segregation of duties applied to AI output. The goal is to ensure what is accepted is exactly what was examined. Technical enforcement and testing are required; a reviewer can still miss defects.
+Independent review consumes time and effort. Group related work when appropriate, while preserving clear acceptance criteria and accountability. The goal is to ensure what is accepted is exactly what was examined. Technical enforcement and testing are required; a reviewer can still miss defects.
 
 See also [change control](../03-governance/change-control.md).

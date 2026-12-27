@@ -2,13 +2,19 @@
 
 ## Turning AI into reliable operations
 
-I combine industrial engineering, project management and AI implementation to make recurring work more efficient, while keeping decisions, evidence and human accountability clear. My background spans regulated industries, where a convincing answer is never a substitute for a controlled process.
+**AI implementation & workflow automation | Technical program delivery & governance**
+
+I combine industrial engineering, project management, and AI implementation to make recurring work more efficient, while keeping decisions, evidence, and human accountability clear. My background spans regulated industries, where a convincing answer is never a substitute for a controlled process.
+
+Industrial Engineering · Master's in Project Management · Lean Six Sigma Green Belt · Scrum Foundation · English C1.
+
+[Portfolio home](../README.md) · [Technical brief](technical-brief.md) · [GitHub profile](https://github.com/JAlvarado-exe)
 
 ## Business impact
 
 ![21+ hours recovered per week across seven recurring workflows with four departments collaborating, over nine months; author-reported.](../assets/portfolio-impact.svg)
 
-The following outcomes are reported in my career record, anonymized, and not independently audited.
+**Evidence: reported career outcomes.** The following are anonymized and not independently audited.
 
 | Outcome | Scope |
 |---|---|
@@ -17,7 +23,9 @@ The following outcomes are reported in my career record, anonymized, and not ind
 | **4 departments** collaborating | Shared workflows |
 | **20+ users per process** trained or supported | Not necessarily unique users |
 
-[Read the professional case](../05-projects/ai-enabled-process-improvement.md) for the evidence boundary and separate career results.
+**Earlier career results (separate from the AI-enabled workflows):** Transition of a 22-project portfolio to global execution teams; a 45% reduction in complaint closure/reporting time through process optimization and automation.
+
+[Read the professional case](../05-projects/ai-enabled-process-improvement.md) for scope and measurement boundaries.
 
 ## What I bring to an organization
 
@@ -27,26 +35,25 @@ The following outcomes are reported in my career record, anonymized, and not ind
 - Coordinate cross-functional delivery, documentation, training and adoption.
 - Measure outcomes, exceptions and the cost of quality.
 
-Industrial Engineering · Master's in Project Management · Lean Six Sigma Green Belt · Scrum Foundation · English C1.
-
 ## Explore the work
 
-| Evidence | Case | Status |
-|---|---|---|
-| Public technical evidence | [Skills Orchestrator](../05-projects/skills-orchestrator.md) | Open-source project; reproducible synthetic tests and limitations |
-| Internal operational measurement | [Evidence-gated research](../05-projects/evidence-gated-research.md) | Scheduled workflow, audit findings, correction proposed |
-| Experimental evaluation | [Role examinations](../04-evaluation/role-examinations.md) | Simulated cases, not production |
+| Business question | Evidence to inspect |
+|---|---|
+| Can this approach recover capacity? | [AI-enabled process improvement](../05-projects/ai-enabled-process-improvement.md) — reported career outcomes |
+| Can the implementation be tested? | [Skills Orchestrator](../05-projects/skills-orchestrator.md) — public synthetic evidence |
+| Can failed checks improve the process? | [Evidence-gated research](../05-projects/evidence-gated-research.md) — internal observation; follow-up impact unverified |
+| How would I evaluate an agent? | [Role examinations](../04-evaluation/role-examinations.md) — general method with fictional examples |
 
 ## How the method reduces risk
 
 | Risk | Control |
 |---|---|
-| An agent reports that work is finished | Deterministic checks and an independent probe |
+| An agent reports that work is finished | Tests, evidence checks, and an independent probe |
 | A measurement is wrong | Examine the test, baseline and answer key |
 | Cost grows faster than value | Measure effort and set a stop rule |
 | A decision is consequential | Human approval tied to the exact change |
 | A workflow fails | Record the cause; turn it into a control and test |
 
-[Technical brief](technical-brief.md) · [Metrics and limitations](../07-metrics/README.md) · [GitHub profile](https://github.com/JAlvarado-exe)
+I direct and review independent AI-assisted projects; agents contribute substantially to implementation and documentation. The [technical brief](technical-brief.md#responsibility-and-authority) explains who owns each decision.
 
-AI agents contribute substantially to project code and documentation; I define the objectives, system design, acceptance criteria and review. Private prototype data has not been made public. Neither the professional self-reports nor simulated results establish independent business ROI.
+[Metrics and limitations](../07-metrics/README.md) · [GitHub profile](https://github.com/JAlvarado-exe)

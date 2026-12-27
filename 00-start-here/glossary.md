@@ -17,7 +17,8 @@ The terms used in this portfolio, in plain words.
 | Scripted player | Plain code that plays a role in a fixed way, so its correct score is known |
 | Facts register | A list of agreed terms kept by ordinary code, so that no model has to remember them |
 | Serious fault | A high-consequence error, such as an unauthorized release of information or funds. |
-| Calibration | Whether a model that says "90 % sure" is right 90 % of the time |
+| Verification layers | Deterministic tests, evidence and claim checks, and independent review before an authorized decision. |
+| Calibration | Whether a model that says "90% sure" is right 90% of the time |
 | Decision record | A short document: what was decided, why, and what else was considered |
 
 Back to the [start](../README.md).

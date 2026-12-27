@@ -10,10 +10,10 @@ Asking a person to approve everything wastes the person. Asking for nothing invi
 
 | Level | Actions | Who approves |
 |---|---|---|
-| 1. Read | Search, open, summarise | No approval needed within the data rules |
+| 1. Read | Search, open, summarize | No approval needed within the data rules |
 | 2. Reversible work | Write and test on a branch | The agent, within its specification |
-| 3. Move, delete or merge | Changes that affect shared work | A stronger reviewer |
-| 4. Critical | Money, publishing, contracts, deletion that cannot be recovered | Only the person |
+| 3. Move, recoverable delete or merge | Changes that affect shared work, not public publication or critical actions | Independent reviewer plus the explicitly authorized decision maker |
+| 4. Critical | Money, publishing (including public repository changes), contracts, deletion that cannot be recovered | Explicit approval by the authorized person |
 
 ```mermaid
 flowchart TD
@@ -22,7 +22,7 @@ flowchart TD
     B -->|no| C{"Money, publishing, contract or unrecoverable deletion?"}
     C -->|yes| L4["Level 4: person only"]
     C -->|no| D{"Affects shared work: move, delete, merge?"}
-    D -->|yes| L3["Level 3: stronger reviewer"]
+    D -->|yes| L3["Level 3: review and authorized decision"]
     D -->|no| L2["Level 2: proceed on a branch"]
 ```
 

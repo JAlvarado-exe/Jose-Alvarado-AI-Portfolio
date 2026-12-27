@@ -14,21 +14,23 @@ AI agents contribute substantially to implementation. My focus is the design and
 flowchart TD
     A["Define the success test"] --> B["Route: model and effort"]
     B --> C["Execute from a written specification"]
-    C --> D["Verify in three layers"]
-    D -->|pass| E["Independent review of the exact version"]
-    D -->|fail| F["Classify the failure"]
+    C --> D["Verify: deterministic, evidence, independent"]
+    D -->|satisfied| G["Authorized decision"]
+    D -->|blocked| F["Classify the failure"]
     F --> B
-    E --> G["Authorized acceptance"]
     F --> H["Record a lesson"]
+    G --> H
     H --> A
 ```
+
+The [three verification layers](staged-workflow.md#three-verification-layers) precede the authorized decision. Independence, acceptance, and approval are distinct.
 
 ## The methods
 
 | Method | Question it answers | Page |
 |---|---|---|
 | Staged workflow | How is each task run and checked? | [staged-workflow.md](staged-workflow.md) |
-| Agent mailbox | How do two AI systems work together without a human messenger? | [agent-mailbox.md](agent-mailbox.md) |
+| Agent handoff (mailbox) | How do two AI systems exchange work with a traceable record? | [agent-mailbox.md](agent-mailbox.md) |
 | Independent review | Who checks work that the author cannot judge? | [independent-review.md](independent-review.md) |
 | Lessons loop | How does a failure become a permanent control? | [lessons-loop.md](lessons-loop.md) |
 
@@ -48,7 +50,7 @@ The background is industrial engineering and project management in regulated ind
 - [Governance](../03-governance/README.md): authority, data, change control and evidence.
 - [Evaluation](../04-evaluation/README.md): how models are examined before they get a role.
 - [Templates](../06-templates/README.md): documents to copy.
-- [Metrics](../07-metrics/README.md): every number, its date and its limit.
+- [Metrics](../07-metrics/README.md): evidence sources, scope and limitations.
 
 ## Limits
 

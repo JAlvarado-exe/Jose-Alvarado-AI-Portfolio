@@ -42,7 +42,7 @@ flowchart TD
 | Owner | Critical decisions; accountable for the result |
 | Orchestrator | Splits work, sets limits, checks evidence |
 | Executor | Does the task within the specification |
-| Reviewer | Examines work it did not write |
+| Reviewer | Examines work it did not write and recommends the next step; cannot grant critical-action authority |
 
 ## Start small
 

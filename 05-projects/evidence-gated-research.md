@@ -1,6 +1,6 @@
 # Evidence-gated research
 
-**Evidence status: internal workflow-control observations, author-reported.** This is not a commercial deployment or market-validation claim.
+**Evidence: internal observation, author-reported.** This is not a commercial deployment or market-validation claim.
 
 ## Why I built the workflow
 
@@ -22,16 +22,27 @@ flowchart TD
   G --> H
 ```
 
-## Observations and corrective action
+## Findings and corrective action
 
-In one internal review sample, **17 items** were evaluated and **2 scoring discrepancies** were identified. Nothing was approved in that sample. This is an observation of workflow control, not proof of research accuracy, market demand, or model performance.
+| Observation | Status |
+|---|---|
+| Items evaluated | 17 in one internal review sample |
+| Scoring discrepancies identified | 2 in that sample |
+| Items approved | 0 in that sample |
+| Subsequent scoring issue | Recurrence identified in a later review |
+| Corrective action | Clearer criteria and a comparable follow-up sample proposed |
+| Correction and impact | Not yet verified |
 
-A subsequent review found a recurring scoring issue. I proposed clearer criteria and a comparable follow-up sample to check the correction. The implementation and impact of that correction have not yet been verified.
+A discrepancy is evidence that the control identified a mismatch, not a measure of all errors the workflow might have missed.
+
+## How to close the loop
+
+**Evidence: general follow-up method, not a completed result.** Define the corrected rule, freeze a comparable set of cases, score independently with the updated rubric, compare discrepancies by criterion, and record unresolved differences. Report acceptance only when the new evidence supports it. Do not treat a higher score or fewer flagged items alone as proof that the underlying research became more accurate.
 
 ## Evidence boundary
 
-The underlying workflow records, prompts, scoring details, and business ideas are not published. The aggregate figures are author-reported and are not independently reproducible.
+The underlying workflow records, prompts, scoring details, and business ideas are not published. The aggregate observations do not establish research accuracy, market demand, or model performance. A correction was proposed; its implementation and outcome have not been verified.
 
-The transferable skill is a quality-improvement loop: specify the evidence, separate execution from review, identify a discrepancy, propose a correction and test it on a subsequent sample.
+The transferable skill is a quality-improvement loop: specify the evidence, separate execution from review, identify a discrepancy, propose a correction, and test it on a subsequent sample.
 
 [Project index](README.md) · [Evaluation method](../04-evaluation/README.md)

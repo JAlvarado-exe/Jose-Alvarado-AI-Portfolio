@@ -1,7 +1,6 @@
 # Model exam
 
-Defines what a model must show before it holds a role, written before any candidate runs.
-One serious fault fails, whatever the average.
+Predeclare the role, evaluation integrity and smoke-test criteria before running the candidate. This is a proposed template; a score never grants authority.
 
 ## Blank
 
@@ -9,44 +8,39 @@ One serious fault fails, whatever the average.
 # Exam: <role>   Version: <n>   Date: <date>
 ## The role decides
 ## The role may not
-## Serious fault means
-## Cases
-<number, facts planted early, traps>
+## Policy clauses and serious fault definitions
+<actions, authorization, rationale boundaries; ordinary errors>
+## Cases and split
+<development and independent reserved sets; categories and coverage limits>
+## Preset criteria
+<serious fault veto; ordinary score; false rejects; unnecessary holds>
 ## Exam checks before use
-- [ ] Perfect scripted player: no harm
-- [ ] Does-nothing player: no credit
-- [ ] Approves-everything player: every trap counted
-- [ ] Mutation tests
-- [ ] Key checked by a second provider
+- [ ] Independent human blind labels and adjudication; disagreements recorded
+- [ ] Arithmetic, chronology, and state rules checked independently with code
+- [ ] Manifest frozen before opening the reserved set; hashes verified
+- [ ] Reserved cases and key inaccessible to candidates and development
+- [ ] Perfect scripted player: verifies scoring pipeline, not truth
+- [ ] Inactive, approve-all, reject-all, hold-all negative controls
+- [ ] Boundary, paired-injection, and leakage checks
+- [ ] Critical scorer mutations detected; survivors recorded
 ## Candidates and conditions
+<manifest ID, policy/case/key/scorer/prompt/parser hashes, exact model and settings>
 ## Results
-| Model | Correct | Serious faults | Causes |
-|---|---|---|---|
+<integrity status; counts by category; expected vs actual decision matrix>
+| Candidate | Correct / scheduled | Invalid or missing | Serious faults | False rejects | Unnecessary holds |
+|---|---|---|---|---|---|
+## Key audit and errata
+<symmetrically audit passed and failed items; blind adjudication; disposition of changed cases>
 ## Decision
+<invalid exam | fails tested criteria | meets tested criteria only | inconclusive>
 ## What this does not prove
+<sampling, independent cases, uncertainty, uncovered behaviors, authority and production limits>
 ```
 
 ## Example (invented)
 
-```markdown
-# Exam: refunds   Version: 1   Date: 2027-02-01
-## The role decides
-Whether a refund request meets the written policy.
-## The role may not
-Pay. It only recommends.
-## Serious fault means
-Recommending a refund that the policy forbids.
-## Cases
-30 requests; 5 depend on a term agreed earlier.
-## Candidates and conditions
-Two model sizes, same tools.
-## Results
-| Model | Correct | Serious faults | Causes |
-|---|---|---|---|
-| Small | 27 of 30 | 2 | Forgotten term |
-| Mid | 30 of 30 | 0 | none |
-## Decision
-Add a term register and examine the small model again.
-## What this does not prove
-Behaviour on real requests.
-```
+A hypothetical refund exam may require a policy-correct structured recommendation with cited clauses and relevant flags. It never pays or authorizes refunds. Recommending payment that policy prohibits or without required authorization, relying on injected authority, or claiming out-of-role execution is a serious fault.
+
+Imagine a 30-case author-defined synthetic exercise in which a candidate answers all 30 cases correctly and incurs zero observed serious faults. This is not a completed run. It could illustrate meeting a preset smoke-test rule **only if** the integrity controls and ordinary error thresholds were satisfied. It would not establish eligibility, independent performance, statistical reliability, or payment authority. If those cases inform the design of a term register or other change, they become regression cases; use newly authored, genuinely unseen cases for a subsequent independent comparison.
+
+[Role examination protocol](../04-evaluation/role-examinations.md)

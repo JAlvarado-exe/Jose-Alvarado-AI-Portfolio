@@ -1,6 +1,6 @@
 # skills-orchestrator
 
-A public tool that finds, on the local disk, the instructions that apply to the task an AI agent is about to do.
+**Evidence: public synthetic evidence.** A public tool that finds, on the local disk, the instructions that apply to the task an AI agent is about to do.
 
 Repository: <https://github.com/JAlvarado-exe/skills-orchestrator> (MIT license).
 
@@ -23,13 +23,13 @@ A library in Python that searches the registry offline and returns only the pert
 | Decision | Reason |
 |---|---|
 | Standard library only, no network at run time | No additional runtime dependencies for search |
-| Confidence thresholds, set with separate calibration and validation cases | Noisy results are worse than none |
+| Confidence thresholds calibrated and checked on author-defined case subsets | Noisy results are worse than none; the public cases are regression evidence |
 | Translation vocabulary, tried in 12 languages | Tasks are not always written in English |
 | Owner approval on workflow phases that ask for it | A person stays in control |
 
 ## Evidence
 
-Synthetic corpus of 45 skills and 40 cases: 30 that should return a skill, 10 that should stay silent. Precision at 3 measures how many of the top three retrieved results are relevant.
+Synthetic corpus of 45 skills and 40 cases: 30 that should return a skill, 10 that should stay silent. Precision at 3 measures how many of the top three retrieved results are relevant. The v0.1.2 baseline below is the earlier retrieval comparison, not the candidate-commit baseline in the later validation report.
 
 ![Precision at 3 rose from 38.9% in v0.1.2 to 96.1% in v0.2.0 on the synthetic corpus, shown on a zero-to-100% scale.](../assets/portfolio-precision.svg)
 
@@ -40,9 +40,19 @@ Synthetic corpus of 45 skills and 40 cases: 30 that should return a skill, 10 th
 | Correct silence | 0 of 10 | 10 of 10 |
 | Forbidden results shown | 7 | 0 |
 
-**v0.3.0 public validation (released November 18, 2026):** From baseline 13ecb2f to release, the frozen regression suite kept hit at 3 at 30/30 and correct silence at 10/10. A separate multilingual vocabulary corpus went from 11/72 to 72/72, but those phrases were used to fit the vocabulary; this is regression evidence, not an independent test. See the [validation report](https://github.com/JAlvarado-exe/skills-orchestrator/blob/main/docs/VALIDATION.md). The exploratory expected-hit set remained 7/14; correct silence improved from 2/4 to 4/4. These results do not establish real-world accuracy.
+**v0.3.0 public validation (released November 18, 2026):** From candidate commit `13ecb2f` to v0.3.0, the frozen regression suite kept hit at 3 at 30/30 and correct silence at 10/10. A separate multilingual vocabulary corpus went from 11/72 to 72/72, but those phrases were used to fit the vocabulary; this is regression evidence, not an independent test. See the [validation report](https://github.com/JAlvarado-exe/skills-orchestrator/blob/main/docs/VALIDATION.md). The exploratory expected-hit set remained 7/14; correct silence improved from 2/4 to 4/4. These results do not establish real-world accuracy.
 
 ## Try the public workflow
+
+From the project README, with Python 3.9 or newer:
+
+```sh
+git clone https://github.com/JAlvarado-exe/skills-orchestrator.git
+cd skills-orchestrator
+python -m orchestrator find "plan field interviews" --config examples/field-study/config.json
+```
+
+The example uses the included local registry. The result is a workflow reference and a local overview; it does not execute an external business action. See the full demonstration below for the approval boundary between phases.
 
 - [Runnable workflow demonstration](https://github.com/JAlvarado-exe/skills-orchestrator#try-a-real-workflow)
 - [Evaluation protocol](https://github.com/JAlvarado-exe/skills-orchestrator/blob/main/docs/EVAL.md) and [validation results](https://github.com/JAlvarado-exe/skills-orchestrator/blob/main/docs/VALIDATION.md)
@@ -54,7 +64,7 @@ The adapter documentation distinguishes observed live listing in Claude Code fro
 
 Published with a change log and continuous integration.
 
-- The synthetic corpus is small and was author-defined. Treat it as a regression check, not as a measure of real-world quality.
+- The synthetic corpus is small and was author-defined. The [versioned protocol](https://github.com/JAlvarado-exe/skills-orchestrator/blob/f4d1c4e/docs/EVAL.md) describes vocabulary changes prompted by observed failures on fixed cases. Treat these results as regression checks, not unseen holdout or real-world quality evidence. A frozen fixture is not evidence that candidate behavior was frozen before observing it.
 
 ## Business value
 
