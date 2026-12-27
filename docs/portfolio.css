@@ -66,6 +66,7 @@ nav a:hover { text-decoration: underline; }
 .section-heading p { max-width: 31em; color: var(--muted); font-size: 1.1rem; margin-bottom: .12rem; }
 .period { color: var(--teal); }
 .impact-grid, .evidence-grid, .method-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1rem, 4.5vw, 3rem); align-items: start; }
+.second-project { margin-top: 2.5rem; }
 .detail-panel { border-top: 2px solid var(--teal); padding-top: 1.1rem; }
 .detail-panel h3 { margin-block: .65rem .9rem; }
 .detail-panel p:not(.eyebrow):not(.caption) { max-width: 43em; }

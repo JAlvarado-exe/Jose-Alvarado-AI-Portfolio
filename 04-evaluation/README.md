@@ -39,6 +39,7 @@ This illustrates a proposed evaluation process, not a documented completed model
 | Page | What it covers |
 |---|---|
 | [Role examinations](role-examinations.md) | Proposed protocol: key independence, integrity, negative controls, and limits |
+| [Role Exam Harness](../05-projects/role-exam-harness.md) | Runnable synthetic implementation of selected controls; not a completed model exam |
 | [Model exam template](../06-templates/model-exam.md) | Predeclared criteria, run conditions, and report structure |
 
 ## Principles

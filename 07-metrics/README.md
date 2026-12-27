@@ -31,6 +31,20 @@ The earlier v0.1.2 → v0.2.0 comparison and the later candidate-commit → v0.3
 
 [Public validation report](https://github.com/JAlvarado-exe/skills-orchestrator/blob/f4d1c4e/docs/VALIDATION.md) · [Evaluation protocol](https://github.com/JAlvarado-exe/skills-orchestrator/blob/f4d1c4e/docs/EVAL.md)
 
+## Public synthetic evidence: Role Exam Harness
+
+Recorded local demonstration: harness 0.2.0, fictional policy R1.1, commit `4a0e76a`, Python 3.12.16. Results reflect scripted controls, not model performance.
+
+| Test | Recorded result | Limitation |
+|---|---|---|
+| Reference exact decisions | 20/20 design; 10/10 reserved | Both sets are authored, visible regression fixtures |
+| Disallowed approve-all recommendations detected | 22/22 | Selected fictional policy, no real refunds |
+| Always-hold and always-deny | Fail ordinary criteria despite zero serious faults | Strict synthetic smoke-test gate |
+| Local suite and selected scorer mutations | 20 tests passed; 9/9 mutations detected | Selected local checks; not exhaustive coverage |
+| Prior-term register ablation, reserved | Reference 10/10 exact, 0 serious faults; without register 5/10 exact, 3 serious faults | Scripted rules and selected cases; no independent model or causal performance claim |
+
+[Case study](../05-projects/role-exam-harness.md) · [Hosted CI for the exact commit](https://github.com/JAlvarado-exe/role-exam-harness/actions/runs/52083060472) · [Versioned results](https://github.com/JAlvarado-exe/role-exam-harness/blob/4a0e76a61a0dca2b7b9f0d21d770891dccb8fe3a/reports/exam.md) · [Design limits](https://github.com/JAlvarado-exe/role-exam-harness/blob/4a0e76a61a0dca2b7b9f0d21d770891dccb8fe3a/EVALUATION-NOTES.md)
+
 ## Internal observation: evidence-gated research
 
 One sample: 17 items reviewed, 2 scoring discrepancies detected and no items approved. These aggregate observations do not establish market demand, commercial deployment or externally audited correctness. A correction was proposed but its effect has not been verified.

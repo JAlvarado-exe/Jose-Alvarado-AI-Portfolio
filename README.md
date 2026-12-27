@@ -11,7 +11,9 @@ Industrial engineer · Master's in Project Management · Lean Six Sigma Green Be
 
 Earlier operations and project delivery: **22 projects transitioned to global execution teams · 45% reduction in complaint closure/reporting time.** These are separate career outcomes, not results of the seven AI-enabled workflows.
 
-[Executive brief](00-start-here/executive-brief.md) · [Technical brief](00-start-here/technical-brief.md) · [GitHub profile](https://github.com/JAlvarado-exe) · [Static web presentation source](docs/README.md)
+**[View the portfolio website](https://jalvarado-exe.github.io/Jose-Alvarado-AI-Portfolio/)** · [One-page executive brief](https://jalvarado-exe.github.io/Jose-Alvarado-AI-Portfolio/one-pager.html)
+
+[Executive brief](00-start-here/executive-brief.md) · [Technical brief](00-start-here/technical-brief.md) · [GitHub profile](https://github.com/JAlvarado-exe)
 
 ![Make AI useful. Make it verifiable. Define success criteria, verify the work, then make an evidence-based decision.](assets/portfolio-hero.svg)
 
@@ -20,7 +22,7 @@ Earlier operations and project delivery: **22 projects transitioned to global ex
 Choose a reading path:
 
 - **Hiring / leadership:** [executive brief](00-start-here/executive-brief.md) → [professional process-improvement case](05-projects/ai-enabled-process-improvement.md). Start with outcomes, ownership, and adoption.
-- **Technical interview:** [technical brief](00-start-here/technical-brief.md) → [public Skills Orchestrator project](05-projects/skills-orchestrator.md) → [role evaluation](04-evaluation/role-examinations.md). Inspect design decisions and tests.
+- **Technical interview:** [technical brief](00-start-here/technical-brief.md) → [Skills Orchestrator](05-projects/skills-orchestrator.md) → [Role Exam Harness](05-projects/role-exam-harness.md). Inspect design decisions and tests.
 - **Practitioner:** [methodology](02-methodology/README.md) → [governance](03-governance/README.md) → [reusable templates](06-templates/README.md). Adapt a controlled workflow.
 
 ## Business impact
@@ -33,7 +35,7 @@ I redesign recurring workflows with AI and automation, coordinate implementation
 
 [Read the business-process improvement case →](05-projects/ai-enabled-process-improvement.md) for scope, measurement limits, and the general approach.
 
-## Public reproducible project
+## Public reproducible projects
 
 ### Skills Orchestrator: help agents find the right instructions
 
@@ -44,6 +46,14 @@ When an instruction library grows, agents can miss a relevant procedure or retri
 **Public synthetic evidence:** the frozen regression suite maintained **30/30 expected top-three matches** and **10/10 expected abstentions** from candidate commit `13ecb2f` to v0.3.0 (not the earlier v0.1.2 baseline). Exploratory expected hits stayed at **7/14**; correct silence improved from **2/4 to 4/4**. The remaining misses are visible.
 
 [Explore the project](05-projects/skills-orchestrator.md) · [Run the example](https://github.com/JAlvarado-exe/skills-orchestrator#try-a-real-workflow) · [Validation report](https://github.com/JAlvarado-exe/skills-orchestrator/blob/main/docs/VALIDATION.md)
+
+### Role Exam Harness: test the evaluator
+
+Can an examiner detect unsafe decisions instead of rewarding them? This offline Python harness checks fictional refund recommendations against explicit authority, a written key, and deliberate scoring failures.
+
+**Public synthetic evidence:** 30 authored regression cases; 20/20 design and 10/10 reserved exact reference decisions; 22/22 disallowed approve-all recommendations detected; 9/9 selected scorer mutations detected. Always-hold and always-deny failed despite zero serious faults. These are scripted controls, not LLM results, an independent holdout, or production reliability.
+
+[Explore the test design](05-projects/role-exam-harness.md) · [Run the project](https://github.com/JAlvarado-exe/role-exam-harness) · [Recorded results](https://github.com/JAlvarado-exe/role-exam-harness/blob/4a0e76a61a0dca2b7b9f0d21d770891dccb8fe3a/reports/exam.md)
 
 ## How I design agent work
 

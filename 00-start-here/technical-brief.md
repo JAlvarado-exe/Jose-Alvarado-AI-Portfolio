@@ -48,6 +48,7 @@ Roles can be assigned differently by risk and organization. Independence is a pr
 
 - [Professional case](../05-projects/ai-enabled-process-improvement.md): reported career outcomes.
 - [Skills Orchestrator](../05-projects/skills-orchestrator.md): public runnable software and documented synthetic evaluation.
+- [Role Exam Harness](../05-projects/role-exam-harness.md): offline scripted exam, explicit authority limits, evaluator mutation tests, and authored regression results.
 - [Evidence-gated research](../05-projects/evidence-gated-research.md): internal workflow-control observations.
 - [Role examinations](../04-evaluation/role-examinations.md): a method for evaluating agents on fictional tasks.
 

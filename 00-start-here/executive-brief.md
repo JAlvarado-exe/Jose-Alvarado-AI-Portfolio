@@ -42,7 +42,7 @@ Industrial Engineering · Master's in Project Management · Lean Six Sigma Green
 | Can this approach recover capacity? | [AI-enabled process improvement](../05-projects/ai-enabled-process-improvement.md) — reported career outcomes |
 | Can the implementation be tested? | [Skills Orchestrator](../05-projects/skills-orchestrator.md) — public synthetic evidence |
 | Can failed checks improve the process? | [Evidence-gated research](../05-projects/evidence-gated-research.md) — internal observation; follow-up impact unverified |
-| How would I evaluate an agent? | [Role examinations](../04-evaluation/role-examinations.md) — general method with fictional examples |
+| How would I evaluate an examiner? | [Role Exam Harness](../05-projects/role-exam-harness.md) — public scripted controls and synthetic evidence |
 
 ## How the method reduces risk
 
