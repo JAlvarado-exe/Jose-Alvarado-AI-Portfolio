@@ -1,6 +1,6 @@
 # Change control
 
-What you get here: how a change is approved, recorded and protected.
+A change should be approved against the exact artifact that will be released, with its impact recorded.
 
 ## Rules
 
@@ -62,6 +62,6 @@ Urgency is where controls are skipped. Keep the same steps and shorten the queue
 4. Start decision records with the [template](../06-templates/decision-record.md).
 5. Apply the same rules to documents and prompts, not only to code.
 
-## Why it matters to a business
+## Operational implications
 
 The goal is to ensure the approved version is the one accepted. Technical enforcement is required, and a retained record can support incident investigation.

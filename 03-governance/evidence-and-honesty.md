@@ -1,6 +1,6 @@
 # Evidence and honesty
 
-What you get here: rules for telling a claim from evidence, and for publishing limits.
+What makes a claim safe to use in a decision? Evidence must establish the exact behavior or result claimed.
 
 ## Claim against evidence
 
@@ -46,7 +46,8 @@ Labels describe the source and what can be verified. They are categories, not a 
 
 - [Skills Orchestrator](../05-projects/skills-orchestrator.md) provides public reproducible regression tests and exploratory limitations. Synthetic outcomes are not production accuracy.
 - [Business process improvement](../05-projects/ai-enabled-process-improvement.md) describes author-reported career outcomes; private underlying records are not published.
-- [Evidence-gated research](../05-projects/evidence-gated-research.md) describes internal workflow-control observations, not independent validation.
+- [Role Exam Harness](../05-projects/role-exam-harness.md) provides reproducible scripted controls, including 22/22 prohibited approve-all recommendations detected and 9/9 selected scorer mutations detected.
+- [Evidence-gated research](../05-projects/evidence-gated-research.md) is an archived observation with follow-up impact unverified.
 
 Most code and documentation in my independent projects are created with substantial AI assistance under my direction. Test counts, private prototype design and simulated evaluations do not establish production reliability.
 
@@ -58,6 +59,6 @@ Most code and documentation in my independent projects are created with substant
 4. Reward the report that says "I could not verify this".
 5. Use the [review report template](../06-templates/review-report.md).
 
-## Why it matters to a business
+## Operational implications
 
 Decisions are only as good as the claims under them. Marking what is known, guessed or unknown stops a confident summary from becoming an expensive mistake.

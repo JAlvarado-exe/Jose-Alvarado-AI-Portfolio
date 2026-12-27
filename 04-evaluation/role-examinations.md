@@ -5,7 +5,7 @@
 ## Method
 
 1. Define the role, prohibited actions, and policy clauses with stable identifiers.
-2. Write calibration cases, scoring rules, and acceptance criteria. Freeze the candidate, tools, prompt, parser, policy, and scorer before opening separately authored evaluation cases.
+2. Write development cases, scoring rules, and acceptance criteria. Freeze the candidate, tools, prompt, parser, policy, and scorer before opening separately authored evaluation cases.
 3. Have an independent human label and adjudicate the answer key without access to the original key or candidate responses. Check calculations and state transitions with code.
 4. Check exam integrity with negative controls, mutation tests, version hashes, and separation between development and evaluation data.
 5. Run candidates under comparable, recorded conditions. Count every scheduled case, including timeouts, exceptions, and malformed responses.
@@ -60,7 +60,7 @@ Before opening the evaluation set, record a versioned, independently time-stampe
 
 ## Reserved cases versus regression
 
-- Keep development/calibration data separate from independently authored evaluation cases. Freeze candidate behavior and scoring before the latter are made available to the runner.
+- Keep development data separate from independently authored evaluation cases. Freeze candidate behavior and scoring before the latter are made available to the runner.
 - Keep genuinely unseen cases and keys out of public repositories, candidate prompts/examples, development feedback, and any artifact accessible during tuning. Check case-family and near-duplicate overlap using criteria set in advance.
 - After results inform development, the evaluated cases become regression evidence. A public, author-defined, or previously inspected set can be useful for reproducibility, but must not be called an independent unseen holdout.
 - Confirm comparisons or a selected candidate on a fresh reserved set after material changes.
@@ -84,4 +84,4 @@ A paired comparison uses the same cases, candidate and evaluation conditions. Se
 
 A small comparison of these arms can demonstrate the behavior of the specific synthetic rules and cases tested. It does not establish a causal advantage for real models, a population error rate, cost or time savings, or that a larger model is unnecessary. Meaningful statistical comparisons require prospectively defined hypotheses, sufficient independent cases, and suitable sampling.
 
-[Model evaluation template](../06-templates/model-exam.md) · [Public Skills Orchestrator evaluation](https://github.com/JAlvarado-exe/skills-orchestrator/blob/main/docs/VALIDATION.md) · [Evaluation index](README.md)
+[Model evaluation template](../06-templates/model-exam.md) · [Public Skills Orchestrator evaluation](https://github.com/JAlvarado-exe/skills-orchestrator/blob/f4d1c4e/docs/VALIDATION.md) · [Evaluation index](README.md)

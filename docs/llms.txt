@@ -2,28 +2,30 @@
 
 > Professional portfolio covering AI implementation, technical program delivery, process improvement and agent governance. Reported career outcomes, public synthetic evidence, internal workflow-control observations, and fictional demonstrations are distinct evidence categories; limitations are documented.
 
-This optional navigation index points only to selected public GitHub documentation. It is not an independent validation, publication guarantee, endorsement or authorization to access nonpublic material.
+This optional navigation index points to the bilingual public site and selected public GitHub sources. It is not an independent validation, publication guarantee, endorsement or authorization to access nonpublic material.
 
 ## Start here
 
 - [Portfolio website](https://jalvarado-exe.github.io/Jose-Alvarado-AI-Portfolio/): curated public presentation.
+- [Spanish portfolio](https://jalvarado-exe.github.io/Jose-Alvarado-AI-Portfolio/es/): Spanish presentation.
+- [Complete reading bundle](https://jalvarado-exe.github.io/Jose-Alvarado-AI-Portfolio/llms-full.txt): explicit-source English and Spanish Markdown, excluding direct contact details.
 - [One-page executive brief](https://jalvarado-exe.github.io/Jose-Alvarado-AI-Portfolio/one-pager.html): printable overview.
 
 - [Portfolio](https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio): positioning, evidence and reading paths.
 - [Executive brief](https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/00-start-here/executive-brief.md): career impact and adoption.
 - [Technical brief](https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/00-start-here/technical-brief.md): design, verification and trade-offs.
-- [Metrics and evidence boundaries](https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/07-metrics/README.md): scope and limits of claims.
+- [Metrics and evidence boundaries](https://jalvarado-exe.github.io/Jose-Alvarado-AI-Portfolio/metrics.html): scope and limits of claims.
 
 ## Selected evidence
 
-- [AI-enabled process improvement](https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/05-projects/ai-enabled-process-improvement.md): anonymized professional outcomes.
+- [AI-enabled process improvement](https://jalvarado-exe.github.io/Jose-Alvarado-AI-Portfolio/cases/process-improvement.html): anonymized professional outcomes.
 - [Skills Orchestrator](https://github.com/JAlvarado-exe/skills-orchestrator): runnable public project.
-- [Validation report](https://github.com/JAlvarado-exe/skills-orchestrator/blob/main/docs/VALIDATION.md): frozen synthetic regression and exploratory limits.
-- [Evaluation protocol](https://github.com/JAlvarado-exe/skills-orchestrator/blob/main/docs/EVAL.md): evaluation context and methodology.
+- [Validation report](https://github.com/JAlvarado-exe/skills-orchestrator/blob/f4d1c4e/docs/VALIDATION.md): frozen synthetic regression and exploratory limits.
+- [Evaluation protocol](https://github.com/JAlvarado-exe/skills-orchestrator/blob/f4d1c4e/docs/EVAL.md): evaluation context and methodology.
 
 - [Role Exam Harness](https://github.com/JAlvarado-exe/role-exam-harness): offline evaluator with fictional policies, scripted controls, and scorer mutations.
 - [Role Exam Harness recorded results](https://github.com/JAlvarado-exe/role-exam-harness/blob/4a0e76a61a0dca2b7b9f0d21d770891dccb8fe3a/reports/exam.md): versioned synthetic regression results, with no model or production claim.
-- [Role Exam Harness case](https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/05-projects/role-exam-harness.md): design decisions and evidence limits.
+- [Role Exam Harness case](https://jalvarado-exe.github.io/Jose-Alvarado-AI-Portfolio/cases/role-exam-harness.html): design decisions and evidence limits.
 
 ## Methods and reusable resources
 

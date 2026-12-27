@@ -1,6 +1,6 @@
 # Methodology
 
-What you get here: a map of the working methods and how they connect into one flow.
+How can a team move from intent to a result it can accept? This method connects specification, execution, verification and learning.
 
 ## The problem
 
@@ -56,6 +56,6 @@ The background is industrial engineering and project management in regulated ind
 
 These are practical design methods, not a controlled comparison against another team or method. The public examples and reported outcomes have their own evidence boundaries.
 
-## Why it matters to a business
+## Operational implications
 
 Buying AI capacity is easy. Turning it into work that can be trusted takes process: clear acceptance, independent checks and a record of what failed. These pages show that process.

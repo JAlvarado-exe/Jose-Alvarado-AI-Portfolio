@@ -2,6 +2,8 @@
 
 A failure is useful when its cause changes how the next task is performed.
 
+**Evidence: general method.**
+
 ## Method
 
 1. Record the incident and the scope of its impact.

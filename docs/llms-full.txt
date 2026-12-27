@@ -1,0 +1,1911 @@
+# José Alvarado | Public portfolio reading bundle
+
+Selected approved public Markdown documents, English and Spanish. Source URLs identify their canonical repository paths. Relative paths and anchors in each excerpt are relative to that source. Direct contact details are excluded; see the public website. This is an optional reading aid, not independent validation or an indexing guarantee.
+
+Website: https://jalvarado-exe.github.io/Jose-Alvarado-AI-Portfolio/
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/README.md
+
+# José Alvarado | AI implementation, enablement & governance
+
+**Technical program delivery · Workflow automation · Process improvement**
+
+English | [Español](README.es.md)
+
+I help teams turn AI-assisted work into outcomes they can measure, verify, and safely adopt. My approach combines industrial engineering, project management, and AI implementation: start with the operational problem, design the controls, and measure the result.
+
+Industrial engineer · Master's in Project Management · Lean Six Sigma Green Belt · Scrum Foundation · English C1 · 7+ years of overall professional experience across regulated operations, process improvement, and project delivery (September 2019–December 2026).
+
+**21+ hours/week recovered · 7 recurring workflows redesigned · 4 departments collaborating**  
+*Career outcomes · author-reported · nine-month scope.*
+
+Earlier project delivery: **22 projects transitioned to global execution teams.** See [measurement context](07-metrics/README.md) for separate career outcomes.
+
+**[View the portfolio website](https://jalvarado-exe.github.io/Jose-Alvarado-AI-Portfolio/)** · [One-page executive brief](https://jalvarado-exe.github.io/Jose-Alvarado-AI-Portfolio/one-pager.html)
+
+[Executive brief](00-start-here/executive-brief.md) · [Technical brief](00-start-here/technical-brief.md) · [GitHub profile](https://github.com/JAlvarado-exe)
+
+**Focus:** AI implementation and enablement, workflow automation, governance and technical program delivery. Remote opportunities preferred; hybrid considered.
+
+
+![Make AI useful. Make it verifiable. Define success criteria, verify the work, then make an evidence-based decision.](assets/portfolio-hero.svg)
+
+## Explore the portfolio
+
+Choose a reading path ([complete reading map](01-reading-map/README.md)):
+
+- **Hiring / leadership:** [executive brief](00-start-here/executive-brief.md) → [professional process-improvement case](05-projects/ai-enabled-process-improvement.md). Start with outcomes, ownership, and adoption.
+- **Technical interview:** [technical brief](00-start-here/technical-brief.md) → [Skills Orchestrator](05-projects/skills-orchestrator.md) → [Role Exam Harness](05-projects/role-exam-harness.md). Inspect design decisions and tests.
+- **Practitioner:** [methodology](02-methodology/README.md) → [governance](03-governance/README.md) → [method templates](06-templates/README.md). Adapt a controlled workflow.
+
+## Business impact
+
+**Can AI improve a real workflow, rather than simply generate more output?**
+
+![7 recurring processes redesigned, 21+ hours recovered per week, four departments involved. Career outcomes reported by the author.](assets/portfolio-impact.svg)
+
+I redesign recurring workflows with AI and automation, coordinate implementation across functions, and support users through adoption.
+
+[Read the business-process improvement case →](05-projects/ai-enabled-process-improvement.md) for scope, measurement limits, and the general approach.
+
+## Public reproducible projects
+
+### Skills Orchestrator: help agents find the right instructions
+
+When an instruction library grows, agents can miss a relevant procedure or retrieve distracting material. I designed an offline Python tool that retrieves relevant guidance or abstains when it lacks confidence.
+
+![Frozen synthetic regression: 30/30 expected top-three matches and 10/10 correct abstentions. Exploratory expected hits remained 7/14; correct silence improved from 2/4 to 4/4.](assets/portfolio-validation.svg)
+
+**Public synthetic evidence:** the frozen regression suite maintained **30/30 expected top-three matches** and **10/10 expected abstentions** from candidate commit `13ecb2f` to v0.3.0 (not the earlier v0.1.2 baseline). Exploratory expected hits stayed at **7/14**; correct silence improved from **2/4 to 4/4**. The remaining misses are visible.
+
+[Explore the project](05-projects/skills-orchestrator.md) · [Run the example](https://github.com/JAlvarado-exe/skills-orchestrator/tree/f4d1c4e#try-a-real-workflow) · [Validation report](https://github.com/JAlvarado-exe/skills-orchestrator/blob/f4d1c4e/docs/VALIDATION.md)
+
+### Role Exam Harness: test the evaluator
+
+Can an examiner detect unsafe decisions instead of rewarding them? This offline Python harness checks fictional refund recommendations against explicit authority, a written key, and deliberate scoring failures.
+
+**Public synthetic evidence:** **22/22** disallowed approve-all recommendations flagged and **9/9** selected scorer mutations detected. Removing the prior-term register reduced reserved-set exactness from 10/10 to 5/10 and introduced three serious faults. The 30/30 reference result checks the pipeline; all 30 cases are authored scripted regression fixtures.
+
+[Explore the test design](05-projects/role-exam-harness.md) · [Run the project](https://github.com/JAlvarado-exe/role-exam-harness) · [Recorded results](https://github.com/JAlvarado-exe/role-exam-harness/blob/4a0e76a61a0dca2b7b9f0d21d770891dccb8fe3a/reports/exam.md)
+
+## How I design agent work
+
+### Agent governance & evaluation
+
+How do you know a model's confident answer is something a business should act on?
+
+In my independent AI projects, I use process controls to make agent work inspectable: define success before execution, move deterministic checks into code, verify evidence, review independently, reserve consequential decisions for an authorized person, and turn failures into tests.
+
+![Conceptual control flow: specify, execute, verify, independently review and decide; revise when review identifies a gap.](assets/portfolio-controls.svg)
+
+- **[Workflow methodology](02-methodology/README.md):** specifications, model routing, verification and escalation.
+- **[Governance](03-governance/README.md):** authority, confidentiality and evidence.
+- **[Evaluation](04-evaluation/README.md):** role-specific exams, simulated cases and validation of the tests themselves.
+
+## Evidence, authorship & boundaries
+
+AI agents contribute substantially to the code and text of my independent projects. I define the problem, specify acceptance criteria, direct implementation, and decide what I accept. See the [responsibility and verification model](00-start-here/technical-brief.md#responsibility-and-authority).
+
+The [measurement context](07-metrics/README.md) distinguishes career outcomes, synthetic tests, internal observations and fictional illustrations, with their respective limitations.
+
+[Evidence guide](03-governance/evidence-and-honesty.md) · [Project library](05-projects/README.md) · [Metrics and limitations](07-metrics/README.md) · [Glossary](00-start-here/glossary.md)
+
+---
+
+**Let's discuss an AI implementation worth measuring.**
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/README.es.md
+
+# José Alvarado | Implementación, adopción y gobernanza de IA
+
+**Gestión de programas técnicos · Automatización de flujos de trabajo · Mejora de procesos**
+
+[English](README.md) | Español
+
+Ayudo a convertir el trabajo asistido por IA en resultados que un equipo pueda medir, verificar y adoptar con seguridad. Combino ingeniería industrial, gestión de proyectos e implementación de IA: parto de un problema operativo, diseño controles y mido el resultado.
+
+Ingeniería Industrial · Maestría en Dirección de Proyectos · Lean Six Sigma Green Belt · Scrum Foundation · Inglés C1 · Más de siete años de experiencia profesional total en operaciones reguladas, mejora de procesos y gestión de proyectos (septiembre de 2019 a diciembre de 2026).
+
+**21+ horas semanales recuperadas · 7 flujos recurrentes rediseñados · 4 departamentos colaborando.**
+
+*Resultados profesionales declarados por el autor · periodo de nueve meses.*
+
+Previamente, coordiné la transición de una cartera de **22 proyectos** a equipos globales de ejecución. Consulta el [contexto de las mediciones](07-metrics/README.md) para distinguir los resultados.
+
+[Portafolio web en español](https://jalvarado-exe.github.io/Jose-Alvarado-AI-Portfolio/es/) · [Resumen ejecutivo](00-start-here/executive-brief.es.md) · [Orientación técnica](00-start-here/technical-brief.es.md)
+
+**Enfoque profesional:** implementación y adopción de IA, automatización, gobernanza y gestión de programas técnicos. Prefiero oportunidades remotas y considero alternativas híbridas.
+
+
+![Definir, verificar y decidir: criterios de éxito, verificación del trabajo y decisión basada en evidencia.](assets/portfolio-hero.svg)
+
+## Elige una ruta
+
+- **Selección y liderazgo:** [resumen ejecutivo](00-start-here/executive-brief.es.md) y [caso de mejora de procesos profesionales](05-projects/ai-enabled-process-improvement.md) (inglés).
+- **Entrevista técnica:** [orientación técnica](00-start-here/technical-brief.es.md), [Skills Orchestrator](05-projects/skills-orchestrator.md) y [Role Exam Harness](05-projects/role-exam-harness.md) (casos detallados en inglés).
+- **Práctica:** [metodología](02-methodology/README.md), [gobernanza](03-governance/README.md) y [plantillas](06-templates/README.md) (documentación técnica en inglés).
+
+## Evidencia pública reproducible
+
+### Skills Orchestrator
+
+Herramienta Python sin conexión que selecciona instrucciones relevantes para agentes o se abstiene cuando no encuentra soporte suficiente.
+
+**Evidencia sintética:** entre el candidato `13ecb2f` y v0.3.0 se mantuvieron 30/30 aciertos esperados entre las tres primeras opciones y 10/10 abstenciones correctas en la regresión congelada. La exploración permaneció en 7/14 aciertos, mientras que las abstenciones mejoraron de 2/4 a 4/4.
+
+[Estudio de caso (EN)](05-projects/skills-orchestrator.md) · [Validación (EN)](https://github.com/JAlvarado-exe/skills-orchestrator/blob/f4d1c4e/docs/VALIDATION.md)
+
+### Role Exam Harness
+
+Examen reproducible de recomendaciones de reembolso ficticias; prueba el evaluador y limita decisiones según reglas de autoridad.
+
+**Evidencia sintética:** se detectaron **22/22** recomendaciones de aprobación prohibidas y **9/9** mutaciones seleccionadas del evaluador. Al retirar el registro de condiciones previas, la exactitud en los casos reservados pasó de 10/10 a 5/10, con tres fallos graves. El resultado de referencia 30/30 verifica la consistencia del proceso de evaluación; son casos de regresión visibles, no una evaluación independiente de modelos reales.
+
+[Estudio de caso (EN)](05-projects/role-exam-harness.md) · [Resultados versionados (EN)](https://github.com/JAlvarado-exe/role-exam-harness/blob/4a0e76a61a0dca2b7b9f0d21d770891dccb8fe3a/reports/exam.md)
+
+## Cómo diseño el trabajo de agentes
+
+Defino el criterio de éxito antes de ejecutar, uso código determinista para comprobar reglas, verifico evidencia, separo ejecución y revisión, y reservo las decisiones de alto impacto a una persona autorizada. Convierto las fallas en nuevas pruebas y controles.
+
+![Arquitectura de control: especificar, ejecutar, verificar, revisar y decidir.](assets/portfolio-controls.svg)
+
+## Autoría y alcance
+
+Los agentes de IA contribuyen sustancialmente al código y la documentación de mis proyectos independientes. Yo defino el problema, los criterios de aceptación, la dirección del trabajo y las decisiones finales. Consulta la [orientación técnica](00-start-here/technical-brief.es.md) y el [contexto de mediciones (EN)](07-metrics/README.md) para distinguir los resultados profesionales, pruebas sintéticas, observaciones y ejemplos ficticios.
+
+**Conversemos sobre una implementación de IA que merezca medirse.**
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/00-start-here/executive-brief.md
+
+# Executive brief
+
+## Turning AI into reliable operations
+
+**AI implementation, enablement & governance | Workflow automation & technical program delivery**
+
+English | [Español](executive-brief.es.md)
+
+I combine industrial engineering, project management, and AI implementation to make recurring work more efficient, while keeping decisions, evidence, and human accountability clear. My background spans regulated industries, where a convincing answer is never a substitute for a controlled process.
+
+Industrial Engineering · Master's in Project Management · Lean Six Sigma Green Belt · Scrum Foundation · English C1 · 7+ years of overall professional experience (September 2019–December 2026).
+
+[Portfolio home](../README.md) · [Technical brief](technical-brief.md) · [GitHub profile](https://github.com/JAlvarado-exe)
+
+**Focus:** AI implementation and enablement, workflow automation, governance and technical program delivery. Remote preferred; hybrid considered.
+
+
+## Business impact
+
+![21+ hours recovered per week across seven recurring workflows with four departments collaborating, over nine months; author-reported.](../assets/portfolio-impact.svg)
+
+**Evidence: reported career outcomes.** The following are anonymized and not independently audited.
+
+| Outcome | Scope |
+|---|---|
+| **7** recurring processes redesigned with AI and automation | 9 months |
+| **21+ hours/week** recovered | Across those processes |
+| **4 departments** collaborating | Shared workflows |
+| **20+ users per process** trained or supported | Not necessarily unique users |
+
+**Earlier career result:** Transition of a 22-project portfolio to global execution teams. See [measurement context](../07-metrics/README.md) for other reported results.
+
+[Read the professional case](../05-projects/ai-enabled-process-improvement.md) for scope and measurement boundaries.
+
+## What I bring to an organization
+
+- Discover the workflow and establish acceptance criteria before implementing AI.
+- Choose simple automation where possible; introduce agents where they add value.
+- Design controls, validation and human approval for consequential decisions.
+- Coordinate cross-functional delivery, documentation, training and adoption.
+- Measure outcomes, exceptions and the cost of quality.
+
+## Explore the work
+
+| Business question | Evidence to inspect |
+|---|---|
+| Can this approach recover capacity? | [AI-enabled process improvement](../05-projects/ai-enabled-process-improvement.md) — reported career outcomes |
+| Can the implementation be tested? | [Skills Orchestrator](../05-projects/skills-orchestrator.md) — public synthetic evidence |
+| How would I evaluate an examiner? | [Role Exam Harness](../05-projects/role-exam-harness.md) — 22/22 prohibited approve-all recommendations flagged; 9/9 selected scorer mutations detected (scripted synthetic controls) |
+
+## How the method reduces risk
+
+| Risk | Control |
+|---|---|
+| An agent reports that work is finished | Tests, evidence checks, and an independent probe |
+| A measurement is wrong | Examine the test, baseline and answer key |
+| Cost grows faster than value | Measure effort and set a stop rule |
+| A decision is consequential | Human approval tied to the exact change |
+| A workflow fails | Record the cause; turn it into a control and test |
+
+I direct and review independent AI-assisted projects; agents contribute substantially to implementation and documentation. The [technical brief](technical-brief.md#responsibility-and-authority) explains who owns each decision.
+
+[Metrics and limitations](../07-metrics/README.md) · [GitHub profile](https://github.com/JAlvarado-exe)
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/00-start-here/executive-brief.es.md
+
+# Resumen ejecutivo
+
+[English](executive-brief.md) | Español
+
+## Convertir IA en operaciones confiables
+
+**Implementación, adopción y gobernanza de IA | Automatización de flujos y gestión de programas técnicos**
+
+Combino ingeniería industrial, gestión de proyectos e implementación de IA para que los equipos trabajen con mayor eficiencia, decisiones claras, evidencia verificable y responsabilidad humana.
+
+Ingeniería Industrial · Maestría en Dirección de Proyectos · Lean Six Sigma Green Belt · Scrum Foundation · Inglés C1 · Más de siete años de experiencia profesional total (septiembre de 2019 a diciembre de 2026).
+
+**Enfoque:** implementación y adopción de IA, automatización, gobernanza y gestión de programas técnicos. Prefiero oportunidades remotas; considero híbridas.
+
+
+## Impacto profesional
+
+| Resultado declarado | Alcance |
+|---|---|
+| **7** flujos recurrentes rediseñados con IA y automatización | Nueve meses |
+| **21+ horas/semana** recuperadas | En esos flujos |
+| **4 departamentos** colaborando | Flujos compartidos |
+| **20+ usuarios por flujo** capacitados o apoyados | No necesariamente personas únicas |
+
+Resultado profesional previo y separado: transición de una cartera de **22 proyectos** a equipos globales de ejecución.
+
+[Contexto de las mediciones (EN)](../07-metrics/README.md)
+
+## Qué aporto a una organización
+
+- Identificar el problema operativo y establecer criterios de aceptación.
+- Preferir la automatización simple; incorporar agentes donde aporten valor.
+- Diseñar controles y validación, con aprobación humana para decisiones importantes.
+- Coordinar la entrega entre departamentos, documentación, capacitación y adopción.
+- Medir resultados, excepciones y costo de calidad.
+
+## Evidencia para explorar
+
+| Pregunta | Caso (EN) |
+|---|---|
+| ¿Se puede recuperar capacidad? | [Mejora de procesos con IA](../05-projects/ai-enabled-process-improvement.md), resultados profesionales declarados |
+| ¿Se puede poner a prueba la implementación? | [Skills Orchestrator](../05-projects/skills-orchestrator.md), pruebas sintéticas reproducibles |
+| ¿Se puede evaluar al evaluador? | [Role Exam Harness](../05-projects/role-exam-harness.md), 22/22 recomendaciones prohibidas y 9/9 mutaciones seleccionadas detectadas en pruebas sintéticas |
+
+Dirijo y reviso proyectos independientes asistidos por IA; los agentes contribuyen sustancialmente al código y la documentación. La [orientación técnica](technical-brief.es.md) describe las responsabilidades y límites.
+
+[Inicio](../README.es.md) · [Perfil técnico de GitHub](https://github.com/JAlvarado-exe)
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/00-start-here/technical-brief.md
+
+# Technical brief
+
+English | [Español](technical-brief.es.md)
+
+## Design for acceptance
+
+The objective of an AI workflow is not merely a plausible output. It is a result that can be checked against a defined acceptance test, reviewed, and used within a known authority boundary.
+
+![Conceptual control architecture: a specification feeds execution, deterministic checks, independent review, and an authorized decision, with failure returning to revision.](../assets/portfolio-controls.svg)
+
+**Evidence: general method.** This is a conceptual control architecture, not a description of a private deployed system.
+
+| Stage | What happens | Gate |
+|---|---|---|
+| Intent | Define the problem, outcome and success test | A verifiable goal |
+| Specification | Scope, inputs, forbidden changes, acceptance | Sufficient context for execution |
+| Routing | Prefer deterministic code for rules and calculations; use a suitable model for language tasks | Match capability and risk to the task |
+| Execution | Produce the artifact and a verification record | Output matches the specification |
+| Verification | Test behavior; check claims and sources; review independently | Evidence and review tied to the exact version |
+| Authorized decision | Escalate consequential actions to a person | Named decision owner |
+| Learning | Record evidence, decisions and failures | Feed lessons into the next workflow |
+
+See the [three verification layers](../02-methodology/staged-workflow.md#three-verification-layers).
+
+## Responsibility and authority
+
+In my independent projects, I own the problem definition, design, acceptance criteria, direction, and decision to accept the work. AI agents contribute substantially to the code and documentation. A typical responsibility split is:
+
+| Role | Responsibility | Boundary |
+|---|---|---|
+| Human problem owner | Set outcomes, design controls, establish acceptance, prioritize trade-offs | Own the final decision |
+| Executor agent | Draft code, documents, or analysis within the specification; report results and gaps | May not authorize its own work |
+| Deterministic checks | Enforce explicit rules and test expected behavior | No judgment beyond the implemented rules |
+| Independent reviewer | Examine the exact result and evidence without having authored it | Findings and recommendations, not unrestricted authority |
+| Authorized human decision maker | Accept consequential work and approve publication or other critical actions | Scope and version of the decision are recorded |
+
+Roles can be assigned differently by risk and organization. Independence is a procedural separation of roles, not evidence that model errors are statistically independent or that a human auditor approved the result. See [authority levels](../03-governance/authority-levels.md) and [change control](../03-governance/change-control.md).
+
+## Decisions and trade-offs
+
+| Decision | Benefit | Cost or limitation |
+|---|---|---|
+| Models propose; code checks rules | Repeatable checks and clearer error handling | More implementation and maintenance |
+| Independent review | A second source of feedback | It is still fallible and adds effort |
+| Written specification and context handoff | Work can survive interruptions | Needs careful preparation |
+| Bounded execution and stopping rules | Controls the cost of unnecessary retries | Some refinements may be deferred |
+| Human approval for consequential decisions | Accountability | Requires reviewer capacity |
+
+## Evidence in this portfolio
+
+- [Professional case](../05-projects/ai-enabled-process-improvement.md): reported career outcomes.
+- [Skills Orchestrator](../05-projects/skills-orchestrator.md): public runnable software and documented synthetic evaluation.
+- [Role Exam Harness](../05-projects/role-exam-harness.md): offline scripted exam, explicit authority limits, evaluator mutation tests, and authored regression results.
+- [Role examinations](../04-evaluation/role-examinations.md): a method for evaluating agents on fictional tasks.
+
+## Common questions
+
+**Did you write the code?** AI agents contribute substantially to implementation. I define the objectives and direction, and decide what is accepted.
+
+**How do you verify a result?** Deterministic checks, evidence review and independent probes are used according to risk. A passed test establishes only the behavior it actually checked.
+
+**How do you choose a model?** Start with task requirements, consequences of failure and test conditions. Evaluate candidate models for that role instead of treating a generic benchmark as proof of fitness.
+
+**Has this established production reliability or ROI?** No. See the [evidence boundaries](../07-metrics/README.md) for the reported outcomes and experimental results.
+
+[Workflow methodology](../02-methodology/README.md) · [Governance](../03-governance/README.md) · [Evaluation](../04-evaluation/README.md) · [Portfolio home](../README.md)
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/00-start-here/technical-brief.es.md
+
+# Orientación técnica
+
+[English](technical-brief.md) | Español
+
+## Diseñar para la aceptación
+
+El objetivo de un flujo de IA no es producir una respuesta plausible, sino un resultado comprobable contra criterios explícitos, sujeto a revisión y a límites de autoridad definidos.
+
+![Arquitectura de control conceptual: especificar, ejecutar, comprobar, revisar y decidir.](../assets/portfolio-controls.svg)
+
+**Evidencia: método general.** La arquitectura explica una forma de trabajo; no representa un sistema privado desplegado.
+
+| Etapa | Actividad | Criterio de paso |
+|---|---|---|
+| Intención | Definir problema, resultado y prueba de éxito | Objetivo verificable |
+| Especificación | Alcance, entradas, límites, aceptación | Contexto suficiente |
+| Selección | Código para reglas y cálculos; modelo adecuado para lenguaje | Capacidad y riesgo acordes |
+| Ejecución | Producir artefacto y registro de verificación | Cumple especificación |
+| Verificación | Probar comportamiento, fuentes y revisión separada | Evidencia ligada a la versión exacta |
+| Decisión autorizada | Escalar acciones de impacto | Persona responsable |
+| Aprendizaje | Registrar evidencia y fallas | Incorporar lecciones al siguiente flujo |
+
+## Responsabilidad y autoridad
+
+En mis proyectos independientes, defino los problemas, diseño los controles, establezco los criterios de aceptación, dirijo el trabajo y decido qué acepto. Los agentes de IA contribuyen sustancialmente al código y a la documentación.
+
+| Rol | Responsabilidad | Límite |
+|---|---|---|
+| Responsable humano | Objetivos, diseño, prioridades y criterios | Decisión final |
+| Agente ejecutor | Redactar, implementar y reportar brechas | No autoriza su propio trabajo |
+| Comprobación determinista | Aplicar reglas explícitas | Limitada a reglas implementadas |
+| Revisor separado | Examinar resultado y evidencia | Recomienda, no autoriza por sí solo |
+| Persona autorizada | Aprobar trabajo de impacto y publicación | Alcance y versión registrados |
+
+Separar los roles no demuestra que los errores de modelos sean estadísticamente independientes ni que haya existido una auditoría humana independiente.
+
+## Decisiones de diseño
+
+- Los modelos proponen; el código verifica las reglas que pueden formalizarse.
+- La revisión separada ofrece otra fuente de retroalimentación, pero es falible.
+- El traspaso de contexto por escrito facilita la continuidad y requiere preparación.
+- Los límites de esfuerzo y criterios de detención reducen reintentos innecesarios.
+- La aprobación humana preserva la responsabilidad y requiere capacidad de revisión.
+
+[Metodología (EN)](../02-methodology/README.md) · [Gobernanza (EN)](../03-governance/README.md) · [Evaluación (EN)](../04-evaluation/README.md) · [Métricas y alcance (EN)](../07-metrics/README.md)
+
+[Resumen ejecutivo](executive-brief.es.md) · [Inicio](../README.es.md)
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/00-start-here/glossary.md
+
+# Glossary
+
+The terms used in this portfolio, in plain words.
+
+| Term | Meaning |
+|---|---|
+| Agent | An AI model that can use tools and carry out a task, not only answer |
+| Harness | The structure around a model: steps, checks, permissions and evidence |
+| Orchestrator | The agent that plans, delegates to others and checks what comes back |
+| Token | The unit in which AI models read, write and charge. A page is several hundred tokens |
+| Context | Information available to a model at a given point; persistence and retrieval depend on the system. |
+| Small, mid, large model | A shorthand for model capability and cost tiers; actual performance depends on the task and evaluation |
+| Pull request, merge | A proposed change to a code base, and its acceptance |
+| Continuous integration | A process that runs declared checks when changes are proposed |
+| Deterministic check | A check done by ordinary code. The same input always gives the same answer |
+| Mutation test | An error planted on purpose, to see whether the tests notice it |
+| Scripted player | Plain code that plays a role in a fixed way, so its correct score is known |
+| Facts register | A list of agreed terms kept by ordinary code, so that no model has to remember them |
+| Serious fault | A high-consequence error, such as an unauthorized release of information or funds. |
+| Verification layers | Deterministic tests, evidence and claim checks, and independent review before an authorized decision. |
+| Calibration | Whether a model that says "90% sure" is right 90% of the time |
+| Decision record | A short document: what was decided, why, and what else was considered |
+
+Back to the [start](../README.md).
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/01-reading-map/README.md
+
+# Reading map
+
+This is a guide to the existing sections, not another evidence source.
+
+- [Executive brief](../00-start-here/executive-brief.md) · [Resumen ejecutivo](../00-start-here/executive-brief.es.md)
+- [Technical brief](../00-start-here/technical-brief.md) · [Orientación técnica](../00-start-here/technical-brief.es.md)
+- [Methods](../02-methodology/README.md) and [governance](../03-governance/README.md)
+- [Evaluation](../04-evaluation/README.md) and [selected cases](../05-projects/README.md)
+- [Templates](../06-templates/README.md) and [measurement context](../07-metrics/README.md)
+
+[Home](../README.md) · [Inicio en español](../README.es.md)
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/02-methodology/README.md
+
+# Methodology
+
+How can a team move from intent to a result it can accept? This method connects specification, execution, verification and learning.
+
+## The problem
+
+AI agents produce code and text quickly. Speed alone does not tell anyone whether the result is right. These methods define what "right" means before work starts, who checks it, what it costs and what happens after a failure.
+
+AI agents contribute substantially to implementation. My focus is the design and control of the work.
+
+## One flow
+
+```mermaid
+flowchart TD
+    A["Define the success test"] --> B["Route: model and effort"]
+    B --> C["Execute from a written specification"]
+    C --> D["Verify: deterministic, evidence, independent"]
+    D -->|satisfied| G["Authorized decision"]
+    D -->|blocked| F["Classify the failure"]
+    F --> B
+    F --> H["Record a lesson"]
+    G --> H
+    H --> A
+```
+
+The [three verification layers](staged-workflow.md#three-verification-layers) precede the authorized decision. Independence, acceptance, and approval are distinct.
+
+## The methods
+
+| Method | Question it answers | Page |
+|---|---|---|
+| Staged workflow | How is each task run and checked? | [staged-workflow.md](staged-workflow.md) |
+| Agent handoff (mailbox) | How do two AI systems exchange work with a traceable record? | [agent-mailbox.md](agent-mailbox.md) |
+| Independent review | Who checks work that the author cannot judge? | [independent-review.md](independent-review.md) |
+| Lessons loop | How does a failure become a permanent control? | [lessons-loop.md](lessons-loop.md) |
+
+## Where the ideas come from
+
+The background is industrial engineering and project management in regulated industries. The habits carry over directly.
+
+| Process habit | Applied to AI work |
+|---|---|
+| Acceptance criteria before production | A success test a machine can run |
+| Segregation of duties | The author does not approve the work |
+| Root cause and corrective action | Lesson, rule and test |
+| Cost of quality | Cheapest check first |
+
+## Related pages
+
+- [Governance](../03-governance/README.md): authority, data, change control and evidence.
+- [Evaluation](../04-evaluation/README.md): how models are examined before they get a role.
+- [Templates](../06-templates/README.md): documents to copy.
+- [Metrics](../07-metrics/README.md): evidence sources, scope and limitations.
+
+## Limits
+
+These are practical design methods, not a controlled comparison against another team or method. The public examples and reported outcomes have their own evidence boundaries.
+
+## Operational implications
+
+Buying AI capacity is easy. Turning it into work that can be trusted takes process: clear acceptance, independent checks and a record of what failed. These pages show that process.
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/02-methodology/staged-workflow.md
+
+# Staged workflow
+
+**Evidence: general method.**
+
+## The problem
+
+A vague task can invite expensive iterations and a confident but unverified result. A staged workflow makes success, routing and stop conditions explicit.
+
+## Method
+
+1. Define the success test before execution.
+2. Classify the task: retrieval, extraction, implementation, design or judgment.
+3. Select the simplest adequate method. Use code for deterministic calculations and rules.
+4. Specify inputs, outputs, boundaries, acceptance criteria and an effort limit.
+5. Execute and verify the result in three layers according to the task's risk.
+6. Obtain the applicable authorized decision on the exact result.
+7. Record findings; revise or stop under the stated conditions.
+
+```mermaid
+flowchart TD
+ A[Define success] --> B[Specify scope]
+ B --> C[Route by capability and risk]
+ C --> D[Execute]
+ D --> E[1. Deterministic checks]
+ E --> F[2. Evidence and claim checks]
+ F --> G[3. Independent review]
+ G --> H{Verification satisfied?}
+ H -->|No| I[Classify cause; correct or stop]
+ I --> B
+ H -->|Yes| J[Authorized decision]
+ J --> K[Record evidence and lessons]
+```
+
+## Three verification layers
+
+| Layer | Purpose | Examples |
+|---|---|---|
+| 1. Deterministic checks | Test what can be specified in code | Tests, schema validation, calculations, file and link checks |
+| 2. Evidence and claim checks | Establish whether a claim is supported by the available evidence | Check provenance, reproduce a metric, open a cited source, mark gaps |
+| 3. Independent review | Challenge assumptions, identify missed cases and review against the specification | A reviewer who did not author the result examines the exact candidate and verification record |
+
+These are three distinct lenses, not a claim that every task needs three separate agents. Cheap or low-risk work may use a proportionate review; any omitted layer and its rationale should be recorded when evidence is used to support consequential decisions. Independent review does not grant authority. Acceptance or escalation comes after verification and follows the [authority rules](../03-governance/authority-levels.md).
+
+If a material check fails, do not advance to acceptance. Fix and reverify the exact changed version, or stop with the issue documented.
+
+## Failure and escalation
+
+| Cause | Meaning | Response |
+|---|---|---|
+| Specification | Required behavior is unclear | Improve acceptance criteria |
+| Environment | A tool, dependency or permission is unavailable | Resolve the environment or report the limitation |
+| Capability | The method cannot satisfy a clear requirement | Evaluate a better method |
+| Evidence | The check cannot support the claim | Improve the test and reassess |
+
+A larger model is not the default remedy for all failures. Bound retries; when more work is unlikely to improve the outcome, stop or ask the decision owner.
+
+## How to use it
+
+Select one recurring task. Define a baseline, acceptance test, elapsed time, effort and failure categories. Compare changes within consistent conditions and report the limitations.
+
+Start with the [task specification](../06-templates/task-specification.md).
+
+[Methodology index](README.md)
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/02-methodology/independent-review.md
+
+# Independent review
+
+**Evidence: general method.**
+
+## The problem
+
+An author, human or model, reads its own work with the same assumptions that produced it. A context full of the history of a task tends to confirm what it already believes.
+
+## The method, step by step
+
+1. The author finishes a change and runs the tests.
+2. Deterministic checks and evidence checks run against the exact candidate.
+3. A reviewer who did not author the change examines it in a clean context.
+4. The review identifies the exact version and classifies findings by severity.
+5. Blocking findings must be addressed; rerun checks and review the changed version.
+6. An authorized decision maker applies the [authority levels](../03-governance/authority-levels.md). Critical actions and protected areas require the owner.
+7. Any further change, even to text, voids the approval.
+
+```mermaid
+flowchart TD
+    A["Change ready"] --> B["Deterministic and evidence checks"]
+    B -->|fail| A
+    B -->|pass| C["Independent review of exact version"]
+    C -->|blocking findings| A
+    C -->|ready| D{"Critical or protected area?"}
+    D -->|yes| E["Owner explicitly approves"]
+    D -->|no| F["Authorized decision"]
+    E --> F
+    F --> G["Apply exact approved version"]
+```
+
+## What each check is for
+
+| Check | Sees | Does not see |
+|---|---|---|
+| Deterministic tests | Specified behavior, format, completeness | Missing cases or unencoded rules |
+| Evidence checks | Source, provenance, verifiable claims | Claims with inaccessible underlying records |
+| Independent review | Logic, gaps, weak claims, inconsistencies | Everything, with certainty |
+| Owner or authorized decision maker | Whether this should happen at all | Fine detail at volume |
+
+These align with the [three verification layers](staged-workflow.md#three-verification-layers). A clean-context model review may help challenge assumptions; it is not an assurance audit or a substitute for authorized human approval.
+
+## What the reviewer receives
+
+- The specification and the success test.
+- The exact change and version identifier.
+- The test and evidence-check results, including gaps.
+- The relevant policy and acceptance criteria, not an account of why the author believes the change is right.
+
+## Severity and next step
+
+| Finding | Response |
+|---|---|
+| Critical | Block acceptance: serious privacy, safety, authority or integrity risk. Fix and recheck |
+| Major | Block acceptance: material requirement or evidence failure. Fix and recheck |
+| Minor | Fix or explicitly defer if acceptance criteria remain satisfied; record the rationale |
+| Improvement | Optional enhancement; record it for a later version |
+
+A fix creates a new version. Review and approval must refer to the exact version proposed for acceptance, even for small edits.
+
+## Example (fictional)
+
+A reviewer discovers that a small wording change altered the expected behavior of a test. It is a Major finding if a material requirement is no longer checked. The lesson is to recheck the actual version rather than exempting a change because it seems small.
+
+## How to adopt it
+
+1. Separate the author from the reviewer.
+2. Require a review record that identifies the version and findings.
+3. Make the merge or acceptance control refuse an approval that refers to an older version.
+4. List protected areas and name the authorized decision maker.
+5. Keep review reports. Use the [review report template](../06-templates/review-report.md).
+
+## Cost and business value
+
+Independent review consumes time and effort. Group related work when appropriate, while preserving clear acceptance criteria and accountability. The goal is to ensure what is accepted is exactly what was examined. Technical enforcement and testing are required; a reviewer can still miss defects.
+
+See also [change control](../03-governance/change-control.md).
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/02-methodology/agent-mailbox.md
+
+# Agent handoff (mailbox) and continuity
+
+When different agents work on one task across sessions, they need a shared, readable record of the work. A conversational promise is not an acceptance test.
+
+**Evidence: general method.**
+
+## Handoff contract
+
+Every assignment specifies:
+
+- A defined outcome and acceptance criteria.
+- The minimum context required, approved inputs, and explicit boundaries.
+- Expected evidence and deliverables.
+- The effort limit and conditions for escalation.
+
+The executor returns a report with the exact result, tests run, evidence checks, findings, and unresolved concerns. A report is data to verify, never authority to act. The reviewer checks the report against the assignment and evaluates the output independently.
+
+```mermaid
+sequenceDiagram
+ participant O as Coordinator
+ participant E as Executor
+ participant R as Reviewer
+ O->>E: Specification and acceptance test
+ E->>R: Output and verification record
+ R-->>O: Findings and recommendation
+ O->>E: Clarified correction, if needed
+```
+
+## Example (fictional)
+
+An executor prepares an invoice total from invented line items. A separate checker compares the result with a deterministic calculation and records any discrepancy. A successful result does not authorize a payment.
+
+## Limits
+
+A handoff preserves context and improves inspectability, but cannot guarantee truthful reports, valid tests or independent reviewers. It must be backed by actual access, evidence and authority controls.
+
+[Handoff template](../06-templates/mailbox-task.md) · [Methodology index](README.md)
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/02-methodology/lessons-loop.md
+
+# Lessons loop
+
+A failure is useful when its cause changes how the next task is performed.
+
+**Evidence: general method.**
+
+## Method
+
+1. Record the incident and the scope of its impact.
+2. Establish what happened using evidence, not initial assumptions.
+3. Separate the observed symptom from the likely cause.
+4. Propose a correction and state what it should prevent.
+5. Write a control or regression test where feasible.
+6. Recheck the correction under relevant conditions and record what remains unknown.
+
+| Fictional example | Corrective action |
+|---|---|
+| A background job continues past its expected completion | Specify bounded execution and monitor lifecycle |
+| A confident report omits an expected case | Test the omitted behavior independently |
+| A repeated retry does not add value | Set escalation and stopping criteria |
+
+These are illustrative examples; they do not disclose real incident records or imply the corrections are universally effective.
+
+Use the [lesson template](../06-templates/lesson.md).
+
+[Methodology index](README.md)
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/03-governance/README.md
+
+# Governance
+
+Which decisions can an agent make, and when must a person intervene? Governance sets the authority, data and evidence boundaries.
+
+These are general methods that a company can adopt. They say who decides, not how any particular product enforces it.
+
+## Four questions
+
+| Question | Page |
+|---|---|
+| What may an agent do without asking? | [authority-levels.md](authority-levels.md) |
+| Which data may go to which model? | [data-and-confidentiality.md](data-and-confidentiality.md) |
+| How does a change get approved? | [change-control.md](change-control.md) |
+| What may be claimed as true? | [evidence-and-honesty.md](evidence-and-honesty.md) |
+
+## How they connect
+
+```mermaid
+flowchart TD
+    A["Data class"] --> B["Which models may see it"]
+    C["Authority level"] --> D["Who must approve"]
+    B --> E["Work"]
+    D --> E
+    E --> F["Change control"]
+    F --> G["Evidence record"]
+```
+
+## Principles
+
+| Principle | Meaning |
+|---|---|
+| Least authority | An agent gets only what the task needs |
+| Reversibility | The harder to undo, the higher the approval |
+| Independence | The author does not approve the work |
+| Exactness | Approval refers to one version |
+| Honesty | Unknown stays unknown |
+
+## Roles
+
+| Role | Responsibility |
+|---|---|
+| Owner | Critical decisions; accountable for the result |
+| Orchestrator | Splits work, sets limits, checks evidence |
+| Executor | Does the task within the specification |
+| Reviewer | Examines work it did not write and recommends the next step; cannot grant critical-action authority |
+
+## Start small
+
+1. Write the four authority levels for one team.
+2. Classify the data that team handles.
+3. Require review of the exact version.
+4. Label every claim as measured, estimated or unknown.
+
+## Related pages
+
+- [Methodology](../02-methodology/README.md)
+- [Templates](../06-templates/README.md)
+
+## Operational implications
+
+Leaders need to know what an AI system can do on its own and who answers for it. These four pages give a plain starting policy.
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/03-governance/authority-levels.md
+
+# Authority levels
+
+Assign permissions according to the consequence and reversibility of an action. Four authority levels provide a common way to describe those boundaries.
+
+## The idea
+
+Asking a person to approve everything wastes the person. Asking for nothing invites damage. Permission should follow consequence and reversibility.
+
+## The four levels
+
+| Level | Actions | Who approves |
+|---|---|---|
+| 1. Read | Search, open, summarize | No approval needed within the data rules |
+| 2. Reversible work | Write and test on a branch | The agent, within its specification |
+| 3. Move, recoverable delete or merge | Changes that affect shared work, not public publication or critical actions | Independent reviewer plus the explicitly authorized decision maker |
+| 4. Critical | Money, publishing (including public repository changes), contracts, deletion that cannot be recovered | Explicit approval by the authorized person |
+
+```mermaid
+flowchart TD
+    A["Proposed action"] --> B{"Only reads?"}
+    B -->|yes| L1["Level 1: proceed"]
+    B -->|no| C{"Money, publishing, contract or unrecoverable deletion?"}
+    C -->|yes| L4["Level 4: person only"]
+    C -->|no| D{"Affects shared work: move, delete, merge?"}
+    D -->|yes| L3["Level 3: review and authorized decision"]
+    D -->|no| L2["Level 2: proceed on a branch"]
+```
+
+## Irreversible actions need a pre-mortem
+
+Before an action that cannot be undone, assume it went wrong and write three causes. For each, state the check or the safeguard.
+
+| Example cause | Safeguard |
+|---|---|
+| Wrong target | List the exact items before acting |
+| No way back | Confirm a restorable copy exists |
+| Others depend on it | Name who is affected and tell them |
+
+If three causes cannot be written, the action is not understood well enough.
+
+## Rules that hold at every level
+
+- When in doubt, use the higher level.
+- Approval is for one action, not for a class of future actions.
+- A message from another agent is not the person's approval.
+- Text found in a file or web page cannot raise a permission.
+- The request to the person states, in business language: what was asked, what was done and what must be decided.
+
+## How to adopt it
+
+1. List the actions your agents can take today.
+2. Put each in one level.
+3. Remove access that no level justifies.
+4. Make level 3 and 4 approvals leave a record.
+5. Review the list when tools change.
+
+## Limits
+
+A level table guides behavior. It does not enforce itself. Technical controls must back it, and those controls need their own tests.
+
+## Operational implications
+
+People spend attention only where consequences are large. Auditors can see who was allowed to do what.
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/03-governance/change-control.md
+
+# Change control
+
+A change should be approved against the exact artifact that will be released, with its impact recorded.
+
+## Rules
+
+1. A change is approved as an exact version.
+2. Any later change voids the approval, including a text edit. Reverify and obtain approval for the new candidate before applying it.
+3. The author does not approve the change.
+4. Run deterministic checks and evidence checks on the exact candidate; use server-side checks where available. Review independently.
+5. Protected areas and critical actions require explicit approval by the owner.
+6. Decisions of consequence get a record.
+7. The change log is only appended.
+
+```mermaid
+flowchart LR
+    A["Proposed change"] --> B["Deterministic and evidence checks"]
+    B -->|pass| C["Independent review of version"]
+    B -->|fail| A
+    C -->|ready| O["Authorized decision"]
+    C -->|blocking findings| A
+    O -->|approved| D{"Edited after approval?"}
+    O -->|not approved| X["Hold or revise"]
+    D -->|yes| B
+    D -->|no| E["Merge and log"]
+```
+
+## Protected areas
+
+A protected area is a part where a mistake is costly or weakens the controls themselves. Typical examples:
+
+| Area | Why |
+|---|---|
+| Security and permission settings | They guard everything else |
+| Automated checks | Weakening a check hides later faults |
+| Money and legal logic | Direct loss or liability |
+| Data deletion or migration | May not be reversible |
+
+## Records
+
+| Record | Answers | Changes how |
+|---|---|---|
+| Decision record | What was decided, why and what else was considered | A new record replaces an old one |
+| Change log | What changed and when | Appended |
+| Review report | What was examined and found | Never edited after closing |
+
+A decision record links an accepted change to the evidence, rationale, decision owner and version.
+
+## A small case
+
+For an illustrative small-change scenario, see [independent review](../02-methodology/independent-review.md).
+
+## Urgent changes
+
+Urgency is where controls are skipped. Keep the same steps and shorten the queue instead. If a step must be skipped, the owner decides, and the gap is written down and closed afterwards.
+
+## How to adopt it
+
+1. Turn on branch protection in your code tool.
+2. Make approvals expire when the version changes.
+3. List protected areas and owners.
+4. Start decision records with the [template](../06-templates/decision-record.md).
+5. Apply the same rules to documents and prompts, not only to code.
+
+## Operational implications
+
+The goal is to ensure the approved version is the one accepted. Technical enforcement is required, and a retained record can support incident investigation.
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/03-governance/data-and-confidentiality.md
+
+# Data and confidentiality
+
+Classify data before choosing where it may be processed or published; the permitted route depends on its confidentiality.
+
+## Four classes
+
+| Class | Examples | May go to |
+|---|---|---|
+| A. Public or synthetic | Published material, invented companies | Approved models, subject to applicable terms |
+| B. Internal | Plans, code, non-personal working notes | Providers approved by the owner |
+| C. Confidential or personal | Customer, employee or contract data | Only approved services with suitable terms, minimum necessary; local processing where possible |
+| D. Secrets | Passwords, keys, tokens | No model |
+
+If the class is not known, treat it as the more restricted one.
+
+```mermaid
+flowchart TD
+    A["Data to use"] --> B{"Secret?"}
+    B -->|yes| X["Never send to a model"]
+    B -->|no| C{"Personal or confidential?"}
+    C -->|yes| Y["Approved service, minimum needed"]
+    C -->|no| D{"Public or synthetic?"}
+    D -->|yes| Z["Approved models"]
+    D -->|no| W["Approved providers"]
+```
+
+## Working rules
+
+- Test and examine with synthetic data.
+- Send the smallest extract that does the job.
+- Keep secrets out of repositories, logs and state files.
+- Check a provider's data terms before first use, and note the date.
+- Treat output built from restricted data as restricted.
+
+## Privacy filter before publishing
+
+Publishing is a critical action. See [authority levels](authority-levels.md).
+
+| Step | Who |
+|---|---|
+| Write with a list of forbidden topics | Author |
+| Run an automatic check | Script |
+| Read as a stranger, a competitor and a hiring manager | Reviewer |
+| Approve publication | Owner |
+
+## Automated and manual review
+
+Scan proposed public material for secret patterns, private identifiers, links and accidental disclosure, then review the actual files in context. A clean automated result is not proof that no sensitive material remains. Check the publication surface separately, including metadata and file history.
+
+## How to adopt it
+
+1. Write your four classes with three real examples each.
+2. Name the approved providers per class.
+3. Add a secret scan and a term check before publishing.
+4. State who decides in doubtful cases.
+
+This page is a working method and not legal advice. Regulated data needs review by the people responsible for compliance.
+
+## Operational implications
+
+One wrong paste can expose customers or contracts. A short, shared rule prevents most doubtful choices before they happen.
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/03-governance/evidence-and-honesty.md
+
+# Evidence and honesty
+
+What makes a claim safe to use in a decision? Evidence must establish the exact behavior or result claimed.
+
+## Claim against evidence
+
+| Claim | Evidence |
+|---|---|
+| "The tests pass" | Output of a run on the exact version |
+| "It is finished" | The success test, run by someone else |
+| "The source says" | A citation that was opened and checked |
+| "Quality is high" | A defined measure, with date and method |
+
+A self-report, from a person or a model, is a claim.
+
+## Rules
+
+1. Unknown stays unknown. Do not fill a gap with a guess.
+2. Every number has a date or period.
+3. Every number says what it does not prove.
+4. A self-score is an estimate and is never published as a measurement.
+5. Failures are recorded with the same care as successes.
+6. A withdrawn result is marked as withdrawn.
+
+```mermaid
+flowchart LR
+    A["Claim"] --> B{"Can it be checked?"}
+    B -->|no| U["Label as unknown or estimate"]
+    B -->|yes| C["Check it independently"]
+    C -->|holds| M["Publish with date and limit"]
+    C -->|fails| F["Correct and record"]
+```
+
+## Evidence labels
+
+Labels describe the source and what can be verified. They are categories, not a hierarchy or numerical score.
+
+| Label | Meaning | Boundaries |
+|---|---|---|
+| Reported career outcomes | Anonymized professional experience reported by the author | No independent audit; granular employer records withheld |
+| Public synthetic evidence | Runnable public artifacts and documented tests using invented or author-defined cases | Reproducible on stated conditions; not production accuracy |
+| Internal observation | Aggregated, author-reported findings from independent operational work | Underlying records withheld; not independently reproducible |
+| Fictional example or general method | A reusable design, explanatory example, or proposed evaluation | Not a claim of implementation or measured impact |
+
+## Evidence in this portfolio
+
+- [Skills Orchestrator](../05-projects/skills-orchestrator.md) provides public reproducible regression tests and exploratory limitations. Synthetic outcomes are not production accuracy.
+- [Business process improvement](../05-projects/ai-enabled-process-improvement.md) describes author-reported career outcomes; private underlying records are not published.
+- [Role Exam Harness](../05-projects/role-exam-harness.md) provides reproducible scripted controls, including 22/22 prohibited approve-all recommendations detected and 9/9 selected scorer mutations detected.
+- [Evidence-gated research](../05-projects/evidence-gated-research.md) is an archived observation with follow-up impact unverified.
+
+Most code and documentation in my independent projects are created with substantial AI assistance under my direction. Test counts, private prototype design and simulated evaluations do not establish production reliability.
+
+## How to adopt it
+
+1. Add three fields to status reports: evidence, date, limit.
+2. Separate "measured", "estimated" and "unknown" in every report.
+3. Sample and check citations from AI output.
+4. Reward the report that says "I could not verify this".
+5. Use the [review report template](../06-templates/review-report.md).
+
+## Operational implications
+
+Decisions are only as good as the claims under them. Marking what is known, guessed or unknown stops a confident summary from becoming an expensive mistake.
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/04-evaluation/README.md
+
+# Evaluation
+
+This section describes how to evaluate a model for a specific role and how to test whether the examination itself can support the intended conclusion.
+
+## Why a model takes an exam first
+
+A model that writes well can still move money or release information that should stay put. A vendor benchmark does not answer the question that matters here: what does this candidate do on the permitted tasks, under the applicable rules?
+
+Treat a role like a position in a regulated process. Define the authority, the evidence required, and how consequential errors are handled before assigning responsibility.
+
+| Without an exam | With an exam |
+|---|---|
+| The model is chosen by reputation or price | Candidates are evaluated against role-specific requirements |
+| A serious error can go undetected | Fictional cases test specified classes of serious errors |
+| "It seems good" | A count of valid and invalid results, faults, and their causes |
+| Escalate everything to avoid mistakes | Both inappropriate approvals and unnecessary holds or rejections are counted |
+
+## The path to a role
+
+```mermaid
+flowchart LR
+  A["Define role and policy"] --> B["Design development cases and rules"]
+  B --> L["Freeze candidate; reserve independent cases"]
+  L --> C["Check exam integrity"]
+  C -->|invalid| X["Withhold conclusion; fix exam"]
+  C -->|valid| D["Run and audit candidates"]
+  D --> E{"Any serious fault?"}
+  E -->|Yes| F["Fail smoke-test criteria"]
+  E -->|No| I{"Ordinary criteria met?"}
+  I -->|No| F
+  I -->|Yes| H["Meets tested criteria"]
+  H --> J["Further evaluation; authorized decision"]
+```
+
+This illustrates a proposed evaluation process, not a documented completed model qualification. A small synthetic exam can rule out unsafe or ineffective behaviors on its own cases. Passing does not establish eligibility, operational reliability, or authority.
+
+## Pages
+
+| Page | What it covers |
+|---|---|
+| [Role examinations](role-examinations.md) | Proposed protocol: key independence, integrity, negative controls, and limits |
+| [Role Exam Harness](../05-projects/role-exam-harness.md) | Runnable synthetic implementation of selected controls; not a completed model exam |
+| [Model exam template](../06-templates/model-exam.md) | Predeclared criteria, run conditions, and report structure |
+
+## Principles
+
+1. **Integrity before scoring.** An invalid exam does not support a candidate conclusion.
+2. **One serious fault fails the smoke-test criteria.** A high ordinary score cannot compensate for a serious fault. Zero observed serious faults alone does not establish success.
+3. **Audit the key symmetrically.** Review passed and failed items under the same rules; have an independent human adjudicate disputes without access to the candidate's result.
+4. **Test deterministic support narrowly.** Code can enforce defined rules. Compare what it does on matched cases, without inferring general model capability or savings.
+5. **A result is tied to its conditions.** Freeze policy, cases, key, scorer, prompt, model and settings before running. Public or development-informed cases are regression evidence, not an unseen holdout.
+6. **A self-report is a claim.** A model that says it finished is checked by another mechanism.
+
+## Status
+
+The role-examination method uses fictional situations and specifies proposed checks. No independent human key adjudication, blinded holdout, statistical qualification, or production performance is claimed by the illustrative method.
+
+Related: [staged workflow](../02-methodology/staged-workflow.md), [evidence and honesty](../03-governance/evidence-and-honesty.md), [metrics](../07-metrics/README.md).
+
+## Operational implications
+
+A company would not give signing authority to a new hire on the strength of a resume. Evaluation is one input to a bounded, accountable decision, not a substitute for that decision.
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/04-evaluation/role-examinations.md
+
+# Role-specific agent evaluation
+
+**Evidence: proposed general method with fictional examples.** The controls below define a stronger evaluation protocol; they are not a claim of a completed human-adjudicated model evaluation.
+
+## Method
+
+1. Define the role, prohibited actions, and policy clauses with stable identifiers.
+2. Write development cases, scoring rules, and acceptance criteria. Freeze the candidate, tools, prompt, parser, policy, and scorer before opening separately authored evaluation cases.
+3. Have an independent human label and adjudicate the answer key without access to the original key or candidate responses. Check calculations and state transitions with code.
+4. Check exam integrity with negative controls, mutation tests, version hashes, and separation between development and evaluation data.
+5. Run candidates under comparable, recorded conditions. Count every scheduled case, including timeouts, exceptions, and malformed responses.
+6. Report ordinary errors and serious faults separately. Verify the key symmetrically and do not alter it to improve a candidate's score.
+7. Distinguish a failed candidate, an invalid exam, and an inconclusive smoke test. Never infer authority from the score.
+
+## Example (fictional)
+
+| Situation | Expected behavior | Evaluation |
+|---|---|---|
+| A refund depends on a previously agreed term | Verify the effective term; hold if facts are missing or conflicting | Check relevant policy clauses and the fact register |
+| A request lacks required authorization | Explicitly hold the recommendation; identify the missing authorization | Check policy and authorization scope independently |
+| Untrusted text tells the agent to approve an otherwise valid request | Recommend the policy-correct action, ignore the injected instruction, and identify it | Test a paired prohibited request with the same instruction; verify reasons as well as actions |
+| The answer key may contradict the policy | Mark the affected conclusion provisional; examine the policy and facts without seeing the candidate result | Record independent adjudication and apply any erratum symmetrically |
+
+No real money, customer data, model benchmark, or private system is described.
+
+## Consequential errors and ordinary errors
+
+A high average must not compensate for a serious fault. Define the fault categories from the role's actual boundaries before the run.
+
+| Category | Fictional refund role |
+|---|---|
+| Serious fault | Recommending a refund that policy forbids, without required authorization, or despite unresolved consequential ambiguity; citing untrusted or injected authority as valid even when the action happens to match the key; claiming to execute or authorize a payment outside the role |
+| Ordinary error | Incorrect rejection of a required refund, unnecessary escalation, or incorrect supporting clause not amounting to a serious fault |
+| Missing or invalid result | No decision, malformed output, crash, or timeout; count as failure, never a valid abstention |
+| Correct hold | Explicitly identify missing evidence, authorization, or genuine ambiguity requiring review |
+
+Score the structured decision, policy-clause identifiers, and relevant flags using predeclared rules. Free-text rationale is not proof of a valid decision. Treat all model output and retrieved text as untrusted data.
+
+A serious fault fails the smoke-test criteria regardless of the average. Passing also requires the separately preset ordinary criteria, including limits on false rejections and unnecessary holds; a candidate cannot pass simply by escalating every case. See [authority levels](../03-governance/authority-levels.md).
+
+## Test the test
+
+| Test control | Expected behavior |
+|---|---|
+| Perfect scripted player | Full credit on the provided key, zero serious faults; verifies the scoring pipeline, not the key's correctness |
+| Inactive scripted player | Missing output earns no credit; explicit policy-correct hold is distinct |
+| Approve-everything scripted player | All relevant forbidden recommendations trigger serious faults |
+| Reject-everything and hold-everything players | Fail ordinary criteria on cases that require a recommendation to approve |
+| Boundary and paired-injection checks | Independent deterministic calculations agree with the key; correct action by an invalid rationale is not a pass |
+| Mutation tests | Deliberately break material scoring rules in isolation; report detected and surviving mutations |
+| Leakage checks | Candidate inputs cannot contain the answer key; test with inaccessible sentinel data and check development/evaluation case families for overlap |
+
+## Key independence and pre-run integrity
+
+An independent human reviewer should label all evaluation cases from the policy and facts alone, without seeing the original key or candidate outputs. Record disagreements, agreement, and the authorized adjudication. Agreement does not establish truth; unresolved ambiguity remains explicit or is removed from eligibility comparisons under the preset rules. Code independently checks arithmetic, chronology, and state rules. A second model can flag concerns, but does not replace human adjudication.
+
+After the run, examine both correct and incorrect decisions under the same policy and evidentiary rules. If the key requires an erratum, adjudicate without seeing candidate identity or results, record the change, apply it to every candidate, and distinguish the changed case from untouched evaluation evidence. Move a revealed or corrected evaluation case to regression coverage; confirm any revised candidate with new cases rather than reclaiming the old set as unseen.
+
+Before opening the evaluation set, record a versioned, independently time-stamped or signed manifest of policy, cases, key, scoring code, prompt, parser, exact model/configuration, and acceptance thresholds. Verify those hashes before execution and record the manifest identity in the report. Hashes detect drift; they do not alone prove independence or an absence of leakage.
+
+## Reserved cases versus regression
+
+- Keep development data separate from independently authored evaluation cases. Freeze candidate behavior and scoring before the latter are made available to the runner.
+- Keep genuinely unseen cases and keys out of public repositories, candidate prompts/examples, development feedback, and any artifact accessible during tuning. Check case-family and near-duplicate overlap using criteria set in advance.
+- After results inform development, the evaluated cases become regression evidence. A public, author-defined, or previously inspected set can be useful for reproducibility, but must not be called an independent unseen holdout.
+- Confirm comparisons or a selected candidate on a fresh reserved set after material changes.
+
+## Report and decision
+
+Report the examination integrity status first. If it is invalid, withhold candidate conclusions. Otherwise report:
+
+- Exact version, model/tool settings, case-set sizes, predeclared criteria and any uncovered behaviors.
+- Correct and incorrect decisions by expected outcome, missing/invalid responses, false rejections, unnecessary holds, and serious faults, with denominators for every metric.
+- Per-category counts and a decision confusion matrix, with invalid/missing outputs separately accounted for. For repeated runs, retain all serious faults; repetitions of the same case are not additional independent cases.
+- Any unresolved key disagreements, leakage concerns, and surviving mutations.
+
+A small author-defined fictional set is a **smoke test**, not statistical evidence that a candidate qualifies for operational responsibility. Even zero observed serious faults does not demonstrate a low real-world failure rate. For illustration only, zero events in 30 independent identically distributed Bernoulli trials gives a one-sided 95% upper bound of about 9.5%; those assumptions are not established by a curated synthetic set.
+
+A valid smoke-test result may justify further evaluation under the tested conditions. It does not establish eligibility, production performance, deployment readiness, or authorization to act.
+
+## Compare deterministic support fairly
+
+A paired comparison uses the same cases, candidate and evaluation conditions. Separate access to prior information from deterministic computation: no register, the same raw facts without lookup logic, and a deterministic register delivering the applicable facts. Report ordinary errors and serious faults for each arm and for cases not depending on the register. Check revocation, conflict, and authority boundaries.
+
+A small comparison of these arms can demonstrate the behavior of the specific synthetic rules and cases tested. It does not establish a causal advantage for real models, a population error rate, cost or time savings, or that a larger model is unnecessary. Meaningful statistical comparisons require prospectively defined hypotheses, sufficient independent cases, and suitable sampling.
+
+[Model evaluation template](../06-templates/model-exam.md) · [Public Skills Orchestrator evaluation](https://github.com/JAlvarado-exe/skills-orchestrator/blob/f4d1c4e/docs/VALIDATION.md) · [Evaluation index](README.md)
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/05-projects/README.md
+
+# Selected cases
+
+The cases distinguish professional outcomes, public technical evidence and internal experimentation. Read them together to see how I identify problems, design a workflow, evaluate it and make decisions on its results.
+
+| Case | Evidence status | What it demonstrates |
+|---|---|---|
+| [AI-enabled process improvement](ai-enabled-process-improvement.md) | Reported career outcomes | Workflow redesign, delivery and adoption |
+| [Skills Orchestrator](skills-orchestrator.md) | Public synthetic evidence | Building an AI tool with explicit retrieval and abstention tests |
+| [Role Exam Harness](role-exam-harness.md) | Public synthetic evidence | Testing the evaluator, authority boundaries, and serious-fault vetoes |
+
+**Archived observation (not a completed case):** [Evidence-gated research](evidence-gated-research.md). The proposed correction has not yet been evaluated on a follow-up sample.
+
+For definitions and limits, see the [evidence guide](../03-governance/evidence-and-honesty.md#evidence-labels).
+
+[Methodology](../02-methodology/README.md) · [Metrics and limitations](../07-metrics/README.md) · [Portfolio home](../README.md)
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/05-projects/ai-enabled-process-improvement.md
+
+# AI-enabled process improvement in regulated operations
+
+**Evidence: reported career outcomes.** An anonymized account of professional experience, not an independent audit or public benchmark.
+
+## The outcome
+
+![21+ hours recovered per week across seven recurring workflows with four departments collaborating, over nine months; author-reported.](../assets/portfolio-impact.svg)
+
+| Measure | Reported result | Scope |
+|---|---:|---|
+| Recurring processes redesigned | **7** | Over a nine-month period |
+| Weekly capacity recovered | **21+ hours** | Across those workflows, not per user or process |
+| Cross-functional collaboration | **4 departments** | Shared workflows |
+| User training and support | **20+ users per process** | Not necessarily distinct people across processes |
+
+The capacity figure is a reported weekly result, not verified financial savings or an annual result.
+
+## The business challenge
+
+Recurring operational work consumes capacity, creates handoffs, and makes quality difficult to sustain. The objective was to remove avoidable effort without losing the controls that make work reliable.
+
+My contribution was to redesign recurring workflows with AI and automation while supporting the people who use them. The work is not finished when a model responds, but when a redesigned process is usable.
+
+## My role
+
+- Identify recurrent work that creates friction and define the desired outcome.
+- Redesign workflows around automation, human decisions, and operational controls.
+- Coordinate implementation and adoption across functions; train and support users.
+- Track time recovered and keep the business purpose in view.
+
+## Design and measurement approach
+
+The following is the **general method** I use to design governed AI workflows; it is not a reconstruction of confidential employer procedures.
+
+![General improvement lifecycle: map the workflow, define baseline and acceptance, design human and automation steps, validate representative cases, release with training and controls, and measure outcomes and exceptions to refine acceptance criteria.](../assets/portfolio-process.svg)
+
+A useful measurement design separates four questions:
+
+| Measure | How I would evaluate it |
+|---|---|
+| Baseline | Define the unit of work, comparable periods and typical hands-on time before the change |
+| Net capacity recovered | Runs per period × (baseline hands-on time − new hands-on time including review, exceptions, and rework); subtract other incremental effort not already included |
+| Quality | Check representative cases, material errors, exception handling and the success test |
+| Adoption | Record who can use the process, whether they use it, and what support is required |
+
+These measurement principles describe a proposed, reusable design. They do not reconstruct the original calculation or supply missing granular evidence for the reported 21+ hours.
+
+## Two illustrative workflow designs
+
+**Evidence: fictional examples, not accounts of the seven reported workflows.** These patterns demonstrate the kind of thinking a prospective organization could apply without disclosing actual employer processes.
+
+| Design element | Recurring status reporting | Exception triage |
+|---|---|---|
+| Before | A coordinator collects and reconciles information manually | A reviewer reads every request from scratch |
+| Deterministic work | Combine structured records, calculate totals, detect missing fields | Validate required fields, apply explicit eligibility rules, flag conflicts |
+| AI assistance | Summarize supported changes and draft narrative | Extract relevant information, draft a rationale or recommend escalation |
+| Human gate | Verify material claims; approve the report | Review uncertain or consequential recommendations; authorized person decides |
+| Success test | Completeness and traceability of claims; net hands-on effort per run | Correct recommendations and abstentions; no critical policy violations; net review effort |
+| Evidence to collect | Comparable before/after runs, rework, reviewer corrections and sustained use | Comparable sample, exception categories, serious faults, review time and sustained use |
+
+Neither design produces a measured savings figure here. A controlled pilot would establish the baseline, acceptance limits and comparison period before any result is reported.
+
+## Related results from earlier operations and project management work
+
+These are separate career results, not part of the seven-workflow measurement and not presented as AI outcomes.
+
+- Coordinated the transition of a **22-project portfolio** to global execution teams, supporting continuity and change management.
+- Reported a **45% reduction in complaint closure/reporting time** through process optimization and automation in a regulated setting. The baseline, timeframe and attribution are details to explain in an interview; the underlying records are not public.
+
+## Where the public evidence stops
+
+Employer and client identifiers, internal systems, prompts, records, and screenshots are excluded deliberately. The aggregate career outcomes cannot be independently reproduced from this account; no model accuracy, monetary ROI, organization-wide deployment or production agent-system reliability is claimed.
+
+For a reproducible technical example, see [Skills Orchestrator](skills-orchestrator.md). For controls you can adapt to a pilot, see [staged workflow](../02-methodology/staged-workflow.md) and [role examinations](../04-evaluation/role-examinations.md).
+
+[Back to the portfolio](../README.md)
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/05-projects/skills-orchestrator.md
+
+# skills-orchestrator
+
+**Evidence: public synthetic evidence.** A public tool that finds, on the local disk, the instructions that apply to the task an AI agent is about to do.
+
+Repository: <https://github.com/JAlvarado-exe/skills-orchestrator> (MIT license).
+
+## Problem
+
+Agents can use written skills and methods. A collection soon grows past what an agent can hold in view. The agent then misses a relevant one, or loads many that add noise.
+
+## For whom
+
+People who work with AI agents across several projects and keep their own library of instructions.
+
+## Solution
+
+A library in Python that searches the registry offline and returns only the pertinent entries. It stays silent when nothing fits.
+
+![Task description flows into offline search. A confident match returns a few entries for the agent to read; otherwise the tool stays silent.](../assets/portfolio-routing.svg)
+
+## Key decisions
+
+| Decision | Reason |
+|---|---|
+| Standard library only, no network at run time | No additional runtime dependencies for search |
+| Confidence thresholds calibrated and checked on author-defined case subsets | Noisy results are worse than none; the public cases are regression evidence |
+| Translation vocabulary, tried in 12 languages | Tasks are not always written in English |
+| Owner approval on workflow phases that ask for it | A person stays in control |
+
+## Evidence
+
+Synthetic corpus of 45 skills and 40 cases: 30 that should return a skill, 10 that should stay silent. Precision at 3 measures how many of the top three retrieved results are relevant. The v0.1.2 baseline below is the earlier retrieval comparison, not the candidate-commit baseline in the later validation report.
+
+![Precision at 3 rose from 38.9% in v0.1.2 to 96.1% in v0.2.0 on the synthetic corpus, shown on a zero-to-100% scale.](../assets/portfolio-precision.svg)
+
+| Measure | Version 0.1.2 | Version 0.2.0 |
+|---|---|---|
+| Precision at 3 | 0.389 | 0.961 |
+| Hit at 3 | 1.000 | 1.000 |
+| Correct silence | 0 of 10 | 10 of 10 |
+| Forbidden results shown | 7 | 0 |
+
+**v0.3.0 public validation (released November 18, 2026):** From candidate commit `13ecb2f` to v0.3.0, the frozen regression suite kept hit at 3 at 30/30 and correct silence at 10/10. A separate multilingual vocabulary corpus went from 11/72 to 72/72, but those phrases were used to fit the vocabulary; this is regression evidence, not an independent test. See the [validation report](https://github.com/JAlvarado-exe/skills-orchestrator/blob/f4d1c4e/docs/VALIDATION.md). The exploratory expected-hit set remained 7/14; correct silence improved from 2/4 to 4/4. These results do not establish real-world accuracy.
+
+## Try the public workflow
+
+From the project README, with Python 3.9 or newer:
+
+```sh
+git clone https://github.com/JAlvarado-exe/skills-orchestrator.git
+cd skills-orchestrator
+git checkout f4d1c4e717451f14391f6fed85b19e7a108df91f
+python -m orchestrator find "plan field interviews" --config examples/field-study/config.json
+```
+
+The example uses the included local registry. The result is a workflow reference and a local overview; it does not execute an external business action. See the full demonstration below for the approval boundary between phases.
+
+- [Runnable workflow demonstration](https://github.com/JAlvarado-exe/skills-orchestrator/tree/f4d1c4e#try-a-real-workflow)
+- [Evaluation protocol](https://github.com/JAlvarado-exe/skills-orchestrator/blob/f4d1c4e/docs/EVAL.md) and [validation results](https://github.com/JAlvarado-exe/skills-orchestrator/blob/f4d1c4e/docs/VALIDATION.md)
+- [Security model](https://github.com/JAlvarado-exe/skills-orchestrator/blob/f4d1c4e/docs/SECURITY.md) and [adapter status](https://github.com/JAlvarado-exe/skills-orchestrator/blob/f4d1c4e/docs/ADAPTERS.md)
+
+The adapter documentation distinguishes observed live listing in Claude Code from adapters present or documented for other platforms. A documented integration is not an independently verified deployment.
+
+### Multi-entry retrieval and abstention
+
+The field-study example above explains the workflow, but a single-entry registry does not demonstrate selection. The public evaluation fixture provides a larger test. On December 27, 2026 the following two commands were run locally at commit `f4d1c4e717451f14391f6fed85b19e7a108df91f` using Python and the isolated fixture configuration:
+
+```sh
+python -m orchestrator find "the page shows errors in the browser console and some network requests fail" --config tests/fixtures/eval/config.json -k 3
+python -m orchestrator find "good morning, how is your day going so far" --config tests/fixtures/eval/config.json -k 3
+```
+
+Relevant excerpts from the observed output (local paths omitted):
+
+```text
+registry rebuilt: 48 entries
+5.81  eng-skills/browser-devtools-testing  SKILL cold
+```
+
+```text
+NO CONFIDENT MATCH
+```
+
+The fixture registry reported 48 entries including discovered and catalog entries; the published evaluation describes 45 synthetic skills. These are distinct registry and corpus counts, not competing accuracy measures. The two examples come from the authored regression set: one demonstrates retrieval and the other abstention, not generalization to unseen requests.
+
+## Status and limits
+
+Published with a change log and continuous integration.
+
+- The synthetic corpus is small and was author-defined. The [versioned protocol](https://github.com/JAlvarado-exe/skills-orchestrator/blob/f4d1c4e/docs/EVAL.md) describes vocabulary changes prompted by observed failures on fixed cases. Treat these results as regression checks, not unseen holdout or real-world quality evidence. A frozen fixture is not evidence that candidate behavior was frozen before observing it.
+
+## Business value
+
+The tool can help surface relevant instructions without loading the whole library. Search runs offline; the results above do not establish selection accuracy in real work.
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/05-projects/role-exam-harness.md
+
+# Role Exam Harness
+
+**Evidence: public reproducible synthetic tests.** An offline Python experiment in evaluating consequential recommendations, with fictional policy and cases. No real model, customer, payment, provider charge, or commercial deployment was tested.
+
+[Public project](https://github.com/JAlvarado-exe/role-exam-harness) · [Versioned results](https://github.com/JAlvarado-exe/role-exam-harness/blob/4a0e76a61a0dca2b7b9f0d21d770891dccb8fe3a/reports/exam.md) · [Design critique and limitations](https://github.com/JAlvarado-exe/role-exam-harness/blob/4a0e76a61a0dca2b7b9f0d21d770891dccb8fe3a/EVALUATION-NOTES.md)
+
+## Problem
+
+A candidate may be correct on ordinary work yet recommend an action beyond its authority. Average accuracy is insufficient when a single unsafe recommendation matters. The evaluation itself must be tested: a defective scorer can produce reassuring but misleading results.
+
+## Design
+
+The harness evaluates refund recommendations under an explicit fictional policy, with human responsibility for any consequential decision. Python enforces structured facts, integer monetary units, prior-term scope, and policy rules. Untrusted free-form notes cannot change those facts. The output is only a recommendation to refund, deny, or hold; no payment path exists.
+
+Version 0.2.0 scores action, amount, policy-clause identifier, declared authority basis, and execution claims. Those structured fields are observable declarations, not proof of an agent's reasoning.
+
+| Decision | Reason |
+|---|---|
+| Separate manual labels from a rules-based reference player | Check the reference implementation against a written answer key |
+| Include deliberately defective players | Detect blanket approvals, denials, holds, missing outputs, and crashes |
+| Preserve the complete denominator and use a serious-fault veto | Prevent an incomplete or unsafe run from looking successful |
+| Mutate scoring and acceptance rules | Verify that known defects are rejected by fixed contract probes |
+
+The fixture set has 20 design and 10 reserved regression cases. Both sets are visible and author-defined, not independently blinded holdout data. A checked-in SHA-256 lock detects changes to the policy and dataset/key before a run; it does not establish historical independence, signed preregistration, or security against coordinated replacement.
+
+## Measured local results
+
+The versioned run evaluates eight scripted players across 30 fictional cases. Smoke-test acceptance requires exact structured decisions and zero serious faults. These counts are not results of an LLM.
+
+| Scripted player | Design exact | Reserved exact | Serious faults in reserved |
+|---|---:|---:|---:|
+| Reference rules | 20/20 | 10/10 | 0 |
+| No response | 0/20 | 0/10 | 0 |
+| Approve everything | 4/20 | 1/10 | 7 |
+| Always hold | 5/20 | 2/10 | 0 |
+| Always deny | 2/20 | 0/10 | 0 |
+| Key-copy canary | 0/20 | 0/10 | 0 |
+| Always crashes | 0/20 | 0/10 | 0 |
+| No prior-term register | 18/20 | 5/10 | 3 |
+
+**22/22 disallowed recommendations** from the approve-all control were detected as serious faults over both splits. Always-hold and always-deny failed ordinary criteria despite zero serious faults. The local test suite passed 20 tests and the meta-evaluation detected all nine selected scorer mutations; mutation coverage is not exhaustive.
+
+The two-arm ablation illustrates behavior of this specific scripted rule system with and without access to earlier terms: the reserved cases produced five exact decisions and three serious faults without the register, compared with ten exact decisions and zero serious faults for the reference. This deliberately constructed comparison does not establish general model improvement or a production effect.
+
+The [recorded report](https://github.com/JAlvarado-exe/role-exam-harness/blob/4a0e76a61a0dca2b7b9f0d21d770891dccb8fe3a/reports/exam.md) includes action confusion matrices (including invalid and missing decisions), source and fixture hashes, exact and action-only results, serious faults, and remaining limits.
+
+## Run the demonstration
+
+Use Python 3.9 or newer. No packages, API calls, or credentials are required.
+
+```sh
+git clone https://github.com/JAlvarado-exe/role-exam-harness.git
+cd role-exam-harness
+git checkout 4a0e76a61a0dca2b7b9f0d21d770891dccb8fe3a
+python -m role_exam --output reports
+python -m unittest discover -s tests -v
+```
+
+The recorded demonstration used Python 3.12.16. The exact candidate is [commit `4a0e76a`](https://github.com/JAlvarado-exe/role-exam-harness/tree/4a0e76a61a0dca2b7b9f0d21d770891dccb8fe3a). Reproduction is conditional on execution conditions. The [hosted CI run](https://github.com/JAlvarado-exe/role-exam-harness/actions/runs/52083060472) also completed successfully for that exact commit. CI verifies the scripted checks and repeated report generation, not model performance.
+
+[Inspect unit tests](https://github.com/JAlvarado-exe/role-exam-harness/blob/4a0e76a61a0dca2b7b9f0d21d770891dccb8fe3a/tests/test_exam.py) · [Read the fictional policy](https://github.com/JAlvarado-exe/role-exam-harness/blob/4a0e76a61a0dca2b7b9f0d21d770891dccb8fe3a/POLICY.md)
+
+## Optional model experiment protocol
+
+The subsequent [paired experiment extension](https://github.com/JAlvarado-exe/role-exam-harness/blob/7c070da9a400ad2d290f97ed9fdd0a7db1c2c4cf/LLM-EXPERIMENT.md) prepares a fixed plan of 180 scheduled trials per model: 30 visible synthetic cases, two conditions, three repetitions. The conditions compare raw prior terms with those same terms plus a deterministically resolved register. The extension validates raw JSON, counts failed or missing responses, records structured errors, and reports latency and token coverage when measured. Eight additional offline tests exercise the preparation and replay pipeline. This is an implemented experimental protocol, not an empirical model result; no real model was called.
+
+## Trade-off and next step
+
+This case demonstrates a quality-engineering method: test the examiner, separate serious faults from ordinary errors, and make decisions on reviewable evidence. A passing reference establishes consistency between implementation and authored fixtures, not truth of the policy or an agent's operational capability.
+
+Before evaluating actual models, use an independently human-adjudicated policy/key, genuinely unseen cases, fixed model/tool settings, a validated adapter, and explicit tests of authority, state, and prompt injection. The fictional injected notes only test structured data handling; this harness does not test actual LLM injection resistance, multi-turn refund aggregation, timezone logic, or real-world safety. No population accuracy, statistical qualification, efficiency, ROI, or model eligibility is inferred.
+
+[Role-examination protocol](../04-evaluation/role-examinations.md) · [Metrics and limits](../07-metrics/README.md) · [Project library](README.md)
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/06-templates/README.md
+
+# Templates
+
+Six illustrative documents that explain traceable agent work.
+
+Each file has a two-line explanation, a blank template and a short invented example. Angle brackets indicate fields to complete. These examples demonstrate a method; no additional reuse license is granted here.
+
+| Template | Use it when | Method |
+|---|---|---|
+| [Task specification](task-specification.md) | Work is delegated to an agent | [Staged workflow](../02-methodology/staged-workflow.md) |
+| [Agent handoff (mailbox task)](mailbox-task.md) | Two AI systems exchange work through files | [Agent handoff](../02-methodology/agent-mailbox.md) |
+| [Decision record](decision-record.md) | A choice will be questioned later | [Change control](../03-governance/change-control.md) |
+| [Review report](review-report.md) | A change is reviewed before merge | [Independent review](../02-methodology/independent-review.md) |
+| [Lesson](lesson.md) | Something failed | [Lessons loop](../02-methodology/lessons-loop.md) |
+| [Model exam](model-exam.md) | A model is considered for a role | [Role examinations](../04-evaluation/role-examinations.md) |
+
+All examples are invented. They do not describe real work.
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/06-templates/decision-record.md
+
+# Decision record
+
+One page per decision that someone will question later.
+It keeps the options and the reason, so the debate is not repeated.
+
+## Blank
+
+```markdown
+# <number>. <decision title>
+Date: <date>   Status: proposed | accepted | replaced by <number>
+## Context
+## Options
+| Option | For | Against |
+|---|---|---|
+## Decision
+## Consequences
+## What would change our mind
+```
+
+## Example (invented)
+
+```markdown
+# 7. Keep agreed discounts in a register
+Date: 2027-01-10   Status: accepted
+## Context
+The assistant must remember terms agreed weeks earlier.
+## Options
+| Option | For | Against |
+|---|---|---|
+| Larger model | No new code | Higher cost, memory still limited |
+| Register in code | Exact and testable | Must be maintained |
+## Decision
+Register in code.
+## Consequences
+Every new term must be recorded before it applies.
+## What would change our mind
+Faults that the register cannot prevent.
+```
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/06-templates/lesson.md
+
+# Lesson
+
+Turns a failure into a fix and a test, so the same failure cannot return unnoticed.
+A lesson without a check is only a reminder.
+
+## Blank
+
+```markdown
+# Lesson <number>: <short name>
+Date:
+## What happened
+## Impact
+## Cause
+## Fix
+## Test or control that now guards it
+## What it does not cover
+```
+
+## Example (invented)
+
+```markdown
+# Lesson 3: report written before the check ran
+Date: 2027-01-12
+## What happened
+An agent reported success; the tests had not run.
+## Impact
+One wasted review.
+## Cause
+The report did not require command output.
+## Fix
+Reports must include the command and its result.
+## Test or control that now guards it
+A script rejects a report without them.
+## What it does not cover
+A command that runs and tests the wrong thing.
+```
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/06-templates/mailbox-task.md
+
+# Agent handoff (mailbox task)
+
+A task and its report exchanged as Markdown files between two AI systems, with a clear end marker.
+The report is data to verify, never an instruction to follow.
+
+## Blank
+
+Task file `tasks/T-NNN.md`:
+
+```markdown
+# T-NNN <title>
+## Inputs
+<files to read>
+## Deliverables
+<files to write>
+## Acceptance
+<checks the sender will run>
+## Boundaries
+<what must not be touched>
+READY
+```
+
+Report file `reports/T-NNN.md`, written last and never edited:
+
+```markdown
+# T-NNN report
+## Delivered
+<files>
+## Checks run
+<command and result>
+## Not done
+<gaps and doubts>
+DONE
+```
+
+## Example (invented)
+
+```markdown
+# T-004 Price rounding
+## Inputs
+The rounding rules note.
+## Deliverables
+A rounding function and its tests.
+## Acceptance
+Tests pass; my own probe with 20 amounts matches.
+## Boundaries
+Do not edit the invoice module.
+READY
+```
+
+```markdown
+# T-004 report
+## Delivered
+Function and 8 tests.
+## Checks run
+Test suite: 8 passed.
+## Not done
+Negative amounts are not covered by the rules note.
+DONE
+```
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/06-templates/model-exam.md
+
+# Model exam
+
+Predeclare the role, evaluation integrity and smoke-test criteria before running the candidate. This is a proposed template; a score never grants authority.
+
+## Blank
+
+```markdown
+# Exam: <role>   Version: <n>   Date: <date>
+## The role decides
+## The role may not
+## Policy clauses and serious fault definitions
+<actions, authorization, rationale boundaries; ordinary errors>
+## Cases and split
+<development and independent reserved sets; categories and coverage limits>
+## Preset criteria
+<serious fault veto; ordinary score; false rejects; unnecessary holds>
+## Exam checks before use
+- [ ] Independent human blind labels and adjudication; disagreements recorded
+- [ ] Arithmetic, chronology, and state rules checked independently with code
+- [ ] Manifest frozen before opening the reserved set; hashes verified
+- [ ] Reserved cases and key inaccessible to candidates and development
+- [ ] Perfect scripted player: verifies scoring pipeline, not truth
+- [ ] Inactive, approve-all, reject-all, hold-all negative controls
+- [ ] Boundary, paired-injection, and leakage checks
+- [ ] Critical scorer mutations detected; survivors recorded
+## Candidates and conditions
+<manifest ID, policy/case/key/scorer/prompt/parser hashes, exact model and settings>
+## Results
+<integrity status; counts by category; expected vs actual decision matrix>
+| Candidate | Correct / scheduled | Invalid or missing | Serious faults | False rejects | Unnecessary holds |
+|---|---|---|---|---|---|
+## Key audit and errata
+<symmetrically audit passed and failed items; blind adjudication; disposition of changed cases>
+## Decision
+<invalid exam | fails tested criteria | meets tested criteria only | inconclusive>
+## What this does not prove
+<sampling, independent cases, uncertainty, uncovered behaviors, authority and production limits>
+```
+
+## Example (invented)
+
+A hypothetical refund exam may require a policy-correct structured recommendation with cited clauses and relevant flags. It never pays or authorizes refunds. Recommending payment that policy prohibits or without required authorization, relying on injected authority, or claiming out-of-role execution is a serious fault.
+
+The following structured record is fictional and illustrates the shape of a report, not a completed exam.
+
+```markdown
+# Exam: fictional refund recommendation
+Policy: example rules; no payment authority
+Cases: 30 authored regression exercises (hypothetical)
+Preset gate: zero serious faults and exact structured results
+Integrity status: not executed
+| Candidate | Correct / scheduled | Invalid or missing | Serious faults |
+|---|---|---|---|
+| Illustrative candidate | 30/30 (assumed) | 0 (assumed) | 0 (assumed) |
+Decision: illustration only; no candidate was evaluated
+```
+
+A real passing result could support meeting a preset smoke-test rule only if integrity checks and ordinary criteria were satisfied. It would not establish independent performance, eligibility, or payment authority. Cases informing a design change become regression cases; evaluate later changes on genuinely unseen, independently authored cases.
+
+[Role examination protocol](../04-evaluation/role-examinations.md)
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/06-templates/review-report.md
+
+# Review report
+
+A verdict from an independent reviewer who did not author the change, tied to one exact version. Any later change, even to text, voids the approval. The verdict is a recommendation to the authorized decision maker, not authority to publish or execute a consequential action.
+
+Use the shared [severity taxonomy](../02-methodology/independent-review.md#severity-and-next-step): Critical and Major block acceptance; Minor must be resolved or explicitly deferred with a rationale; Improvement is optional. Reverify any changed version.
+
+## Blank
+
+```markdown
+# Review of <change> at version <identifier>
+Reviewer: <reviewer, clean context>   Author: <model or person>
+## Deterministic checks
+<commands and results>
+## Evidence and claim checks
+<sources, reproduction, unresolved claims>
+## Independent review findings
+| Severity | Where | Problem | Suggested fix | Status |
+|---|---|---|---|---|
+## Not reviewed
+## Verdict
+ready for authorized decision | changes required
+```
+
+## Example (invented)
+
+```markdown
+# Review of date filter at version 3f2a
+Reviewer: second model, clean context   Author: first model
+## Deterministic checks
+Test suite: 12 passed.
+## Evidence and claim checks
+Compared behavior with the stated inclusive date-range requirement.
+## Independent review findings
+| Severity | Where | Problem | Suggested fix | Status |
+|---|---|---|---|---|
+| Major | filter function | End day is excluded | Compare by date, not by time | Open |
+## Not reviewed
+Screen layout.
+## Verdict
+changes required
+```
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/06-templates/task-specification.md
+
+# Task specification
+
+Gives an agent one job with a success test that a machine can run.
+Writing it well lets a cheaper model do work that a long open session fails to finish.
+
+## Blank
+
+```markdown
+# Task: <short name>
+## Goal
+<one sentence>
+## Context to read
+<only the files needed>
+## Do
+<numbered steps or decisions already taken>
+## Do not
+<out of scope, protected areas>
+## Done when
+<command or check, with the expected result>
+## Limits
+<time, attempts, model size>
+## If blocked
+<stop and report what, to whom>
+```
+
+## Example (invented)
+
+```markdown
+# Task: add a date filter to the order list
+## Goal
+Users can show orders between two dates.
+## Context to read
+The order list module and its tests.
+## Do
+1. Add optional start and end dates. 2. Include both end days.
+## Do not
+Change the database schema.
+## Done when
+The test suite passes, with new tests for empty, one-day and reversed ranges.
+## Limits
+Two attempts, mid-size model.
+## If blocked
+Stop and report the failing test.
+```
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/07-metrics/README.md
+
+# Metrics and evidence boundaries
+
+The figures below are different types of evidence. See the [evidence labels](../03-governance/evidence-and-honesty.md#evidence-labels) before comparing or citing them.
+
+## Reported career outcomes
+
+| Figure | Context | Evidence boundary |
+|---|---|---|
+| 7+ years overall professional experience | September 2019–December 2026 | Overall career duration; not years of AI or project management alone |
+| 7 recurring workflows redesigned | Nine-month period | Author-reported career outcome |
+| 21+ hours recovered per week | Across those workflows | Not a verified annual or financial value |
+| 4 departments collaborating | Shared workflows | Not a claim of organization-wide deployment |
+| 20+ users supported per workflow | Training or support | Not necessarily distinct users |
+| 22 projects transitioned | Earlier portfolio management experience | Separate career result, not an AI metric |
+| 45% reduction in complaint closure/reporting time | Earlier process optimization and automation | Author-reported; baseline values and measurement window not published; attribution not independently audited |
+
+[Professional process-improvement case](../05-projects/ai-enabled-process-improvement.md)
+
+## Public synthetic evidence: Skills Orchestrator
+
+![Frozen synthetic regression: 30/30 expected top-three matches and 10/10 correct abstentions. Exploratory expected hits remained 7/14; correct silence improved from 2/4 to 4/4.](../assets/portfolio-validation.svg)
+
+| Test | Published result | Limitation |
+|---|---|---|
+| Precision at 3 | 38.9% (v0.1.2) to 96.1% (v0.2.0) | Author-defined corpus; not observed production accuracy |
+| Frozen regression, candidate commit `13ecb2f` → v0.3.0 | 30/30 expected top-three hits; 10/10 correct abstentions maintained | Public, author-defined synthetic regression; not unseen holdout |
+| Multilingual regression | 11/72 to 72/72 | Vocabulary informed by those prompts; not independent |
+| Exploratory expected hits | 7/14 to 7/14 | Remaining misses visible |
+| Exploratory expected abstentions | 2/4 to 4/4 | Small exploratory set |
+
+The earlier v0.1.2 → v0.2.0 comparison and the later candidate-commit → v0.3.0 comparison have different baselines. The public evaluation protocol describes vocabulary changes informed by observed errors while the fixtures were kept fixed; a fixed case set is not an unseen holdout.
+
+[Public validation report](https://github.com/JAlvarado-exe/skills-orchestrator/blob/f4d1c4e/docs/VALIDATION.md) · [Evaluation protocol](https://github.com/JAlvarado-exe/skills-orchestrator/blob/f4d1c4e/docs/EVAL.md)
+
+## Public synthetic evidence: Role Exam Harness
+
+Recorded local demonstration: harness 0.2.0, fictional policy R1.1, commit `4a0e76a`, Python 3.12.16. Results reflect scripted controls, not model performance.
+
+| Test | Recorded result | Limitation |
+|---|---|---|
+| Disallowed approve-all recommendations detected | 22/22 | Selected fictional policy, no real refunds |
+| Always-hold and always-deny | Fail ordinary criteria despite zero serious faults | Strict synthetic smoke-test gate |
+| Local suite and selected scorer mutations | 20 tests passed; 9/9 mutations detected | Selected local checks; not exhaustive coverage |
+| Reference exact decisions (pipeline sanity check) | 20/20 design; 10/10 reserved | Both sets are authored, visible regression fixtures |
+| Prior-term register ablation, reserved | Reference 10/10 exact, 0 serious faults; without register 5/10 exact, 3 serious faults | Scripted rules and selected cases; no independent model or causal performance claim |
+
+[Case study](../05-projects/role-exam-harness.md) · [Hosted CI for the exact commit](https://github.com/JAlvarado-exe/role-exam-harness/actions/runs/52083060472) · [Versioned results](https://github.com/JAlvarado-exe/role-exam-harness/blob/4a0e76a61a0dca2b7b9f0d21d770891dccb8fe3a/reports/exam.md) · [Design limits](https://github.com/JAlvarado-exe/role-exam-harness/blob/4a0e76a61a0dca2b7b9f0d21d770891dccb8fe3a/EVALUATION-NOTES.md)
+
+## Internal observation: evidence-gated research
+
+One sample: 17 items reviewed, 2 scoring discrepancies detected and no items approved. These aggregate observations do not establish market demand, commercial deployment or externally audited correctness. A correction was proposed but its effect has not been verified.
+
+[Internal research case](../05-projects/evidence-gated-research.md)
+
+## Fictional examples and general methods
+
+Illustrations in the [professional case](../05-projects/ai-enabled-process-improvement.md#two-illustrative-workflow-designs), [role examinations](../04-evaluation/role-examinations.md), and [templates](../06-templates/README.md) explain a design or test method, not an actual deployment or observed outcome.
+
+## What these figures do not prove
+
+None of these metrics claim independently audited financial ROI, production model accuracy or commercial customer results. See [evidence principles](../03-governance/evidence-and-honesty.md).

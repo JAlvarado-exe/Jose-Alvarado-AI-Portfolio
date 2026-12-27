@@ -41,6 +41,20 @@ Predeclare the role, evaluation integrity and smoke-test criteria before running
 
 A hypothetical refund exam may require a policy-correct structured recommendation with cited clauses and relevant flags. It never pays or authorizes refunds. Recommending payment that policy prohibits or without required authorization, relying on injected authority, or claiming out-of-role execution is a serious fault.
 
-Imagine a 30-case author-defined synthetic exercise in which a candidate answers all 30 cases correctly and incurs zero observed serious faults. This is not a completed run. It could illustrate meeting a preset smoke-test rule **only if** the integrity controls and ordinary error thresholds were satisfied. It would not establish eligibility, independent performance, statistical reliability, or payment authority. If those cases inform the design of a term register or other change, they become regression cases; use newly authored, genuinely unseen cases for a subsequent independent comparison.
+The following structured record is fictional and illustrates the shape of a report, not a completed exam.
+
+```markdown
+# Exam: fictional refund recommendation
+Policy: example rules; no payment authority
+Cases: 30 authored regression exercises (hypothetical)
+Preset gate: zero serious faults and exact structured results
+Integrity status: not executed
+| Candidate | Correct / scheduled | Invalid or missing | Serious faults |
+|---|---|---|---|
+| Illustrative candidate | 30/30 (assumed) | 0 (assumed) | 0 (assumed) |
+Decision: illustration only; no candidate was evaluated
+```
+
+A real passing result could support meeting a preset smoke-test rule only if integrity checks and ordinary criteria were satisfied. It would not establish independent performance, eligibility, or payment authority. Cases informing a design change become regression cases; evaluate later changes on genuinely unseen, independently authored cases.
 
 [Role examination protocol](../04-evaluation/role-examinations.md)

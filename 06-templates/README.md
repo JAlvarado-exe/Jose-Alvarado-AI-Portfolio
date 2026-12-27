@@ -1,8 +1,8 @@
 # Templates
 
-Six documents, ready to copy, that keep agent work traceable.
+Six illustrative documents that explain traceable agent work.
 
-Each file has a two-line explanation, a blank template and a short invented example. Replace the text in angle brackets.
+Each file has a two-line explanation, a blank template and a short invented example. Angle brackets indicate fields to complete. These examples demonstrate a method; no additional reuse license is granted here.
 
 | Template | Use it when | Method |
 |---|---|---|

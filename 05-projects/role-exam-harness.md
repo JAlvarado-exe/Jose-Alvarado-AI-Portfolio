@@ -60,6 +60,10 @@ The recorded demonstration used Python 3.12.16. The exact candidate is [commit `
 
 [Inspect unit tests](https://github.com/JAlvarado-exe/role-exam-harness/blob/4a0e76a61a0dca2b7b9f0d21d770891dccb8fe3a/tests/test_exam.py) · [Read the fictional policy](https://github.com/JAlvarado-exe/role-exam-harness/blob/4a0e76a61a0dca2b7b9f0d21d770891dccb8fe3a/POLICY.md)
 
+## Optional model experiment protocol
+
+The subsequent [paired experiment extension](https://github.com/JAlvarado-exe/role-exam-harness/blob/7c070da9a400ad2d290f97ed9fdd0a7db1c2c4cf/LLM-EXPERIMENT.md) prepares a fixed plan of 180 scheduled trials per model: 30 visible synthetic cases, two conditions, three repetitions. The conditions compare raw prior terms with those same terms plus a deterministically resolved register. The extension validates raw JSON, counts failed or missing responses, records structured errors, and reports latency and token coverage when measured. Eight additional offline tests exercise the preparation and replay pipeline. This is an implemented experimental protocol, not an empirical model result; no real model was called.
+
 ## Trade-off and next step
 
 This case demonstrates a quality-engineering method: test the examiner, separate serious faults from ordinary errors, and make decisions on reviewable evidence. A passing reference establishes consistency between implementation and authored fixtures, not truth of the policy or an agent's operational capability.

@@ -6,12 +6,13 @@ The figures below are different types of evidence. See the [evidence labels](../
 
 | Figure | Context | Evidence boundary |
 |---|---|---|
+| 7+ years overall professional experience | September 2019–December 2026 | Overall career duration; not years of AI or project management alone |
 | 7 recurring workflows redesigned | Nine-month period | Author-reported career outcome |
 | 21+ hours recovered per week | Across those workflows | Not a verified annual or financial value |
 | 4 departments collaborating | Shared workflows | Not a claim of organization-wide deployment |
 | 20+ users supported per workflow | Training or support | Not necessarily distinct users |
 | 22 projects transitioned | Earlier portfolio management experience | Separate career result, not an AI metric |
-| 45% reduction in complaint closure/reporting time | Earlier process optimization and automation | Author-reported; baseline, timeframe and attribution need interview explanation |
+| 45% reduction in complaint closure/reporting time | Earlier process optimization and automation | Author-reported; baseline values and measurement window not published; attribution not independently audited |
 
 [Professional process-improvement case](../05-projects/ai-enabled-process-improvement.md)
 
@@ -37,10 +38,10 @@ Recorded local demonstration: harness 0.2.0, fictional policy R1.1, commit `4a0e
 
 | Test | Recorded result | Limitation |
 |---|---|---|
-| Reference exact decisions | 20/20 design; 10/10 reserved | Both sets are authored, visible regression fixtures |
 | Disallowed approve-all recommendations detected | 22/22 | Selected fictional policy, no real refunds |
 | Always-hold and always-deny | Fail ordinary criteria despite zero serious faults | Strict synthetic smoke-test gate |
 | Local suite and selected scorer mutations | 20 tests passed; 9/9 mutations detected | Selected local checks; not exhaustive coverage |
+| Reference exact decisions (pipeline sanity check) | 20/20 design; 10/10 reserved | Both sets are authored, visible regression fixtures |
 | Prior-term register ablation, reserved | Reference 10/10 exact, 0 serious faults; without register 5/10 exact, 3 serious faults | Scripted rules and selected cases; no independent model or causal performance claim |
 
 [Case study](../05-projects/role-exam-harness.md) · [Hosted CI for the exact commit](https://github.com/JAlvarado-exe/role-exam-harness/actions/runs/52083060472) · [Versioned results](https://github.com/JAlvarado-exe/role-exam-harness/blob/4a0e76a61a0dca2b7b9f0d21d770891dccb8fe3a/reports/exam.md) · [Design limits](https://github.com/JAlvarado-exe/role-exam-harness/blob/4a0e76a61a0dca2b7b9f0d21d770891dccb8fe3a/EVALUATION-NOTES.md)

@@ -2,6 +2,8 @@
 
 When different agents work on one task across sessions, they need a shared, readable record of the work. A conversational promise is not an acceptance test.
 
+**Evidence: general method.**
+
 ## Handoff contract
 
 Every assignment specifies:

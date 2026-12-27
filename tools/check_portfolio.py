@@ -23,6 +23,11 @@ from urllib.parse import unquote, urlsplit
 from xml.etree import ElementTree
 
 MAX_BYTES = 2_000_000
+# Sole binary exception: exact separately reviewed static social card.
+# Any replacement requires separate visual/privacy review and a new digest.
+APPROVED_PNG = "docs/assets/social-preview.png"
+APPROVED_PNG_SHA256 = "2d059f87a422b56f424b838f6ec8d8b026d0057891ad417abc3d65b3e9d2bc4c"
+PNG_SIGNATURE = bytes.fromhex("89504e470d0a1a0a")
 TEXT_SUFFIXES = {".md", ".svg", ".txt", ".py", ".yaml", ".yml", ".json",
                  ".toml", ".css", ".html", ".js", ".csv", ".xml", ".ini"}
 TEXT_NAMES = {".gitignore", ".gitattributes", ".editorconfig", "license", "notice", "cname"}
@@ -82,6 +87,17 @@ SHORTCUT_REF = re.compile(r"(!?)\[([^\]]+)\]")
 RAW_HTML = re.compile(r"<!--|<\/?[A-Za-z][A-Za-z0-9:-]*(?:\s[^>]*|/?)>")
 TABLE_SEPARATOR = re.compile(r"^:?-{3,}:?$")
 SCHEMES = {"https"}
+SITE_BASE = "https://jalvarado-exe.github.io/Jose-Alvarado-AI-Portfolio/"
+# The owner-selected public address, if any, is allowed only in explicit
+# human-facing surfaces. A new address or destination requires owner review.
+CONTACT_EMAIL = "jomaalvarado1404" + "@" + "gmail.com"
+CONTACT_LINKEDIN = "https://linkedin.com/in/jalvarado-profile"
+CONTACT_PATHS = {"README.md", "README.es.md",
+                 "00-start-here/executive-brief.md",
+                 "00-start-here/executive-brief.es.md",
+                 "docs/index.html", "docs/one-pager.html",
+                 "docs/es/index.html", "docs/es/one-pager.html"}
+CONTACT_MARKER = re.compile("CONTACT_" + "(?:(?:EMAIL|LINKEDIN)_)?PENDING", re.I)
 SVG_NS = "http://www.w3.org/2000/svg"
 SVG_TAGS = {"svg", "g", "title", "desc", "rect", "circle", "ellipse", "line",
             "polyline", "polygon", "path", "text", "tspan"}
@@ -128,7 +144,7 @@ def file_inventory(root: Path):
                     lower_name in SENSITIVE_NAMES or child.suffix.lower() in SENSITIVE_SUFFIXES):
                 findings.append(Finding("SENSITIVE_FILENAME", rel))
                 continue
-            if (rel != "docs/.nojekyll" and child.suffix.lower() not in TEXT_SUFFIXES
+            if (rel not in {"docs/.nojekyll", APPROVED_PNG} and child.suffix.lower() not in TEXT_SUFFIXES
                     and lower_name not in TEXT_NAMES):
                 findings.append(Finding("UNAPPROVED_FILE_TYPE", rel))
                 continue
@@ -143,6 +159,13 @@ def file_inventory(root: Path):
                 if len(raw) > MAX_BYTES:
                     findings.append(Finding("OVERSIZE_FILE", rel))
                     continue
+                if rel == APPROVED_PNG:
+                    if (not raw.startswith(PNG_SIGNATURE) or
+                            hashlib.sha256(raw).hexdigest() != APPROVED_PNG_SHA256):
+                        findings.append(Finding("UNAPPROVED_BINARY_DIGEST", rel))
+                    else:
+                        files.append((rel, raw))
+                    continue
                 if b"\x00" in raw:
                     raise UnicodeError
                 files.append((rel, raw.decode("utf-8")))
@@ -153,8 +176,14 @@ def file_inventory(root: Path):
     return files, findings
 
 
-def secret_findings(path: str, content: str, denylist: tuple[str, ...] = ()):
+def secret_findings(path: str, content: str | bytes, denylist: tuple[str, ...] = ()):
     findings = []
+    if isinstance(content, bytes):
+        # Binary bytes have already been matched to the pinned, reviewed hash.
+        # Do not infer that text pattern scanning can analyze image pixels.
+        if path != APPROVED_PNG or hashlib.sha256(content).hexdigest() != APPROVED_PNG_SHA256:
+            return [Finding("UNAPPROVED_BINARY_DIGEST", path)]
+        content = ""
     # Check full raw text -- fences, inline code, and comments are NOT exemptions.
     # Also check HTML-decoded entities, common percent encoding and filenames.
     for candidate in {content, html.unescape(content), unquote(content), path}:
@@ -164,10 +193,15 @@ def secret_findings(path: str, content: str, denylist: tuple[str, ...] = ()):
                     continue
                 if label == "EMAIL_ADDRESS_REVIEW":
                     domain = match.group(1).lower()
+                    if (CONTACT_EMAIL and path in CONTACT_PATHS and match.group().casefold() == CONTACT_EMAIL.casefold()
+                            and candidate[max(0, match.start()-7):match.start()].casefold() == "mailto:"):
+                        continue
                     if domain in {"example.com", "example.org", "example.net"} or domain.endswith(".invalid"):
                         continue
                 line = candidate.count("\n", 0, match.start()) + 1
                 findings.append(Finding(label, path, line))
+        if CONTACT_MARKER.search(candidate) and path not in {"tools/check_portfolio.py", "tests/quality/test_check_portfolio.py"}:
+            findings.append(Finding("UNRESOLVED_CONTACT", path))
         folded = candidate.casefold()
         for term in denylist:
             if term in folded:
@@ -293,7 +327,7 @@ def markdown_findings(path: str, content: str, inventory: dict[str, str]):
             findings.extend(extra)
             external += remote
         # Citation labels, link URLs, code and direct quotes are left untouched.
-        if not line.lstrip().startswith(">"):
+        if not (path.startswith("es/") or path.endswith((".es.md", "-es.md"))) and not line.lstrip().startswith(">"):
             prose = re.sub(r'“[^”]*”|"[^"]*"', "", line_no_links)
             prose = SHORTCUT_REF.sub(lambda m: "" if m.group(2).casefold() in references else m.group(), prose)
             words = re.findall(r"\b[A-Za-z]+\b", prose)
@@ -321,6 +355,11 @@ def validate_link(path, number, is_image, label, target, inventory):
         host = parts.hostname
     except ValueError:
         return issue("INVALID_LINK")
+    if parts.scheme.lower() == "mailto":
+        if (not is_image and path in CONTACT_PATHS and CONTACT_EMAIL and
+                target == "mailto:" + CONTACT_EMAIL):
+            return [], 0
+        return issue("UNAPPROVED_CONTACT_LINK")
     if parts.scheme or parts.netloc:
         if parts.scheme.lower() not in SCHEMES or not host or parts.username or parts.password:
             return issue("UNSAFE_EXTERNAL_LINK")
@@ -329,6 +368,9 @@ def validate_link(path, number, is_image, label, target, inventory):
         # Keep direct links to localhost, private infrastructure, and file
         # shares out of this public portfolio; never resolve DNS or fetch URLs.
         host = host.rstrip(".").lower()
+        if host == "linkedin.com" or host.endswith(".linkedin.com"):
+            if not (CONTACT_LINKEDIN and path in CONTACT_PATHS and target == CONTACT_LINKEDIN):
+                return issue("UNAPPROVED_CONTACT_LINK")
         try:
             if not ipaddress.ip_address(host).is_global:
                 return issue("NON_PUBLIC_LINK_HOST")
@@ -386,10 +428,10 @@ HTML_TAGS = {"html", "head", "body", "meta", "title", "link", "header", "main",
              "dl", "dt", "dd", "img"}
 HTML_VOID = {"meta", "link", "br", "hr", "img"}
 HTML_GLOBAL_ATTRS = {"id", "class", "lang", "role", "aria-label",
-                     "aria-labelledby", "aria-hidden"}
-HTML_ATTRS = {"a": {"href"}, "link": {"rel", "href"},
+                     "aria-labelledby", "aria-hidden", "aria-current"}
+HTML_ATTRS = {"a": {"href", "hreflang"}, "link": {"rel", "href", "hreflang", "type"},
               "img": {"src", "alt", "width", "height"},
-              "meta": {"name", "content", "charset"}}
+              "meta": {"name", "content", "charset", "property"}}
 CSS_FORBIDDEN = re.compile(r"@import|@font-face|url\s*\(|expression\s*\(|-moz-binding|(?<![\w-])behavior\s*:", re.I)
 
 
@@ -404,6 +446,8 @@ class StaticHTML(HTMLParser):
         self.stack: list[str] = []
         self.h1 = self.main = self.doctypes = 0
         self.language = None
+        self.alternates = {}
+        self.canonical = None
 
     def fail(self, category: str):
         self.errors.append(Finding(category, self.path, self.getpos()[0]))
@@ -450,10 +494,22 @@ class StaticHTML(HTMLParser):
                 self.refs.append((self.getpos()[0], tag, href, ""))
         elif tag == "link":
             href = attributes.get("href")
-            if attributes.get("rel") != "stylesheet" or not href:
+            rel = attributes.get("rel")
+            if rel not in {"stylesheet", "icon", "canonical", "alternate"} or not href:
                 self.fail("UNSAFE_HTML_RESOURCE")
+            elif rel == "alternate":
+                lang = attributes.get("hreflang")
+                if lang not in {"en", "es", "x-default"} or lang in self.alternates:
+                    self.fail("HTML_INVALID_HREFLANG")
+                else:
+                    self.alternates[lang] = href
+                self.refs.append((self.getpos()[0], "link:alternate", href, lang or ""))
             else:
-                self.refs.append((self.getpos()[0], tag, href, ""))
+                if rel == "canonical":
+                    if self.canonical is not None:
+                        self.fail("HTML_DUPLICATE_CANONICAL")
+                    self.canonical = href
+                self.refs.append((self.getpos()[0], "link:" + rel, href, ""))
         elif tag == "img":
             src = attributes.get("src")
             alt = attributes.get("alt") or ""
@@ -471,7 +527,10 @@ class StaticHTML(HTMLParser):
             if "charset" in attributes:
                 if attributes != {"charset": "utf-8"}:
                     self.fail("UNSAFE_HTML_META")
-            elif attributes.get("name") not in {"description", "viewport", "color-scheme"} or not attributes.get("content"):
+            elif attributes.get("property") in {"og:title", "og:description", "og:type", "og:url", "og:image", "og:locale", "og:locale:alternate", "og:image:alt", "og:image:width", "og:image:height", "og:site_name"} and attributes.get("content"):
+                if attributes.get("property") in {"og:url", "og:image"}:
+                    self.refs.append((self.getpos()[0], "meta:" + attributes["property"], attributes["content"], ""))
+            elif attributes.get("name") not in {"description", "viewport", "color-scheme", "robots"} or not attributes.get("content"):
                 self.fail("UNSAFE_HTML_META")
         if tag not in HTML_VOID:
             self.stack.append(tag)
@@ -498,7 +557,7 @@ def parse_html(path: str, content: str):
         parser.fail("MALFORMED_HTML")
     if parser.stack:
         parser.fail("MALFORMED_HTML")
-    if parser.h1 != 1 or parser.main != 1 or parser.doctypes != 1 or parser.language != "en":
+    if parser.h1 != 1 or parser.main != 1 or parser.doctypes != 1 or parser.language != ("es" if path.startswith("docs/es/") else "en"):
         parser.fail("HTML_DOCUMENT_STRUCTURE")
     for line, label in parser.labels:
         if label not in parser.ids:
@@ -510,15 +569,40 @@ def html_findings(path: str, content: str, inventory: dict[str, str]):
     parser = parse_html(path, content)
     findings, external = list(parser.errors), 0
     for line, tag, target, alt in parser.refs:
-        if tag == "link":
+        if tag in {"link:stylesheet", "link:icon"}:
             try:
                 parts = urlsplit(html.unescape(target))
-                if parts.scheme or parts.netloc or not unquote(parts.path).endswith(".css") or parts.fragment:
+                suffix = ".css" if tag == "link:stylesheet" else ".svg"
+                if parts.scheme or parts.netloc or not unquote(parts.path).endswith(suffix) or parts.fragment:
                     findings.append(Finding("UNSAFE_HTML_RESOURCE", path, line))
                     continue
             except ValueError:
                 findings.append(Finding("INVALID_LINK", path, line))
                 continue
+        elif tag in {"link:canonical", "link:alternate", "meta:og:url", "meta:og:image"}:
+            # Metadata may reference only this deployed site's existing files.
+            if target.startswith(SITE_BASE):
+                local = target[len(SITE_BASE):]
+                if local.endswith("/") or not local:
+                    local += "index.html"
+                resolved = "docs/" + local
+                valid = resolved in inventory
+                if tag in {"link:canonical", "meta:og:url"}:
+                    valid &= resolved == path
+                if tag == "meta:og:image":
+                    valid &= resolved.endswith(".svg") or (resolved == APPROVED_PNG and isinstance(inventory.get(resolved), bytes))
+                if tag == "link:alternate":
+                    expected = "es" if resolved.startswith("docs/es/") else "en"
+                    valid &= resolved.endswith(".html") and alt in {expected, "x-default"}
+                    if valid:
+                        reverse = parse_html(resolved, inventory[resolved]).alternates.get(parser.language)
+                        absolute = SITE_BASE + path.removeprefix("docs/")
+                        valid &= reverse in {absolute, absolute.removesuffix("index.html")}
+                if not valid:
+                    findings.append(Finding("HTML_METADATA_TARGET", path, line))
+                continue
+            findings.append(Finding("HTML_METADATA_TARGET", path, line))
+            continue
         errors, remote = validate_link(path, line, tag == "img", alt, target, inventory)
         findings.extend(errors)
         external += remote
@@ -575,11 +659,11 @@ def svg_findings(path: str, content: str):
     return list(set(findings))
 
 
-def tree_digest(inventory: list[tuple[str, str]]):
+def tree_digest(inventory: list[tuple[str, str | bytes]]):
     """Content identity of the scanned, eligible tree (excluding root .git)."""
     digest = hashlib.sha256()
     for path, content in sorted(inventory):
-        for part in (path.encode("utf-8"), content.encode("utf-8")):
+        for part in (path.encode("utf-8"), content if isinstance(content, bytes) else content.encode("utf-8")):
             digest.update(len(part).to_bytes(8, "big"))
             digest.update(part)
     return digest.hexdigest()
@@ -609,6 +693,28 @@ def check(root: Path, denylist: tuple[str, ...] = (), *, include_digest: bool = 
             external += remote
         elif path.endswith(".css"):
             findings.extend(css_findings(path, content))
+    for path, content in files:
+        if path.startswith("docs/assets/") and path.endswith(".svg"):
+            source = path.removeprefix("docs/")
+            if source in inventory and content.encode("utf-8") != inventory[source].encode("utf-8"):
+                findings.append(Finding("UNSYNCED_SITE_ASSET", path))
+    if "docs/llms-full.txt" in inventory or "docs/sitemap.xml" in inventory or "tools/build_llms_full.py" in inventory:
+        from build_llms_full import PAGES, artifacts, page_url
+        try:
+            generated = artifacts(inventory)
+            for page in PAGES:
+                pair = {"en": page_url(page), "es": page_url("es/" + page)}
+                for lang, rel in (("en", page), ("es", "es/" + page)):
+                    path = "docs/" + rel
+                    parsed = parse_html(path, inventory[path])
+                    if (parsed.canonical != pair[lang] or
+                            any(parsed.alternates.get(key) != url for key, url in pair.items())):
+                        findings.append(Finding("MISSING_BILINGUAL_METADATA", path))
+            for path, expected in generated.items():
+                if inventory.get(path) != expected:
+                    findings.append(Finding("STALE_DISCOVERY_ARTIFACT", path))
+        except KeyError:
+            findings.append(Finding("MISSING_DISCOVERY_SOURCE", "tools/build_llms_full.py"))
     if "README.md" not in inventory:
         findings.append(Finding("MISSING_PORTFOLIO_README", "README.md"))
     result = (len(files), sorted(set(findings), key=lambda f: (f.path, f.line, f.category)), external)
@@ -652,7 +758,7 @@ def main(argv=None):
                 # characters in an untrusted file name reaching the terminal.
                 print(f"  {item.category}: {item.path!r}:{item.line or '-'}")
         return 1
-    print(f"PASS: {known} text files; Markdown, static HTML/CSS, local links/anchors, SVG structure and bounded privacy patterns")
+    print(f"PASS: {known} candidate files; Markdown, static HTML/CSS, local links/anchors, SVG structure and bounded privacy patterns")
     print(f"Candidate text-tree SHA-256: {digest}")
     print(f"ADVISORY: {external} HTTPS link occurrence(s) classified; no network requests made")
     return 0

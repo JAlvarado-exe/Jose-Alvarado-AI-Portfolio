@@ -1,6 +1,6 @@
 # Authority levels
 
-What you get here: four levels of permission for AI agents, set by how hard an action is to undo.
+Assign permissions according to the consequence and reversibility of an action. Four authority levels provide a common way to describe those boundaries.
 
 ## The idea
 
@@ -58,6 +58,6 @@ If three causes cannot be written, the action is not understood well enough.
 
 A level table guides behavior. It does not enforce itself. Technical controls must back it, and those controls need their own tests.
 
-## Why it matters to a business
+## Operational implications
 
 People spend attention only where consequences are large. Auditors can see who was allowed to do what.
