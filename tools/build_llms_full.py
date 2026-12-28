@@ -12,7 +12,7 @@ BASE = "https://jalvarado-exe.github.io/Jose-Alvarado-AI-Portfolio/"
 SOURCE = "https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/"
 # This is an explicit publication allowlist, never a directory scan.
 PUBLIC_DOCS = (
-    "README.md", "README.es.md",
+    "README.md", "README.es.md", "LICENSE.md",
     "00-start-here/executive-brief.md", "00-start-here/executive-brief.es.md",
     "00-start-here/technical-brief.md", "00-start-here/technical-brief.es.md",
     "00-start-here/glossary.md", "01-reading-map/README.md",

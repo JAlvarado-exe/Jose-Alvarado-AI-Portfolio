@@ -75,6 +75,10 @@ In my independent AI projects, I use process controls to make agent work inspect
 - **[Governance](03-governance/README.md):** authority, confidentiality and evidence.
 - **[Evaluation](04-evaluation/README.md):** role-specific exams, simulated cases and validation of the tests themselves.
 
+## Evaluation-only permission
+
+Public for portfolio review and private, non-production testing. All other rights are reserved; see the [demonstration and evaluation permission](LICENSE.md). This is not an open-source license.
+
 ## Evidence, authorship & boundaries
 
 AI agents contribute substantially to the code and text of my independent projects. I define the problem, specify acceptance criteria, direct implementation, and decide what I accept. See the [responsibility and verification model](00-start-here/technical-brief.md#responsibility-and-authority).

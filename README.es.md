@@ -52,6 +52,10 @@ Defino el criterio de éxito antes de ejecutar, uso código determinista para co
 
 ![Arquitectura de control: especificar, ejecutar, verificar, revisar y decidir.](assets/portfolio-controls.svg)
 
+## Permiso para demostración y evaluación
+
+Disponible públicamente para revisar el portafolio y realizar pruebas privadas fuera de producción. Los demás derechos se reservan; consulta el [permiso de demostración y evaluación (EN)](LICENSE.md). No es una licencia de código abierto.
+
 ## Autoría y alcance
 
 Los agentes de IA contribuyen sustancialmente al código y la documentación de mis proyectos independientes. Yo defino el problema, los criterios de aceptación, la dirección del trabajo y las decisiones finales. Consulta la [orientación técnica](00-start-here/technical-brief.es.md) y el [contexto de mediciones (EN)](07-metrics/README.md) para distinguir los resultados profesionales, pruebas sintéticas, observaciones y ejemplos ficticios.

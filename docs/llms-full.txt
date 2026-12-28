@@ -84,6 +84,10 @@ In my independent AI projects, I use process controls to make agent work inspect
 - **[Governance](03-governance/README.md):** authority, confidentiality and evidence.
 - **[Evaluation](04-evaluation/README.md):** role-specific exams, simulated cases and validation of the tests themselves.
 
+## Evaluation-only permission
+
+Public for portfolio review and private, non-production testing. All other rights are reserved; see the [demonstration and evaluation permission](LICENSE.md). This is not an open-source license.
+
 ## Evidence, authorship & boundaries
 
 AI agents contribute substantially to the code and text of my independent projects. I define the problem, specify acceptance criteria, direct implementation, and decide what I accept. See the [responsibility and verification model](00-start-here/technical-brief.md#responsibility-and-authority).
@@ -153,11 +157,39 @@ Defino el criterio de éxito antes de ejecutar, uso código determinista para co
 
 ![Arquitectura de control: especificar, ejecutar, verificar, revisar y decidir.](assets/portfolio-controls.svg)
 
+## Permiso para demostración y evaluación
+
+Disponible públicamente para revisar el portafolio y realizar pruebas privadas fuera de producción. Los demás derechos se reservan; consulta el [permiso de demostración y evaluación (EN)](LICENSE.md). No es una licencia de código abierto.
+
 ## Autoría y alcance
 
 Los agentes de IA contribuyen sustancialmente al código y la documentación de mis proyectos independientes. Yo defino el problema, los criterios de aceptación, la dirección del trabajo y las decisiones finales. Consulta la [orientación técnica](00-start-here/technical-brief.es.md) y el [contexto de mediciones (EN)](07-metrics/README.md) para distinguir los resultados profesionales, pruebas sintéticas, observaciones y ejemplos ficticios.
 
 **Conversemos sobre una implementación de IA que merezca medirse.**
+
+---
+
+## Source: https://github.com/JAlvarado-exe/Jose-Alvarado-AI-Portfolio/blob/main/LICENSE.md
+
+# Proprietary demonstration and evaluation permission
+
+Copyright © 2026 José Alvarado. All rights reserved except for the limited permission below and rights that apply by law or separate license.
+
+## Limited evaluation permission
+
+To the extent that José Alvarado owns or controls the copyright in the materials in this repository, he grants a nonexclusive, nontransferable permission to inspect them and to make and run a local copy of the included software, examples and synthetic test data solely for private, non-production demonstration, technical evaluation, reproducibility checks or recruitment assessment. An evaluator may configure the demonstration as needed to run its documented tests and discuss their own findings internally.
+
+## Reserved rights
+
+This permission does not grant ownership or permission to redistribute or sublicense the materials, publish modified versions, incorporate them into another product or service, use them in production or for commercial exploitation, or reuse the source, templates or documentation beyond the stated evaluation purpose. Such uses require separate written permission from the applicable rights holder. Preserve existing attribution and copyright notices in authorized copies.
+
+Third-party material and separately licensed projects remain subject to their own terms. This notice does not limit rights granted by applicable law, pre-existing licenses, or GitHub's Terms of Service for public repositories.
+
+## No warranty
+
+The materials are provided for demonstration and evaluation only, as is, without warranties to the extent permitted by applicable law. They are not a production service or a commitment to provide support.
+
+This is not an open-source license. No broader rights are granted by making the repository public.
 
 ---
 
@@ -1522,7 +1554,7 @@ Before evaluating actual models, use an independently human-adjudicated policy/k
 
 Six illustrative documents that explain traceable agent work.
 
-Each file has a two-line explanation, a blank template and a short invented example. Angle brackets indicate fields to complete. These examples demonstrate a method; no additional reuse license is granted here.
+Each file has a two-line explanation, a blank template and a short invented example. Angle brackets indicate fields to complete. These examples demonstrate a method; private evaluation is permitted under the [repository terms](../LICENSE.md); no broader reuse permission is granted here.
 
 | Template | Use it when | Method |
 |---|---|---|
